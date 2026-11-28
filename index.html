@@ -3,182 +3,256 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a7a42">
-<title>KRAKK NGANJUK - Portal Info Nganjuk</title>
-<meta name="description" content="Portal informasi warga Nganjuk: cek bansos, loker, tempat makan, wisata, nomor penting, jadwal bus kereta, harga sembako, event Nganjuk.">
+<title>KRAKK NGANJUK - Portal Informasi Warga</title>
+<meta name="description" content="Portal informasi resmi (independen) warga Nganjuk. Cek bansos, loker, kuliner, wisata, dan berita terkini.">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--green:#0a7a42;--green-dark:#075c31;--orange:#ff8c00;--text:#222;--muted:#555;--bg:#f2f2f2;--radius:14px;--max:640px}
+:root{--green:#0a7a42;--green-dark:#064e2a;--green-light:#e8f5ee;--orange:#ff8c00;--text:#222;--muted:#555;--bg:#f4f7f6;--radius:14px;--max:640px}
 html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{background:var(--green);color:#fff;padding:14px 16px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+
+/* HEADER & HERO */
+header{background:var(--green);color:#fff;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 header h1{font-size:1.25rem;letter-spacing:1px}header p{font-size:.75rem;opacity:.9;margin-top:4px}
 
-/* HERO - HIJAU + FOTO GUNUNG WILIS NGANJUK (Ganti dengan foto asli pemandangan Nganjuk) */
-.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(10,122,66,.92),rgba(7,92,49,.88)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mount_Wilis.jpg/1200px-Mount_Wilis.jpg') center/cover;color:#fff;margin:12px;border-radius:var(--radius);padding:32px 20px;text-align:center;box-shadow:0 4px 14px rgba(10,122,66,.25);max-width:var(--max)}
-@media(min-width:768px){.hero{margin:16px auto;padding:42px 24px}}
-.hero h2{font-size:clamp(1.35rem,5vw,1.7rem);line-height:1.3;margin-bottom:8px;text-shadow:0 2px 8px rgba(0,0,0,.4)}
-.hero p{font-size:.85rem;opacity:.95;margin-bottom:20px;text-shadow:0 1px 4px rgba(0,0,0,.4)}
-.hero .lokasi{display:inline-block;background:rgba(0,0,0,.35);backdrop-filter:blur(4px);padding:5px 12px;border-radius:20px;font-size:.72rem;margin-bottom:14px}
-.btn-row{display:flex;gap:10px;justify-content:center;margin-top:10px}
-.btn{flex:1;padding:12px;border-radius:10px;font-weight:700;font-size:.85rem;text-align:center}.btn:active{transform:scale(.98)}
-.btn-white{background:#fff;color:var(--green)}.btn-outline{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.6)}
+.hero{position:relative;background:url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mount_Wilis.jpg/1000px-Mount_Wilis.jpg') center/cover;color:#fff;padding:40px 20px 60px;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,122,66,0.7) 0%,rgba(6,78,42,0.95) 100%)}
+.hero-content{position:relative;z-index:10;max-width:var(--max);margin:0 auto}
+.hero h2{font-size:clamp(1.5rem,6vw,2rem);margin-bottom:8px;text-shadow:0 2px 4px rgba(0,0,0,0.5)}
+.hero p{font-size:0.85rem;opacity:0.95;max-width:500px;margin:0 auto 20px}
+.search-box{background:#fff;border-radius:30px;padding:6px 16px;display:flex;align-items:center;gap:10px;max-width:400px;margin:0 auto;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+.search-box input{border:none;outline:none;flex:1;padding:10px 0;font-size:0.9rem}
 
-.box{background:#fff;margin:12px;border-radius:var(--radius);padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.05);max-width:var(--max)}
-@media(min-width:768px){.box{margin:16px auto;padding:20px}}
-.box h3{font-size:1rem;margin-bottom:4px}.box .subtitle{font-size:.75rem;color:var(--muted);margin-bottom:14px}
-.card{display:flex;gap:12px;align-items:center;background:#f9f9f9;border-radius:12px;padding:14px;margin-bottom:10px;border:2px solid transparent}
-.card:hover{background:#fff;border-color:#c8e6d3;transform:translateY(-2px);box-shadow:0 4px 12px rgba(10,122,66,.1)}
-.card span.icon{font-size:1.8rem;flex-shrink:0}.card div{flex:1}.card b{font-size:.9rem;display:block}.card small{font-size:.75rem;color:var(--muted);display:block;margin-top:2px}.card i{margin-left:auto;color:#ccc;font-style:normal;font-size:1.2rem;font-weight:bold}
-.badge{background:#ff3b30;color:#fff;font-size:.6rem;padding:2px 6px;border-radius:10px;margin-left:6px;vertical-align:middle;white-space:nowrap}.badge-green{background:#0a7a42}.badge-orange{background:#ff8c00}
+/* LAYANAN PUBLIK GRID (Gaya Gresik) */
+.section-wrap{max-width:var(--max);margin:-30px auto 20px;padding:0 16px;position:relative;z-index:20}
+.box-menu{background:#fff;border-radius:16px;padding:20px 16px;box-shadow:0 4px 15px rgba(0,0,0,0.06);text-align:center}
+.box-menu h3{font-size:1.1rem;color:var(--green);margin-bottom:16px;text-align:left}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px}
+@media(max-width:480px){.menu-grid{gap:12px 4px;}}
+.menu-item{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);transition:0.2s}
+.menu-item:hover{transform:translateY(-3px)}
+.menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:8px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+.menu-item b{font-size:0.7rem;line-height:1.2;font-weight:600;color:#333}
+/* Warna Icon */
+.ic-green{background:#e8f5ee;color:#0a7a42}.ic-orange{background:#fff3e0;color:#e65100}.ic-blue{background:#e3f2fd;color:#1565c0}.ic-purple{background:#f3e5f5;color:#6a1b9a}.ic-red{background:#ffebee;color:#c62828}
 
-/* LAGI RAME - KARTU FOTO */
-.scroll-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
-.scroll-row::-webkit-scrollbar{height:6px}.scroll-row::-webkit-scrollbar-thumb{background:#ddd;border-radius:10px}
-.foto-card{min-width:200px;max-width:200px;scroll-snap-align:start;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);border:1px solid #eee}
-.foto-card img{width:100%;height:130px;object-fit:cover;display:block}
-.foto-card .isi{padding:10px}.foto-card b{font-size:.85rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}.foto-card small{font-size:.72rem;color:#777;display:block;margin-top:4px}.foto-card .tag{font-size:.62rem;background:#e8f5ee;color:#0a7a42;padding:3px 8px;border-radius:20px;font-weight:700;display:inline-block;margin-top:6px}
+/* BERITA TERBARU (Gaya List Gresik) */
+.box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,0.04)}
+.box-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.box-header h3{font-size:1rem;color:var(--green)}
+.btn-lihat{font-size:0.7rem;color:var(--green);border:1px solid var(--green);padding:4px 10px;border-radius:20px}
 
-/* BERITA + EVENT - FOTO ASLI */
-.news{display:flex;gap:12px;background:#f9f9f9;border-radius:12px;padding:12px;margin-bottom:10px;border:1px solid #eee}
-.news img{width:96px;height:96px;object-fit:cover;border-radius:10px;flex-shrink:0;background:#ddd}
-.news div{flex:1;min-width:0}.news b{font-size:.87rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.news small{font-size:.72rem;color:#777;display:block;margin-top:4px}.tag2{font-size:.62rem;background:#e8f5ee;color:#0a7a42;padding:2px 7px;border-radius:20px;font-weight:700;display:inline-block;margin-top:6px}.tag-orange{background:#fff3e0;color:#e65100}
-.loading{text-align:center;padding:20px;font-size:.8rem;color:#777}.spinner{width:28px;height:28px;border:3px solid #ddd;border-top:3px solid #0a7a42;border-radius:50%;margin:0 auto 10px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
-.lihat-semua{display:block;text-align:center;background:#0a7a42;color:#fff;padding:12px;border-radius:10px;font-weight:700;font-size:.85rem;margin-top:6px}
-.disclaimer{background:#fff8e1;border-left:4px solid var(--orange);margin:16px 12px;border-radius:8px;padding:12px;font-size:.75rem;line-height:1.6;color:#8a5a00;max-width:var(--max)}
-@media(min-width:768px){.disclaimer{margin:16px auto}}.disclaimer a{color:#1a73e8;font-weight:bold;text-decoration:underline}
-footer{background:#111;color:#aaa;text-align:center;padding:20px 16px;font-size:.75rem;line-height:1.7;margin-top:20px}footer strong{color:#ddd}
+/* Sorotan Utama (Kabar) */
+.sorotan{position:relative;border-radius:12px;overflow:hidden;margin-bottom:16px;display:block;}
+.sorotan img{width:100%;height:200px;object-fit:cover;display:block}
+.sorotan .teks{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(0,0,0,0.9),transparent);color:#fff;padding:30px 16px 16px}
+.sorotan .teks h4{font-size:1rem;line-height:1.4}
+.sorotan .teks span{font-size:0.7rem;opacity:0.8}
+
+/* List Berita Kecil */
+.list-berita{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center}
+.list-berita:last-child{border-bottom:none;padding-bottom:0}
+.list-berita img{width:70px;height:70px;object-fit:cover;border-radius:8px;background:#eee}
+.list-berita div{flex:1}
+.list-berita h4{font-size:0.85rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#333}
+.list-berita span{font-size:0.65rem;color:var(--green);display:block;margin-bottom:4px;font-weight:bold}
+
+/* LAGI RAME (Scroll) */
+.scroll-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.scroll-row::-webkit-scrollbar{display:none}
+.foto-card{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border:1px solid #f0f0f0}
+.foto-card img{width:100%;height:130px;object-fit:cover}
+.foto-card .isi{padding:10px}.foto-card b{font-size:.85rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#222}.foto-card small{font-size:.7rem;color:#777;display:block;margin-top:4px}
+
+/* LAINNYA */
+.disclaimer{background:#fff8e1;border-left:4px solid var(--orange);margin:16px 0;border-radius:8px;padding:12px;font-size:.75rem;line-height:1.6;color:#8a5a00}
+.disclaimer a{color:#1a73e8;font-weight:bold;text-decoration:underline}
+footer{background:var(--green-dark);color:#fff;text-align:center;padding:24px 16px;font-size:.75rem;margin-top:20px}
+footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
+.loading{text-align:center;padding:20px;font-size:.8rem;color:#777}
+.spinner{width:28px;height:28px;border:3px solid #ddd;border-top:3px solid var(--green);border-radius:50%;margin:0 auto 10px;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 
-<header><h1>KRAKK NGANJUK</h1><p>Info Nganjuk Terlengkap • Kota Angin</p></header>
+<header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
 
-<!-- HERO HIJAU + FOTO GUNUNG WILIS -->
+<!-- HERO DENGAN FOTO ASLI GUNUNG WILIS -->
 <section class="hero">
-<div class="lokasi">📍 View Gunung Wilis • Nganjuk, Jawa Timur</div>
-<h2>👋 Selamat Datang di KRAKK NGANJUK</h2>
-<p>Portal informasi warga Nganjuk. Cek bansos, cari loker, jelajahi tempat makan &amp; wisata — semua dalam satu tempat.</p>
-<div class="btn-row">
-<a class="btn btn-white" href="bansos.html">🎁 Cek Bansos</a>
-<a class="btn btn-outline" href="loker.html">💼 Cari Loker</a>
-</div>
+  <div class="hero-content">
+    <h2>Selamat Datang di Nganjuk</h2>
+    <p>Pusat layanan & informasi warga. Cek bansos, cari loker, jelajahi kuliner & wisata.</p>
+    <div class="search-box">
+      <span>🔍</span>
+      <input type="text" placeholder="Cari informasi...">
+    </div>
+  </div>
 </section>
 
-<!-- MENU TETEP SAMA -->
-<div class="box" id="menu">
-<h3>✨ Jelajahi KRAKK NGANJUK</h3><p class="subtitle">Pilih menu yang ingin kamu buka</p>
-<a class="card" href="bansos.html"><span class="icon">🎁</span><div><b>Cek Bansos PKH &amp; BPNT <span class="badge">POPULER</span></b><small>Info penyaluran terbaru &amp; cara cek status bansos Nganjuk.</small></div><i>›</i></a>
-<a class="card" href="loker.html"><span class="icon">💼</span><div><b>Loker Nganjuk</b><small>Info lowongan kerja terbaru di sekitar Nganjuk.</small></div><i>›</i></a>
-<a class="card" href="tempat-makan.html"><span class="icon">🍜</span><div><b>Tempat Makan Nganjuk</b><small>Daftar tempat makan spesifik dan legendaris.</small></div><i>›</i></a>
-<a class="card" href="wisata.html"><span class="icon">🌴</span><div><b>Wisata Nganjuk</b><small>50 destinasi menarik, dari air terjun sampai candi.</small></div><i>›</i></a>
-<a class="card" href="nomor-penting.html"><span class="icon">🚨</span><div><b>Nomor Penting Nganjuk <span class="badge badge-green">BARU</span></b><small>RSUD, Damkar, PLN, Polisi, Puskesmas + alamat &amp; tombol Maps.</small></div><i>›</i></a>
-<a class="card" href="jadwal.html"><span class="icon">🚌</span><div><b>Jadwal Bus &amp; Kereta <span class="badge badge-green">BARU</span></b><small>Nganjuk - Surabaya, Kediri, Madiun + tombol pesan tiket.</small></div><i>›</i></a>
-<a class="card" href="sembako.html"><span class="icon">🛒</span><div><b>Harga Sembako Hari Ini <span class="badge badge-orange">LIVE</span></b><small>Beras, telur, cabai, minyak, gula - update otomatis tiap hari.</small></div><i>›</i></a>
-<a class="card" href="event.html"><span class="icon">🎪</span><div><b>Event Nganjuk &amp; Sekitarnya <span class="badge">BERITA</span></b><small>Semua event Nganjuk, Kediri, Madiun, Jombang - kayak feed berita.</small></div><i>›</i></a>
+<!-- MENU LAYANAN (Gaya Kotak Gresik) -->
+<div class="section-wrap">
+  <div class="box-menu">
+    <h3>Layanan & Informasi</h3>
+    <div class="menu-grid">
+      <a href="bansos.html" class="menu-item"><div class="icon-box ic-red">🎁</div><b>Bansos PKH</b></a>
+      <a href="loker.html" class="menu-item"><div class="icon-box ic-blue">💼</div><b>Loker Nganjuk</b></a>
+      <a href="tempat-makan.html" class="menu-item"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
+      <a href="wisata.html" class="menu-item"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
+      <a href="nomor-penting.html" class="menu-item"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
+      <a href="jadwal.html" class="menu-item"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
+      <a href="sembako.html" class="menu-item"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
+      <a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
+    </div>
+  </div>
 </div>
 
-<!-- LAGI RAME DI NGANJUK - KARTU FOTO ASLI -->
-<div class="box">
-<h3>🔥 Lagi Rame di Nganjuk</h3><p class="subtitle">Geser ke kanan → tempat yang lagi viral minggu ini</p>
-<div class="scroll-row">
-<!-- Gunung Wilis (Foto asli via Wikimedia) -->
-<a class="foto-card" href="wisata.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mount_Wilis.jpg/640px-Mount_Wilis.jpg" alt="Gunung Wilis"><div class="isi"><b>Gunung Wilis - View Terbaik Nganjuk</b><small>Sunrise + kabut pagi, view Kota Angin</small><span class="tag">🌄 WISATA • VIRAL</span></div></a>
-<!-- Air Terjun Sedudo (Foto asli via Wikimedia) -->
-<a class="foto-card" href="wisata.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sedudo_Waterfall.jpg/640px-Sedudo_Waterfall.jpg" alt="Air Terjun Sedudo"><div class="isi"><b>Air Terjun Sedudo - Legenda Nganjuk</b><small>Air terjun 105 meter, adem banget</small><span class="tag">💦 WISATA • LEGENDARIS</span></div></a>
-<!-- Kuliner Nganjuk (Foto asli via Wikimedia/Pixabay) -->
-<a class="foto-card" href="tempat-makan.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sate_Ayam_Madura.jpg/640px-Sate_Ayam_Madura.jpg" alt="Sate Ayam"><div class="isi"><b>Sate & Pecel Khas Nganjuk</b><small>Kuliner legendaris yang wajib dicoba</small><span class="tag">🍜 KULINER • ENAK</span></div></a>
-<!-- Waduk / Pemandangan (Foto asli Nganjuk) -->
-<a class="foto-card" href="wisata.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Waduk_Semantok.jpg/640px-Waduk_Semantok.jpg" alt="Waduk Semantok"><div class="isi"><b>Waduk & Bukit Surga Nganjuk</b><small>Spot foto kincir angin, sunset terbaik</small><span class="tag">🌴 WISATA • SPOT FOTO</span></div></a>
-<!-- Event (Foto asli via Wikimedia) -->
-<a class="foto-card" href="event.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Carnival_Indonesia.jpg/640px-Carnival_Indonesia.jpg" alt="Event"><div class="isi"><b>Karnaval & Event Alun-Alun Nganjuk</b><small>Parade kostum, musik, & kuliner</small><span class="tag">🎪 EVENT • RAME</span></div></a>
-<!-- Kuliner (Foto asli via Wikimedia) -->
-<a class="foto-card" href="tempat-makan.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Nasi_Goreng_Indonesia.jpg/640px-Nasi_Goreng_Indonesia.jpg" alt="Kuliner"><div class="isi"><b>Kuliner Malam Alun-Alun Nganjuk</b><small>Angkringan sampai kopi kekinian</small><span class="tag">🌙 KULINER • MALAM</span></div></a>
-</div>
+<!-- KONTEN UTAMA -->
+<div style="max-width:var(--max);margin:0 auto;padding:0 16px;">
+
+  <!-- LAGI RAME -->
+  <div class="box-white">
+    <div class="box-header"><h3>🔥 Lagi Rame di Nganjuk</h3></div>
+    <div class="scroll-row">
+      <a class="foto-card" href="wisata.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sedudo_Waterfall.jpg/640px-Sedudo_Waterfall.jpg" alt="Sedudo" loading="lazy"><div class="isi"><b>Air Terjun Sedudo</b><small>Legenda 105 meter</small></div></a>
+      <a class="foto-card" href="wisata.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Waduk_Semantok.jpg/640px-Waduk_Semantok.jpg" alt="Waduk Semantok" loading="lazy"><div class="isi"><b>Waduk Semantok</b><small>Spot sunset terbaik</small></div></a>
+      <a class="foto-card" href="tempat-makan.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Sate_Ayam_Madura.jpg/640px-Sate_Ayam_Madura.jpg" alt="Sate" loading="lazy"><div class="isi"><b>Kuliner Khas Nganjuk</b><small>Sate & Pecel Legendaris</small></div></a>
+    </div>
+  </div>
+
+  <!-- KABAR NGANJUK (Gaya Gresik) -->
+  <div class="box-white">
+    <div class="box-header">
+      <h3>📰 Kabar Nganjuk</h3>
+      <a href="event.html" class="btn-lihat">Lihat Semua</a>
+    </div>
+    <div id="kabar-list">
+      <div class="loading"><div class="spinner"></div>Mengambil berita terbaru...</div>
+    </div>
+  </div>
+
+  <!-- EVENT MINGGU INI -->
+  <div class="box-white">
+    <div class="box-header">
+      <h3>🎪 Event Mendatang</h3>
+      <a href="event.html" class="btn-lihat">Lihat Semua</a>
+    </div>
+    <div id="event-list">
+      <div class="loading"><div class="spinner"></div>Mengambil agenda event...</div>
+    </div>
+  </div>
+
+  <!-- DISCLAIMER -->
+  <div class="disclaimer">
+    ⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a>
+  </div>
 </div>
 
-<!-- KABAR NGANJUK - FOTO ASLI BERITA, OTOMATIS -->
-<div class="box" id="kabar">
-<h3>📰 Kabar Nganjuk</h3><p class="subtitle">Update otomatis tiap hari / minggu • Foto asli dari sumber berita • Agak lemot gapapa, tapi asli</p>
-<div id="kabar-list"><div class="loading"><div class="spinner"></div>Lagi ngambil kabar terbaru Nganjuk...<br><small>Mohon tunggu 5-10 detik, lagi narik foto asli dari berita.</small></div></div>
-</div>
-
-<!-- EVENT MINGGU INI - FOTO ASLI -->
-<div class="box" id="event-minggu">
-<h3>🎪 Event Minggu Ini</h3><p class="subtitle">Event Nganjuk & sekitarnya minggu ini • Foto asli • Update otomatis</p>
-<div id="event-list"><div class="loading"><div class="spinner"></div>Lagi ngambil event minggu ini...<br><small>Tunggu bentar ya, lagi nyari event yang ada fotonya.</small></div></div>
-<a class="lihat-semua" href="event.html">Lihat Semua Event →</a>
-</div>
-
-<div class="disclaimer">⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a></div>
-<footer><strong>KRAKK NGANJUK</strong><br>© <span id="tahun">2025</span> — Bukan situs resmi pemerintah.<br>Portal informasi independen warga Nganjuk.</footer>
+<footer>
+  <strong>KRAKK NGANJUK</strong>
+  <p>© <span id="tahun"></span> — Bukan situs resmi pemerintah.<br>Dibuat oleh warga untuk warga Nganjuk.</p>
+</footer>
 
 <script>
 document.getElementById('tahun').textContent = new Date().getFullYear();
 
-// Ambil foto asli dari deskripsi berita (karena rss2json kadang thumbnail kosong)
-function getRealImage(item){
-  if(item.thumbnail && !item.thumbnail.includes('placeholder')) return item.thumbnail;
-  if(item.enclosure && item.enclosure.link) return item.enclosure.link;
-  let m = (item.description||'').match(/src=["'](https:[^"']+\.(jpg|jpeg|png|webp)[^"']*)["']/i);
-  if(m) return m[1];
-  let m2 = (item.content||'').match(/src=["'](https:[^"']+)["']/i);
-  if(m2) return m2[1];
-  return null;
+// TRIK MENGAMBIL GAMBAR ASLI
+function getRealImage(item) {
+    if (item.thumbnail && !item.thumbnail.includes('placeholder')) return item.thumbnail;
+    if (item.enclosure && item.enclosure.link) return item.enclosure.link;
+    if (item.description) {
+        let m = item.description.match(/src=["'](https:[^"']+\.(jpg|jpeg|png|webp)[^"']*)["']/i);
+        if (m) return m[1];
+    }
+    // Trik Google News
+    if (item.link && item.link.includes('news.google.com')) {
+        let match = item.link.match(/articles\/([^?]+)/);
+        if(match && match[1]) return `https://news.google.com/api/attachments/${match[1]}?hl=id&gl=ID&ceid=ID:id`;
+    }
+    return null;
 }
-function getTag(title){
-  if(/kediri/i.test(title)) return "KEDIRI";
-  if(/madiun/i.test(title)) return "MADIUN";
-  if(/jombang|kertosono/i.test(title)) return "JOMBANG";
-  return "NGANJUK";
-}
+
 const FALLBACK_IMG = "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mount_Wilis.jpg/640px-Mount_Wilis.jpg";
 
 async function fetchNews(query, count){
-  const rss = encodeURIComponent("https://news.google.com/rss/search?q="+encodeURIComponent(query)+"&hl=id&gl=ID&ceid=ID:id");
+  const rss = encodeURIComponent("https://news.google.com/rss/search?q="+encodeURIComponent(query)+"+when:14d&hl=id&gl=ID&ceid=ID:id");
   const res = await fetch("https://api.rss2json.com/v1/api.json?rss_url="+rss+"&count="+count);
   const d = await res.json();
   return d.items || [];
 }
+
 function renderNews(elId, items, isEvent){
   const el = document.getElementById(elId);
-  // Utamakan yang ada fotonya
-  items = items.filter(i=>getRealImage(i)).concat(items.filter(i=>!getRealImage(i)));
+  if(!items || items.length===0) throw new Error("empty");
+  
   const seen = new Set();
   items = items.filter(i=>{ if(seen.has(i.title)) return false; seen.add(i.title); return true; });
-  if(items.length===0) throw new Error("empty");
-  el.innerHTML = items.slice(0,6).map(item=>{
+  
+  let html = "";
+  
+  // Tampilkan berita pertama sebagai SOROTAN (Besar)
+  let first = items[0];
+  let imgFirst = getRealImage(first) || FALLBACK_IMG;
+  let dateFirst = first.pubDate ? new Date(first.pubDate).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}) : "";
+  
+  html += `
+  <a href="${first.link}" target="_blank" rel="noopener" class="sorotan">
+    <img src="${imgFirst}" alt="Berita Utama" onerror="this.src='${FALLBACK_IMG}'">
+    <div class="teks">
+      <span>${dateFirst}</span>
+      <h4>${first.title}</h4>
+    </div>
+  </a>
+  `;
+  
+  // Sisanya sebagai list kecil
+  html += `<div>`;
+  items.slice(1, 5).forEach(item => {
     let img = getRealImage(item) || FALLBACK_IMG;
-    let date = item.pubDate ? new Date(item.pubDate).toLocaleDateString("id-ID",{day:"numeric",month:"long",year:"numeric"}) : "";
-    let tag = getTag(item.title);
-    return `<a class="news" href="${item.link}" target="_blank" rel="noopener"><img src="${img}" onerror="this.src='${FALLBACK_IMG}'" loading="lazy"><div><b>${item.title}</b><small>${date} • ${item.author||'Google News'}</small><br><span class="tag2 ${isEvent?'tag-orange':''}">${isEvent?'🎪':'📍'} ${tag} • ${isEvent?'EVENT':'KABAR'}</span></div></a>`;
-  }).join("");
+    let date = item.pubDate ? new Date(item.pubDate).toLocaleDateString("id-ID",{day:"numeric",month:"short"}) : "";
+    let label = isEvent ? "🎪 EVENT" : "📰 KABAR";
+    
+    html += `
+    <a href="${item.link}" target="_blank" rel="noopener" class="list-berita">
+      <img src="${img}" alt="Foto" loading="lazy" onerror="this.src='${FALLBACK_IMG}'">
+      <div>
+        <span>${label} • ${date}</span>
+        <h4>${item.title}</h4>
+      </div>
+    </a>
+    `;
+  });
+  html += `</div>`;
+  
+  el.innerHTML = html;
 }
-// KABAR - update tiap hari
+
 async function loadKabar(){
   try{
     let all=[];
-    for(let q of ["Nganjuk","Nganjuk hari ini"]){
+    for(let q of ["Nganjuk", "Berita Nganjuk"]){
       try{ all = all.concat(await fetchNews(q,6)); }catch(e){}
     }
     renderNews('kabar-list', all, false);
   }catch(e){
-    document.getElementById('kabar-list').innerHTML = `<a class="news" href="https://nganjukkab.go.id" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mount_Wilis.jpg/640px-Mount_Wilis.jpg"><div><b>HKN Colour Run Fest Nganjuk 2026 - Alun-Alun Nganjuk</b><small>29 November 2026 • Pemkab Nganjuk</small><br><span class="tag2">📍 NGANJUK • KABAR</span></div></a>`;
+    document.getElementById('kabar-list').innerHTML = `<p style="font-size:0.8rem;color:#777;">Gagal memuat berita. Periksa koneksi internet Anda.</p>`;
   }
 }
-// EVENT MINGGU INI - update tiap minggu
+
 async function loadEvent(){
   try{
     let all=[];
-    for(let q of ["event Nganjuk","festival Nganjuk","acara Nganjuk","event Kediri","event Madiun"]){
+    for(let q of ["event Nganjuk", "festival Nganjuk"]){
       try{ all = all.concat(await fetchNews(q,4)); }catch(e){}
     }
     renderNews('event-list', all, true);
   }catch(e){
-    document.getElementById('event-list').innerHTML = `<a class="news" href="event.html"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Carnival_Indonesia.jpg/640px-Carnival_Indonesia.jpg"><div><b>Sparkling Nganjuk Carnival 5 - Asmaradana</b><small>Alun-Alun Nganjuk • Parade Kostum</small><br><span class="tag2 tag-orange">🎪 NGANJUK • EVENT</span></div></a>`;
+    document.getElementById('event-list').innerHTML = `<p style="font-size:0.8rem;color:#777;">Belum ada event terbaru.</p>`;
   }
 }
+
 loadKabar();
 loadEvent();
 </script>
 </body>
-                                                                                                                                                                                                                                                                                                                                           </html>
+</html>
