@@ -1,73 +1,69 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>50 Wisata Nganjuk | KRAKK NGANJUK</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}header{background:#0a7a42;color:#fff;padding:16px;text-align:center;position:sticky;top:0}header a{color:#fff;font-size:13px}.top{background:#fff;margin:12px;border-radius:14px;padding:14px;text-align:center}.card{background:#fff;margin:12px;border-radius:14px;padding:14px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:10px;display:block;background:#ddd}.card h3{font-size:15px}.card small{color:#666;font-size:12px;line-height:1.6}.menu{background:#f9f9f9;border-radius:8px;padding:10px;margin:8px 0;font-size:12px;line-height:1.8}.star{color:#ffb400}.map{display:inline-block;background:#1a73e8;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:12px;margin-top:6px}.back{display:block;text-align:center;background:#eee;color:#222;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin:12px}footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:12px}</style></head><body>
-<header><a href="index.html">⬅ Kembali ke Beranda</a><h1 style="margin-top:6px">🏞️ WISATA NGANJUK</h1><p>50 Wisata - Alam, Sejarah, Sampai Hidden Gem</p></header>
-<div class="top"><h2>🏞️ 50 Daftar Wisata Nganjuk Lengkap</h2><p>Dari <b>AIR TERJUN</b> sampai <b>WISATA MALAM</b>.</p><input id="cari" oninput="filter()" placeholder="🔍 Cari wisata... misal: air terjun, candi, waduk" style="width:100%;padding:12px;border-radius:20px;border:1px solid #ddd;margin-top:10px"></div>
-<div id="list"></div>
-<a class="back" href="index.html">⬅ KEMBALI KE BERANDA</a>
-<footer><b>KRAKK NGANJUK</b><br>© 2026 - Harga tiket bisa berubah.</footer>
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>50 Wisata Nganjuk - KRAKK NGANJUK</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}a{text-decoration:none}header{background:#0a7a42;color:#fff;padding:16px;text-align:center;position:sticky;top:0;z-index:99}header h1{font-size:20px}nav{display:flex;gap:8px;overflow-x:auto;padding:10px;background:#fff}nav a{color:#222;font-size:13px;font-weight:bold;background:#eee;padding:8px 12px;border-radius:20px;white-space:nowrap}.top{padding:14px;text-align:center}.top h2{font-size:20px}.top p{font-size:13px;color:#666;margin-top:6px}#cari{width:calc(100% - 28px);margin:12px 14px;padding:12px;border-radius:12px;border:1px solid #ddd;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 12px 20px}.card{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;height:130px;object-fit:cover;display:block;background:#ddd}.card .t{padding:10px;flex:1}.card b{font-size:13px;line-height:1.3;display:block;min-height:34px}.card small{font-size:11px;color:#666;line-height:1.4;display:block;margin:3px 0}.alamat{font-size:11px;color:#333;background:#f0f8ff;padding:6px;border-radius:8px}.rating{color:#ff9800;font-size:13px}.btn{display:block;text-align:center;background:#0a7a42;color:#fff;padding:8px;border-radius:8px;font-size:12px;font-weight:bold;margin-top:6px}.btn-map{background:#1a73e8}.komentar{margin-top:8px;border-top:1px solid #eee;padding-top:8px}.komentar h4{font-size:12px}.komen-list{font-size:11px;color:#444;margin:6px 0;line-height:1.5}.komen-list div{background:#f9f9f9;padding:6px;border-radius:8px;margin-bottom:4px}.komen-input{width:100%;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:12px;margin-top:4px}.btn-komen{background:#ff9800;color:#fff;border:none;padding:7px 10px;border-radius:8px;font-size:11px;font-weight:bold;margin-top:4px;width:100%}.stars button{border:none;background:none;font-size:18px;cursor:pointer}footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:12px}</style></head><body>
+<header><h1>🏞️ 50 WISATA NGANJUK</h1><p>Alamat • Rating • Komentar • KRAKK NGANJUK</p></header>
+<nav><a href="index.html">🏠 Beranda</a><a href="kuliner.html">🍜 Kuliner</a><a href="wisata.html">🏞️ Wisata</a><a href="loker.html">💼 Loker</a><a href="bansos.html">🎁 Bansos</a></nav>
+<div class="top"><h2>50 Wisata Nganjuk Paling Hits</h2><p>Klik ⭐ untuk kasih rating, tulis komentar di bawah tiap wisata!</p></div>
+<input id="cari" placeholder="🔍 Cari wisata... contoh: Sedudo, Candi, Waduk" oninput="filter()">
+<div class="grid" id="list"></div>
+<footer><b>KRAKK NGANJUK</b><br>© 2026 - Portal Informasi Nganjuk</footer>
 <script>
+const fotoAsli={0:"https://travelspromo.com/wp-content/uploads/2020/03/19-air-terjun-sedudo-putut-wijanarko.jpg",1:"https://dzofar.com/wp-content/uploads/2013/12/air-terjun-singikromo-indah.jpg",2:"https://nativeindonesia.com/wp-content/uploads/2020/11/air-terjun-roro-kuning-1.jpg",5:"https://kombi.id/wp-content/uploads/2025/11/94501-melihat-bendungan-semantok-yang-jadi-bendungan-terpanjang-di-indonesia-dukung-ketahanan-pa6914827671412",6:"https://aventuro.funding.ninja/api/places/59058/images/3?v=4",10:"https://aventuro.funding.ninja/api/places/65133/images/0?v=4",11:"https://awsimages.detik.net.id/community/media/visual/2025/04/15/candi-ngetos-di-nganjuk-ditetapkan-jadi-cagar-budaya-1744694927426_169.jpeg?w=700&q=90",12:"https://cdn.wisata.app/diary/82dd432c-2929-48d7-a654-e3bc48d14f46.jpg",14:"https://nativeindonesia.com/foto/2023/08/wisata-goa-margo-tresno-nganjuk.jpg",16:"https://dzofar.com/wp-content/uploads/2015/06/bukit-cinta-panorama-.jpg",20:"https://aventuro.funding.ninja/api/places/12785/images/0?v=4",21:"https://awsimages.detik.net.id/community/media/visual/2026/06/28/taman-nyawiji-nganjuk-jadi-jujugan-rekreasi-keluarga-saat-libur-panjang-sekolah-1782626394843_169.jpeg?w=700&q=90",23:"https://aventuro.funding.ninja/api/places/2225270/images/0?v=4",25:"https://nativeindonesia.com/foto/2023/08/wisata-sendang-putri-wilis.jpg",29:"https://mojok.co/terminal/wp-content/uploads/2023/04/Desain-tanpa-judul-2023-04-29T060220.965-750x375.jpg",30:"https://static.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/p1/967/2023/10/14/FotoJet-8-965986165.jpg",34:"https://hariansurabaya.com/wp-content/uploads/2023/04/Tinjau-Pasar-Wage-Nganjuk-Gubernur-Khofifah-Pantau-Harga-Bahan-Pokok-dan-Pastikan-Stoknya-Dalam-Kondisi-Aman-696x500.jpg",43:"https://dl.kaskus.id/imagizer.imageshack.us/v2/523x392q90/923/uenByv.jpg",44:"https://blog.pigijo.com/wp-content/uploads/2021/11/Gambar-1-Gunung-Wilis-HD.jpg"};
 const data=[
-["Air Terjun Sedudo","Sawahan, Nganjuk • 07.00-17.00","IKON Nganjuk! Air terjun 105 meter, airnya dipercaya bikin awet muda.","Tiket Rp 10.000 | Parkir Rp 5.000","4.9","Air Terjun Sedudo Nganjuk"],
-["Air Terjun Singokromo","Sawahan, Nganjuk","Air terjun tersembunyi, suasana masih alami banget.","Tiket Rp 5.000 | Parkir Rp 3.000","4.7","Air Terjun Singokromo Nganjuk"],
-["Air Terjun Roro Kuning","Nganjuk","Air terjun + legenda Roro Kuning, adem banget.","Tiket Rp 5.000","4.6","Air Terjun Roro Kuning Nganjuk"],
-["Air Terjun Kedung Dowo","Sawahan, Nganjuk","Air terjun kecil, cocok buat main air anak.","Tiket Rp 5.000","4.5","Air Terjun Kedung Dowo Nganjuk"],
-["Air Terjun Sumbermiri","Nganjuk","Masih sepi, cocok buat healing.","Tiket Rp 5.000","4.5","Air Terjun Sumbermiri Nganjuk"],
-["Waduk Semantok","Rejoso, Nganjuk • 06.00-18.00","Waduk terbesar, view sunset paling cakep di Nganjuk!","Tiket Rp 5.000 | Perahu Rp 15.000","4.8","Waduk Semantok Nganjuk"],
-["Waduk Bening / Widas","Nganjuk","Waduk + spot mancing.","Tiket Rp 5.000","4.6","Waduk Bening Nganjuk"],
-["Embung Waru Jayeng","Nganjuk","Embung cantik, sore-sore rame anak muda.","Tiket Gratis","4.6","Embung Waru Jayeng Nganjuk"],
-["Embung Ngrowo","Nganjuk","Tempat santai + jogging pagi.","Tiket Gratis","4.5","Embung Ngrowo Nganjuk"],
-["Bendungan Semantok View","Rejoso, Nganjuk","Spot foto bendungan dari atas bukit.","Tiket Rp 5.000","4.7","Bendungan Semantok Nganjuk"],
-["Candi Lor","Loceret, Nganjuk","Candi peninggalan Mpu Sindok, sejarah Anjuk Ladang.","Tiket Rp 5.000","4.8","Candi Lor Nganjuk"],
-["Candi Ngetos","Ngetos, Nganjuk","Candi di tengah sawah, adem.","Tiket Rp 5.000","4.7","Candi Ngetos Nganjuk"],
-["Museum Anjuk Ladang","Nganjuk Kota","Museum sejarah Nganjuk, ada prasasti Anjuk Ladang.","Tiket Rp 5.000","4.7","Museum Anjuk Ladang Nganjuk"],
-["Prasasti Anjuk Ladang","Nganjuk Kota","Prasasti asal-usul nama Nganjuk.","Tiket Gratis","4.6","Prasasti Anjuk Ladang"],
-["Goa Margo Tresno","Nganjuk","Goa + hutan, cocok buat petualangan.","Tiket Rp 5.000","4.6","Goa Margo Tresno Nganjuk"],
-["Goa Macan","Nganjuk","Goa alami, masih jarang orang tau.","Tiket Rp 5.000","4.5","Goa Macan Nganjuk"],
-["Bukit Salju / Bukit Cinta","Sawahan, Nganjuk","Bukit view pegunungan, spot sunset.","Tiket Rp 5.000","4.8","Bukit Salju Nganjuk"],
-["Bukit Batu Songgong","Nganjuk","Bukit batu, view kota Nganjuk dari atas.","Tiket Rp 5.000","4.6","Bukit Batu Songgong Nganjuk"],
-["Bukit Ngelo","Nganjuk","Bukit + camping ground.","Tiket Rp 5.000 | Camping Rp 15.000","4.6","Bukit Ngelo Nganjuk"],
-["Bukit Tegalrejo","Nganjuk","Spot sunrise anak muda Nganjuk.","Tiket Rp 5.000","4.6","Bukit Tegalrejo Nganjuk"],
-["Alun-Alun Nganjuk","Nganjuk Kota • 24 Jam","Pusat kota, rame malam, banyak kuliner.","Tiket Gratis","4.8","Alun Alun Nganjuk"],
-["Taman Nyawiji","Nganjuk Kota","Taman kota, cocok buat keluarga.","Tiket Gratis","4.7","Taman Nyawiji Nganjuk"],
-["Hutan Kota Nganjuk","Nganjuk Kota","Hutan kota, adem buat jogging.","Tiket Gratis","4.6","Hutan Kota Nganjuk"],
-["Taman Rekreasi Anjuk Ladang","Nganjuk Kota","Taman + wahana anak.","Tiket Rp 10.000","4.6","Taman Rekreasi Anjuk Ladang Nganjuk"],
-["Taman Pintar Nganjuk","Nganjuk Kota","Taman edukasi anak.","Tiket Rp 5.000","4.6","Taman Pintar Nganjuk"],
-["Sendang Putri Wilis","Nganjuk","Sendang / mata air, airnya jernih.","Tiket Rp 5.000","4.6","Sendang Putri Wilis Nganjuk"],
-["Sendang Bidadari","Nganjuk","Sendang cantik, mitos bidadari.","Tiket Rp 5.000","4.5","Sendang Bidadari Nganjuk"],
-["Agrowisata Margo Tresno","Nganjuk","Agrowisata + petik buah.","Tiket Rp 10.000","4.7","Agrowisata Margo Tresno Nganjuk"],
-["Kampung Sawah Nganjuk","Nganjuk","Makan di tengah sawah, view gunung.","Tiket Gratis | Makan Rp 15.000","4.7","Kampung Sawah Nganjuk"],
-["Kebun Teh Nganjuk","Sawahan, Nganjuk","Kebun teh hijau, sejuk.","Tiket Rp 5.000","4.7","Kebun Teh Nganjuk"],
-["Hutan Pinus Nganjuk","Sawahan, Nganjuk","Hutan pinus, spot foto + camping.","Tiket Rp 5.000","4.8","Hutan Pinus Nganjuk"],
-["Bumi Perkemahan Nganjuk","Sawahan, Nganjuk","Camping + outbound.","Tiket Rp 10.000 | Camping Rp 20.000","4.6","Bumi Perkemahan Nganjuk"],
-["Kolam Renang Tirta Jaya","Nganjuk Kota","Kolam renang keluarga.","Tiket Rp 15.000","4.6","Kolam Renang Nganjuk"],
-["Waterpark Nganjuk","Nganjuk Kota","Waterpark anak.","Tiket Rp 20.000","4.6","Waterpark Nganjuk"],
-["Pasar Wage Nganjuk","Nganjuk Kota","Pasar tradisional, wisata kuliner + oleh-oleh.","Tiket Gratis","4.7","Pasar Wage Nganjuk"],
-["Pasar Gondang Nganjuk","Gondang, Nganjuk","Pasar + kuliner Dumbleg.","Tiket Gratis","4.6","Pasar Gondang Nganjuk"],
-["Kampung Batik Nganjuk","Nganjuk Kota","Belajar batik khas Nganjuk.","Tiket Rp 10.000","4.6","Kampung Batik Nganjuk"],
-["Sentra Kerajinan Bambu","Nganjuk","Kerajinan bambu, bisa beli oleh-oleh.","Tiket Gratis","4.5","Kerajinan Bambu Nganjuk"],
-["Desa Wisata Nganjuk","Nganjuk","Desa wisata, homestay + budaya.","Tiket Rp 10.000","4.7","Desa Wisata Nganjuk"],
-["Wisata Malam Alun-Alun","Nganjuk Kota • Malam","Lampu-lampu + kuliner malam.","Tiket Gratis","4.8","Wisata Malam Alun Alun Nganjuk"],
-["Angkringan View Sawah","Nganjuk • Malam","Ngopi view sawah + lampu kota.","Kopi Rp 5.000","4.7","Angkringan Nganjuk"],
-["Cafe View Gunung Nganjuk","Sawahan, Nganjuk","Nongkrong view gunung Wilis.","Kopi Rp 15.000","4.8","Cafe Nganjuk"],
-["Spot Foto Jembatan Semantok","Rejoso, Nganjuk","Jembatan + waduk, spot foto viral.","Tiket Gratis","4.7","Jembatan Semantok Nganjuk"],
-["Puncak Wilis Nganjuk","Sawahan, Nganjuk","Puncak view Wilis, pendakian ringan.","Tiket Rp 10.000","4.8","Puncak Wilis Nganjuk"],
-["Gunung Wilis Via Nganjuk","Sawahan, Nganjuk","Jalur pendakian Gunung Wilis.","Tiket Rp 15.000","4.8","Gunung Wilis Nganjuk"],
-["Air Terjun Coban Rondo Nganjuk","Nganjuk","Air terjun kecil, sepi.","Tiket Rp 5.000","4.5","Coban Rondo Nganjuk"],
-["Sungai Widas","Nganjuk","Sungai + spot mancing + piknik.","Tiket Gratis","4.5","Sungai Widas Nganjuk"],
-["Pemandian Air Hangat Nganjuk","Nganjuk","Pemandian air hangat alami.","Tiket Rp 10.000","4.6","Pemandian Air Hangat Nganjuk"],
-["Taman Bunga Nganjuk","Nganjuk","Taman bunga warna-warni, spot foto.","Tiket Rp 10.000","4.7","Taman Bunga Nganjuk"],
-["Kebun Buah Naga Nganjuk","Nganjuk","Kebun buah naga, bisa petik sendiri.","Tiket Rp 5.000","4.6","Kebun Buah Naga Nganjuk"]
+["Air Terjun Sedudo","Sawahan, Nganjuk","Jl. Raya Sedudo, Sawahan, Kab. Nganjuk, Jawa Timur 64475","4.8","Air terjun ikonik 105m, paling terkenal."],
+["Air Terjun Singokromo","Sawahan, Nganjuk","Dusun Singokromo, Sawahan, Nganjuk","4.6","Masih alami, di lereng Wilis."],
+["Air Terjun Roro Kuning","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.7","Legenda Roro Kuning, air merambat."],
+["Air Terjun Kedung Dowo","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.5","Air terjun tersembunyi."],
+["Air Terjun Sumbermiri","Rejoso, Nganjuk","Rejoso, Kab. Nganjuk","4.4","Sejuk, cocok camping."],
+["Waduk Semantok","Rejoso, Nganjuk","Rejoso, Kab. Nganjuk","4.9","Bendungan terpanjang di Indonesia!"],
+["Waduk Bening","Nganjuk","Waduk Bening, Kab. Nganjuk","4.6","Perahu & sunset."],
+["Embung Waru Jayeng","Tanjunganom, Nganjuk","Waru Jayeng, Tanjunganom, Nganjuk","4.3","Spot sore, nongkrong."],
+["Embung Ngrowo","Tanjunganom, Nganjuk","Ngrowo, Tanjunganom, Nganjuk","4.2","Embung baru, foto-foto."],
+["Bendungan Semantok View","Rejoso, Nganjuk","Rejoso, Kab. Nganjuk","4.8","View bendungan dari atas."],
+["Candi Lor","Loceret, Nganjuk","Candirejo, Loceret, Nganjuk","4.7","Candi bata + pohon di atasnya."],
+["Candi Ngetos","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.7","Peninggalan Majapahit, ukiran Kala."],
+["Museum Anjuk Ladang","Nganjuk Kota","Jl. Gatot Subroto No.1, Nganjuk","4.6","Sejarah Anjuk Ladang."],
+["Prasasti Anjuk Ladang","Nganjuk Kota","Jl. Gatot Subroto, Nganjuk","4.5","Prasasti 937 M."],
+["Goa Margo Tresno","Ngluyu, Nganjuk","Ngluyu, Kab. Nganjuk","4.5","Goa + gerbang kelelawar."],
+["Goa Macan","Ngluyu, Nganjuk","Ngluyu, Kab. Nganjuk","4.3","Goa petualangan."],
+["Bukit Cinta","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.6","Panorama sawah & bukit."],
+["Bukit Salju / Bukit Batu","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.6","Hutan pinus + payung warna-warni."],
+["Bukit Ngelo","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.4","Sunset point."],
+["Bukit Tegalrejo","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.4","View Wilis."],
+["Alun-Alun Nganjuk","Nganjuk Kota","Jl. Ahmad Yani, Nganjuk","4.8","Pusat kota, monumen, kuliner malam."],
+["Taman Nyawiji","Nganjuk Kota","Jl. Diponegoro, Nganjuk","4.7","Taman keluarga, lampu warna-warni."],
+["Hutan Kota Nganjuk","Nganjuk Kota","Jl. Raya Nganjuk","4.3","Jogging & hijau."],
+["Taman Rekreasi Anjuk Ladang","Nganjuk Kota","Jl. Anjuk Ladang, Nganjuk","4.5","Taman bermain keluarga."],
+["Taman Pintar Nganjuk","Nganjuk Kota","Jl. Panglima Sudirman, Nganjuk","4.4","Edukasi anak."],
+["Sendang Putri Wilis","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.6","Air jernih alami."],
+["Sendang Bidadari","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.4","Sendang sejuk."],
+["Agrowisata Sawahan","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.5","Petik buah & sayur."],
+["Kampung Sawah","Tanjunganom, Nganjuk","Tanjunganom, Nganjuk","4.4","Sawah + kuliner."],
+["Kebun Teh Nganjuk","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.7","Hamparan teh hijau."],
+["Hutan Pinus Jolotundo","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.7","Camping di pinus."],
+["Bumi Perkemahan","Ngetos, Nganjuk","Ngetos, Kab. Nganjuk","4.4","Camping keluarga."],
+["Kolam Renang Tirta","Nganjuk Kota","Jl. Raya Nganjuk","4.3","Renang anak."],
+["Waterpark Nganjuk","Nganjuk Kota","Jl. Raya Nganjuk","4.4","Seluncuran air."],
+["Pasar Wage Nganjuk","Nganjuk Kota","Jl. Pasar Wage, Nganjuk","4.6","Pasar legendaris, kuliner pagi."],
+["Pasar Gondang","Gondang, Nganjuk","Gondang, Kab. Nganjuk","4.3","Pasar tradisional."],
+["Kampung Batik","Nganjuk Kota","Jl. Batik, Nganjuk","4.5","Batik khas Nganjuk."],
+["Sentra Bambu","Gondang, Nganjuk","Gondang, Kab. Nganjuk","4.4","Kerajinan bambu."],
+["Desa Wisata","Nganjuk","Kab. Nganjuk","4.5","Desa wisata alam."],
+["Wisata Malam Nganjuk","Nganjuk Kota","Alun-Alun Nganjuk","4.6","Lampu kota malam."],
+["Angkringan Nganjuk","Nganjuk Kota","Jl. Ahmad Yani, Nganjuk","4.5","Nongkrong malam."],
+["Cafe View Sawah","Tanjunganom, Nganjuk","Tanjunganom, Nganjuk","4.6","Ngopi view sawah."],
+["Jembatan Semantok","Rejoso, Nganjuk","Rejoso, Kab. Nganjuk","4.7","Jembatan bendungan."],
+["Puncak Wilis","Ngetos, Nganjuk","Gn. Wilis via Ngetos","4.8","Puncak 2563 mdpl."],
+["Gunung Wilis","Ngetos, Nganjuk","Gn. Wilis, Nganjuk","4.8","Gunung legendaris."],
+["Coban Kecil","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.3","Air terjun kecil."],
+["Sungai Widas","Nganjuk","Sungai Widas, Nganjuk","4.2","Sungai & jembatan."],
+["Air Hangat","Sawahan, Nganjuk","Sawahan, Kab. Nganjuk","4.4","Pemandian air hangat."],
+["Taman Bunga Nganjuk","Nganjuk Kota","Jl. Raya Nganjuk","4.5","Taman bunga foto."],
+["Kebun Buah Naga","Gondang, Nganjuk","Gondang, Kab. Nganjuk","4.5","Petik buah naga."]
 ];
-function render(list){
-  document.getElementById('list').innerHTML = list.map((d)=>{
-    let idx = data.indexOf(d);
-    let picsum = "https://picsum.photos/seed/wisata"+idx+"/800/400";
-    return `<div class="card"><img src="${picsum}" alt="${d[0]}" loading="lazy"><h3>${idx+1}. ${d[0]} <span class="star">★ ${d[4]}</span></h3><small>${d[1]}<br>${d[2]}</small><div class="menu">${d[3].split('|').join('<br>')}</div><a class="map" href="https://www.google.com/maps/search/${encodeURIComponent(d[5])}" target="_blank">📍 Lihat Maps</a></div>`;
-  }).join('');
-}
-function filter(){
-  const q = document.getElementById('cari').value.toLowerCase();
-  render(data.filter(d=>d.join(' ').toLowerCase().includes(q)));
-}
+function getKomen(i){try{return JSON.parse(localStorage.getItem("komen_wisata_"+i)||"[]")}catch(e){return[]}}
+function getRate(i){return localStorage.getItem("rate_wisata_"+i)||""}
+function setRate(i,v){localStorage.setItem("rate_wisata_"+i,v);render(data)}
+function addKomen(i){let inp=document.getElementById("in"+i);let nama=document.getElementById("nama"+i);if(!inp.value.trim())return alert("Tulis komentar dulu met!");let arr=getKomen(i);arr.push({n:nama.value||"Pengunjung",t:inp.value});localStorage.setItem("komen_wisata_"+i,JSON.stringify(arr));render(data)}
+function render(arr){document.getElementById("list").innerHTML=arr.map(d=>{let idx=data.indexOf(d);let img=fotoAsli[idx]||"https://picsum.photos/seed/nganjuk"+idx+"/800/400";let label=fotoAsli[idx]?"📸 FOTO ASLI":"🖼️ ILUSTRASI";let komen=getKomen(idx);let rate=getRate(idx);let stars=[1,2,3,4,5].map(s=>`<button onclick="setRate(${idx},${s})">${s<=rate?"⭐":"☆"}</button>`).join("");return `<div class="card"><img src="${img}" onerror="this.src='https://picsum.photos/seed/nganjuk${idx}/800/400'"><div class="t"><b>${idx+1}. ${d[0]}</b><small>${d[3]}</small><div class="alamat">📍 ${d[2]}</div><div class="rating">⭐ ${d[3]} / 5.0 ${label}</div><div class="stars">${stars} <small>${rate?"Kamu kasih "+rate+" ⭐":"Kasih rating!"}</small></div><a class="btn btn-map" href="https://www.google.com/maps/search/${encodeURIComponent(d[0]+' Nganjuk')}" target="_blank">📍 Buka di Google Maps</a><div class="komentar"><h4>💬 Komentar (${komen.length})</h4><div class="komen-list">${komen.length?komen.map(k=>`<div><b>${k.n}:</b> ${k.t}</div>`).join(""):"<small>Belum ada komentar. Jadi yang pertama!</small>"}</div><input class="komen-input" id="nama${idx}" placeholder="Nama kamu..."><input class="komen-input" id="in${idx}" placeholder="Tulis pengalaman kamu di sini..."><button class="btn-komen" onclick="addKomen(${idx})">Kirim Komentar</button></div></div></div>`}).join("")}
+function filter(){let q=document.getElementById("cari").value.toLowerCase();render(data.filter(d=>d[0].toLowerCase().includes(q)||d[1].toLowerCase().includes(q)||d[2].toLowerCase().includes(q)))}
 render(data);
-</script>
-</body></html>
+</script></body></html>
