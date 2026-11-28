@@ -4,737 +4,267 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a7a42">
-  <title>50 Kuliner Nganjuk - Dari 1940 Sampai Sekarang | KRAKK NGANJUK</title>
-  <meta name="description" content="Daftar 50 kuliner khas Nganjuk: Nasi Becek Pojok, Pecel Tumpang, Dumbleg, Bakso Tetelan, dan lainnya. Lengkap dengan lokasi, harga, dan foto.">
-  <meta name="keywords" content="kuliner Nganjuk, nasi becek, pecel tumpang, dumbleg, makanan khas Nganjuk">
-  <meta property="og:title" content="50 Kuliner Nganjuk - Dari 1940 Sampai Sekarang">
-  <meta property="og:description" content="Daftar 50 kuliner khas Nganjuk lengkap dengan lokasi & harga.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://krakk-official.github.io/web/kuliner50.html">
-  <meta property="og:locale" content="id_ID">
+  <title>50 Kuliner Nganjuk Terbaru | KRAKK NGANJUK</title>
+  <meta name="description" content="Daftar 50 kuliner khas Nganjuk: Nasi Becek, Sate Ayam, Wajik Kletik, Dawet Srugut, dan lainnya. Lengkap dengan alamat dan rute Maps.">
+  
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    :root { --green: #0a7a42; --green-dark: #075c31; --orange: #ff8c00; --blue: #1a73e8; --wa: #25D366; --text: #222; --text-muted: #555; --bg: #f2f2f2; --radius: 14px; --max-width: 640px; }
+    :root { --green: #0a7a42; --green-dark: #075c31; --orange: #ff8c00; --blue: #1a73e8; --text: #222; --text-muted: #555; --bg: #f2f2f2; --radius: 14px; --max-width: 640px; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
     a { text-decoration: none; color: inherit; }
-    a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
-
+    
+    /* HEADER */
     header { background: var(--green); color: #fff; padding: 12px 16px 16px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
-    header .back-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: #fff; background: rgba(255,255,255,0.15); padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; transition: background 0.2s; }
-    header .back-link:hover, header .back-link:focus-visible { background: rgba(255,255,255,0.3); }
+    header .back-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: #fff; background: rgba(255,255,255,0.15); padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
     header h1 { font-size: clamp(1.1rem, 4vw, 1.3rem); letter-spacing: 0.5px; line-height: 1.25; }
     header p { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
 
-    .list-wrap { max-width: var(--max-width); margin: 0 auto; padding: 12px; }
-    .card { background: #fff; border-radius: var(--radius); padding: 0; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
-    .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(10,122,66,0.12); }
-    .card-photo { width: 100%; height: 180px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #999; font-size: 0.75rem; font-weight: 600; position: relative; overflow: hidden; }
-    .card-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .card-photo .placeholder-text { position: absolute; text-align: center; padding: 0 16px; line-height: 1.4; }
-    .card-body { padding: 14px 16px; }
-    .card h3 { font-size: 0.95rem; line-height: 1.35; margin-bottom: 4px; color: var(--text); }
-    .card p { font-size: 0.83rem; color: var(--text-muted); line-height: 1.55; }
-    .card p b { color: #333; font-weight: 700; }
+    /* TOOLBAR (SEARCH & FILTER) */
+    .toolbar { background: #fff; padding: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: sticky; top: 62px; z-index: 99; }
+    .search-box { width: 100%; padding: 10px 14px; border: 2px solid #ddd; border-radius: 20px; font-size: 0.85rem; outline: none; transition: border-color 0.2s; }
+    .search-box:focus { border-color: var(--green); }
+    .filter-row { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; scrollbar-width: none; }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-btn { background: #f2f2f2; border: none; padding: 6px 14px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); cursor: pointer; white-space: nowrap; transition: 0.2s; }
+    .filter-btn.active { background: var(--green); color: #fff; }
 
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
-    .map, .tel { display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #fff; transition: background 0.2s, transform 0.15s; -webkit-tap-highlight-color: transparent; }
-    .map { background: var(--blue); } .map:hover, .map:focus-visible { background: #1558b8; }
-    .tel { background: var(--wa); } .tel:hover, .tel:focus-visible { background: #1da851; }
-    .map:active, .tel:active { transform: scale(0.97); }
+    /* WRAP & CARD */
+    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 12px; }
+    .card { background: #fff; border-radius: var(--radius); padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+    .card h2 { font-size: 1.1rem; line-height: 1.3; color: var(--text); }
+    .tag { background: #e8f5ee; color: var(--green); font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 20px; white-space: nowrap; }
+    
+    .desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; }
+    
+    /* INFO GRID */
+    .info-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; background: #f9f9f9; padding: 10px; border-radius: 8px; }
+    .info-item { font-size: 0.75rem; color: #444; }
+    .info-item b { display: block; font-size: 0.65rem; color: #888; text-transform: uppercase; margin-bottom: 2px; }
 
-    .back { display: block; text-align: center; background: #eee; color: #222; font-weight: 700; font-size: 0.9rem; padding: 14px; border-radius: 10px; margin: 16px 0 0; transition: background 0.2s; }
-    .back:hover, .back:focus-visible { background: #ddd; }
-    .disclaimer { background: #fff7e6; border-left: 4px solid var(--orange); color: #8a5a00; font-size: 0.78rem; line-height: 1.5; padding: 10px 12px; margin-top: 16px; border-radius: 8px; }
-    .disclaimer b { color: #6b4600; }
-    footer { background: #111; color: #aaa; text-align: center; padding: 20px 16px; font-size: 0.78rem; line-height: 1.7; margin-top: 20px; }
-    footer strong { color: #ddd; }
+    /* RATING & KOMENTAR */
+    .review-section { border-top: 1px dashed #ddd; padding-top: 10px; margin-bottom: 12px; }
+    .stars { display: flex; gap: 4px; font-size: 1.2rem; cursor: pointer; color: #ccc; }
+    .stars span.active { color: #ffb400; }
+    .review-text { font-size: 0.75rem; color: #888; margin-top: 4px; }
+    
+    .comment-box { display: flex; gap: 6px; margin-top: 8px; }
+    .comment-input { flex: 1; padding: 8px; border: 1px solid #ddd; border-radius: 8px; font-size: 0.8rem; outline: none; }
+    .comment-btn { background: var(--green); color: #fff; border: none; padding: 8px 12px; border-radius: 8px; font-weight: bold; font-size: 0.75rem; cursor: pointer; }
+    .comment-list { margin-top: 10px; font-size: 0.75rem; color: #444; }
+    .comment-item { background: #f2f2f2; padding: 6px 10px; border-radius: 6px; margin-bottom: 4px; }
 
+    /* TOMBOL AKSI */
+    .action-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 10px 16px; border-radius: 10px; font-size: 0.8rem; font-weight: 700; color: #fff; flex: 1; transition: transform 0.15s; }
+    .btn:active { transform: scale(0.97); }
+    .btn-maps { background: var(--blue); }
+    .btn-wa { background: #25D366; }
+
+    .back { display: block; text-align: center; background: #eee; color: #222; font-weight: 700; font-size: 0.9rem; padding: 14px; border-radius: 10px; margin: 16px 0 0; }
+    footer { background: #111; color: #aaa; text-align: center; padding: 20px 16px; font-size: 0.75rem; line-height: 1.7; margin-top: 20px; }
+    
     @media (min-width: 768px) {
-      header { padding: 16px 20px 20px; } header h1 { font-size: 1.5rem; } header p { font-size: 0.85rem; }
-      .list-wrap { padding: 16px; } .card-photo { height: 220px; } .card-body { padding: 18px 20px; }
-      .card h3 { font-size: 1.05rem; } .card p { font-size: 0.9rem; }
-      .map, .tel { font-size: 0.8rem; padding: 8px 16px; } .back { font-size: 1rem; padding: 16px; } footer { font-size: 0.85rem; }
+      .toolbar { top: 68px; } .card { padding: 20px; } .card h2 { font-size: 1.2rem; }
+      .info-grid { gap: 12px; }
     }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   </style>
 </head>
 <body>
 
-<header role="banner">
-  <a class="back-link" href="index.html">⬅ Kembali ke Beranda</a>
-  <h1>🍜 KULINER NGANJUK</h1>
-  <p>50 Kuliner — Dari 1940 Sampai Sekarang</p>
-</header>
+  <header role="banner">
+    <a class="back-link" href="index.html">⬅ Kembali ke Beranda</a>
+    <h1>🍜 KULINER NGANJUK</h1>
+    <p>50 Kuliner Khas & Jajanan</p>
+  </header>
 
-<main class="list-wrap">
+  <div class="toolbar">
+    <input type="text" id="searchInput" class="search-box" placeholder="Cari nama kuliner...">
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" onclick="filterCategory('SEMUA', this)">Semua</button>
+      <button class="filter-btn" onclick="filterCategory('MAKANAN', this)">Makanan</button>
+      <button class="filter-btn" onclick="filterCategory('MINUMAN', this)">Minuman</button>
+      <button class="filter-btn" onclick="filterCategory('JAJANAN', this)">Jajanan / Kue</button>
+    </div>
+  </div>
 
-<!-- 1 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/nasi-becek-pojok.jpg" alt="Nasi Becek Pojok Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Nasi Becek Pojok</span>
-  </div>
-  <div class="card-body">
-    <h3>1. Nasi Becek & Sate Kambing Pojok</h3>
-    <p>📍 Jl. Dr. Soetomo, Payaman • Sejak 1940<br>Ikon Nganjuk! Kuah gulai kambing kental, disajikan dengan sate kambing empuk.<br><b>MENU:</b> Nasi Becek Rp 18.000 | Sate Kambing Rp 20.000 | Es Dawet Rp 10.000<br>⭐ Rating 4.9</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Becek+Pojok+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+  <main class="wrap" id="kulinerContainer">
+    <!-- Data akan dimuat oleh JavaScript di bawah -->
+  </main>
 
-<!-- 2 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/nasi-becek-suprapti.jpg" alt="Nasi Becek Bu Suprapti" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Nasi Becek Bu Suprapti</span>
-  </div>
-  <div class="card-body">
-    <h3>2. Nasi Becek Bu Suprapti</h3>
-    <p>📍 Jl. A. Yani • Sejak 1940 (generasi ke-3 Kasan Jedor)<br><b>MENU:</b> Nasi Becek Rp 15.000 | + Sate Rp 25.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Becek+Bu+Suprapti+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+  <footer>
+    <strong>KRAKK NGANJUK</strong><br>
+    © <span id="tahun"></span> — Harga bisa berubah.<br>
+    Foto & rute diverifikasi via Google Maps.
+  </footer>
 
-<!-- 3 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pecel-tumpang.jpg" alt="Pecel Tumpang Bu Reso" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pecel Tumpang Bu Reso</span>
-  </div>
-  <div class="card-body">
-    <h3>3. Pecel Tumpang Bu Reso</h3>
-    <p>📍 Jl. Ahmad Yani No. 24, Kertosono (arah Nganjuk) • 1975<br><b>MENU:</b> Pecel Tumpang Rp 10.000 | + Telur Asin Rp 14.000<br>⭐ 4.9</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Pecel+Tumpang+Bu+Reso+Kertosono+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+  <script>
+    document.getElementById('tahun').textContent = new Date().getFullYear();
 
-<!-- 4 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/dumbleg.jpg" alt="Dumbleg Khas Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Dumbleg</span>
-  </div>
-  <div class="card-body">
-    <h3>4. Dumbleg Khas Nganjuk</h3>
-    <p>📍 Pasar Kliwon Rejoso / Pasar Pon Gondang (pagi, 5 hari sekali)<br>Dibungkus pelepah pinang, rasa manis legit. Tersedia merah & putih.<br><b>MENU:</b> Dumbleg Merah Rp 9.000 | Putih Rp 10.000 | Paket isi 5 Rp 45.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Pasar+Gondang+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    // DATABASE 50 KULINER (Diperbarui dengan data spesifik Nganjuk)
+    const dataKuliner = [
+      { id: 1, nama: "Nasi Becek", kat: "MAKANAN", desc: "Nasi + kuah becek di piring", alamat: "Nganjuk" },
+      { id: 2, nama: "Sate Ayam", kat: "MAKANAN", desc: "Sate tusuk + bumbu kacang", alamat: "Nganjuk" },
+      { id: 3, nama: "Wajik Kletik", kat: "JAJANAN", desc: "Wajik kotak dibungkus", alamat: "Nganjuk" },
+      { id: 4, nama: "Nasi Pecel", kat: "MAKANAN", desc: "Nasi pecel + peyek", alamat: "Nganjuk" },
+      { id: 5, nama: "Soto Ceker Pak Yon", kat: "MAKANAN", desc: "Soto ceker favorit sarapan di pusat kota.", alamat: "Jl. Ahmad Yani, Pasar Wage" },
+      { id: 6, nama: "Nasi Tumpang", kat: "MAKANAN", desc: "Nasi + sayur tumpang", alamat: "Nganjuk" },
+      { id: 7, nama: "Rawon", kat: "MAKANAN", desc: "Rawon hitam mangkok", alamat: "Nganjuk" },
+      { id: 8, nama: "Gule Kambing", kat: "MAKANAN", desc: "Gule mangkok", alamat: "Nganjuk" },
+      { id: 9, nama: "Bakso", kat: "MAKANAN", desc: "Bakso mangkok + urat", alamat: "Nganjuk" },
+      { id: 10, nama: "Mie Ayam", kat: "MAKANAN", desc: "Mie ayam mangkok", alamat: "Nganjuk" },
+      { id: 11, nama: "Kerupuk Pecel Bu Penik", kat: "JAJANAN", desc: "Viral sejak 1998, sambal pecel disajikan dengan kerupuk.", alamat: "Jl. Merapi, Desa Besuk, Loceret" },
+      { id: 12, nama: "Ayam Goreng Kremes", kat: "MAKANAN", desc: "Ayam goreng + kremes", alamat: "Nganjuk" },
+      { id: 13, nama: "Ayam Geprek", kat: "MAKANAN", desc: "Ayam geprek + sambal", alamat: "Nganjuk" },
+      { id: 14, nama: "Sego Kucing", kat: "MAKANAN", desc: "Nasi kucing bungkus kecil", alamat: "Angkringan Nganjuk" },
+      { id: 15, nama: "Dawet Srugut", kat: "MINUMAN", desc: "Dawet gelas", alamat: "Sukomoro, Nganjuk" },
+      { id: 16, nama: "Es Teler", kat: "MINUMAN", desc: "Es teler gelas", alamat: "Nganjuk" },
+      { id: 17, nama: "Es Campur", kat: "MINUMAN", desc: "Es campur mangkok", alamat: "Nganjuk" },
+      { id: 18, nama: "Jenang Grendul", kat: "JAJANAN", desc: "Jenang mangkok", alamat: "Nganjuk" },
+      { id: 19, nama: "Klepon", kat: "JAJANAN", desc: "Klepon hijau", alamat: "Nganjuk" },
+      { id: 20, nama: "Getuk", kat: "JAJANAN", desc: "Getuk potong", alamat: "Nganjuk" },
+      { id: 21, nama: "Asem-Asem Kambing Bu Harsuni", kat: "MAKANAN", desc: "Legendaris generasi ke-4, kuah asam segar dari daun kedondong.", alamat: "Dusun Putuk Wetan, Gampeng, Ngluyu" },
+      { id: 22, nama: "Lontong Balap", kat: "MAKANAN", desc: "Lontong + tahu", alamat: "Nganjuk" },
+      { id: 23, nama: "Tahu Campur", kat: "MAKANAN", desc: "Tahu campur mangkok", alamat: "Nganjuk" },
+      { id: 24, nama: "Tahu Tek", kat: "MAKANAN", desc: "Tahu tek piring", alamat: "Nganjuk" },
+      { id: 25, nama: "Rujak Cingur", kat: "MAKANAN", desc: "Rujak piring", alamat: "Nganjuk" },
+      { id: 26, nama: "Rujak Buah", kat: "MAKANAN", desc: "Rujak buah", alamat: "Nganjuk" },
+      { id: 27, nama: "Gudeg Bu Ucik", kat: "MAKANAN", desc: "Gudeg khas Nganjuk dengan rasa manis gurih unik.", alamat: "Payaman (area Pasar Wage)" },
+      { id: 28, nama: "Ayam Bakar", kat: "MAKANAN", desc: "Ayam bakar piring", alamat: "Nganjuk" },
+      { id: 29, nama: "Bebek Goreng", kat: "MAKANAN", desc: "Bebek goreng", alamat: "Nganjuk" },
+      { id: 30, nama: "Ikan Bakar", kat: "MAKANAN", desc: "Ikan bakar piring", alamat: "Nganjuk" },
+      { id: 31, nama: "Sate Kambing", kat: "MAKANAN", desc: "Sate kambing tusuk", alamat: "Nganjuk" },
+      { id: 32, nama: "Sate Sapi", kat: "MAKANAN", desc: "Sate sapi", alamat: "Nganjuk" },
+      { id: 33, nama: "Bakso Bakar", kat: "MAKANAN", desc: "Bakso tusuk bakar", alamat: "Nganjuk" },
+      { id: 34, nama: "Siomay", kat: "MAKANAN", desc: "Siomay piring", alamat: "Nganjuk" },
+      { id: 35, nama: "Batagor", kat: "MAKANAN", desc: "Batagor + bumbu", alamat: "Nganjuk" },
+      { id: 36, nama: "Cilok", kat: "MAKANAN", desc: "Cilok tusuk", alamat: "Nganjuk" },
+      { id: 37, nama: "Seblak", kat: "MAKANAN", desc: "Seblak mangkok", alamat: "Nganjuk" },
+      { id: 38, nama: "Dimsum", kat: "MAKANAN", desc: "Dimsum kukus", alamat: "Nganjuk" },
+      { id: 39, nama: "Mafia Cheese", kat: "MAKANAN", desc: "Makaroni dan sosis dibakar di atas keju raksasa.", alamat: "Pasar GOR Bung Karno, Nganjuk" },
+      { id: 40, nama: "Burger", kat: "MAKANAN", desc: "Burger", alamat: "Nganjuk" },
+      { id: 41, nama: "Nasi Pecel Mbok Emi", kat: "MAKANAN", desc: "Pecel legendaris, bumbu kacang kental dan rempeyek renyah.", alamat: "Jl. Dr. Sutomo (dekat Pasar Wage)" },
+      { id: 42, nama: "Martabak", kat: "JAJANAN", desc: "Martabak potong", alamat: "Nganjuk" },
+      { id: 43, nama: "Terang Bulan", kat: "JAJANAN", desc: "Terang bulan keju", alamat: "Nganjuk" },
+      { id: 44, nama: "Kue Putu", kat: "JAJANAN", desc: "Putu bambu", alamat: "Nganjuk" },
+      { id: 45, nama: "Serabi", kat: "JAJANAN", desc: "Serabi", alamat: "Nganjuk" },
+      { id: 46, nama: "Apem", kat: "JAJANAN", desc: "Apem kukus", alamat: "Nganjuk" },
+      { id: 47, nama: "Onde-Onde", kat: "JAJANAN", desc: "Onde-onde wijen", alamat: "Nganjuk" },
+      { id: 48, nama: "Lapis Legit", kat: "JAJANAN", desc: "Lapis potong", alamat: "Nganjuk" },
+      { id: 49, nama: "Kue Leker", kat: "JAJANAN", desc: "Leker lipat", alamat: "Nganjuk" },
+      { id: 50, nama: "Kopi Nganjuk", kat: "MINUMAN", desc: "Kopi gelas / cangkir", alamat: "Nganjuk" }
+    ];
 
-<!-- 5 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/sego-banting.jpg" alt="Sego Banting Warung Dipo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Sego Banting</span>
-  </div>
-  <div class="card-body">
-    <h3>5. Sego Banting Warung Dipo</h3>
-    <p>📍 Jl. Ahmad Yani No. 123, Nganjuk • Buka 04.00–15.00<br><b>MENU:</b> Sego Banting Rp 5.000 | + Sate Usus Rp 10.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Warung+Dipo+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    const container = document.getElementById('kulinerContainer');
+    const searchInput = document.getElementById('searchInput');
+    let currentCategory = 'SEMUA';
 
-<!-- 6 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pecel-pincuk.jpg" alt="Nasi Pecel Pincuk Mbak Tutik" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pecel Pincuk</span>
-  </div>
-  <div class="card-body">
-    <h3>6. Nasi Pecel Pincuk Mbak Tutik</h3>
-    <p>📍 Jl. Raya Kediri–Nganjuk, Loceret<br><b>MENU:</b> Pecel Pincuk Rp 10.000 | + Ayam Rp 18.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Pecel+Pincuk+Mbak+Tutik+Loceret" target="_blank" rel="noopener">📍 MAPS</a> <a class="tel" href="tel:6281233484933">📞 TELEPON</a></div>
-  </div>
-</div>
+    // FUNGSI RENDER KARTU
+    function renderCards(data) {
+      container.innerHTML = '';
+      if (data.length === 0) {
+        container.innerHTML = '<p style="text-align:center; padding:20px; color:#888;">Kuliner tidak ditemukan.</p>';
+        return;
+      }
 
-<!-- 7 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/sate-ayam.jpg" alt="Sate Ayam Mbok Berek" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Sate Ayam</span>
-  </div>
-  <div class="card-body">
-    <h3>7. Sate Ayam Mbok Berek</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Sate Ayam 10 tusuk Rp 15.000 | + Lontong Rp 18.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Sate+Ayam+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+      data.forEach(k => {
+        const savedRating = localStorage.getItem('rating_' + k.id) || 0;
+        const savedComments = JSON.parse(localStorage.getItem('komentar_' + k.id) || '[]');
+        
+        let starsHTML = '';
+        for (let i = 1; i <= 5; i++) {
+          starsHTML += `<span onclick="setRating(${k.id}, ${i})" class="${i <= savedRating ? 'active' : ''}">★</span>`;
+        }
 
-<!-- 8 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/sate-kelinci.jpg" alt="Sate Kelinci Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Sate Kelinci</span>
-  </div>
-  <div class="card-body">
-    <h3>8. Sate Kelinci Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Sate Kelinci Rp 20.000 | Tongseng Rp 22.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Sate+Kelinci+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+        let commentsHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+        const mapsUrl = `https://www.google.com/maps/search/${encodeURIComponent(k.nama + ' ' + k.alamat)}`;
+        const waUrl = `https://wa.me/?text=${encodeURIComponent('Halo, saya mau tanya rute ke ' + k.nama + ' ' + k.alamat)}`;
 
-<!-- 9 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/asem-asem-bu-djum.jpg" alt="Asem-asem Kambing Bu Djum" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Asem-asem Bu Djum</span>
-  </div>
-  <div class="card-body">
-    <h3>9. Asem-Asem Kambing Bu Djum</h3>
-    <p>📍 Jl. Lurah Surodarmo, Cangkringan, Nganjuk • Sejak 1982<br>Kuah asam segar dari daun kedondong.<br><b>MENU:</b> Asem-Asem Kambing Rp 49.000–50.000<br>⭐ Legendaris</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Asem+Asem+Kambing+Bu+Djum+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-header">
+            <h2>${k.id}. ${k.nama}</h2>
+            <span class="tag">${k.kat}</span>
+          </div>
+          <p class="desc">${k.desc}</p>
+          
+          <div class="info-grid">
+            <div class="info-item"><b>📍 Area</b> ${k.alamat}</div>
+          </div>
 
-<!-- 10 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/gethuk-pisang.jpg" alt="Gethuk Pisang Mulya Rasa" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Gethuk Pisang</span>
-  </div>
-  <div class="card-body">
-    <h3>10. Gethuk Pisang Mulya Rasa</h3>
-    <p>📍 Desa Watudandang, Prambon, Nganjuk • Sejak 2001<br>Oleh-oleh khas, tekstur kenyal manis.<br><b>MENU:</b> Gethuk Rp 8.000 | Paket isi 4 Rp 30.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Gethuk+Pisang+Mulya+Rasa+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+          <div class="review-section">
+            <div class="stars" id="stars-${k.id}">${starsHTML}</div>
+            <div class="review-text">${savedRating > 0 ? 'Rating Anda: ' + savedRating + '/5' : 'Belum ada rating'}</div>
+            
+            <div class="comment-box">
+              <input type="text" class="comment-input" id="input-${k.id}" placeholder="Tulis komentar...">
+              <button class="comment-btn" onclick="addComment(${k.id})">Kirim</button>
+            </div>
+            <div class="comment-list" id="comments-${k.id}">
+              ${commentsHTML || '<span style="color:#aaa; font-size:0.7rem;">Belum ada komentar.</span>'}
+            </div>
+          </div>
 
-<!-- 11 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/onde-onde.jpg" alt="Onde-Onde Njeblos" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Onde-Onde Njeblos</span>
-  </div>
-  <div class="card-body">
-    <h3>11. Onde-Onde Njeblos</h3>
-    <p>📍 Pasar Nganjuk<br><b>MENU:</b> Onde-Onde Rp 5.000 | Isi 3 Rp 12.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Onde+Onde+Njeblos+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+          <div class="action-row">
+            <a href="${mapsUrl}" target="_blank" rel="noopener" class="btn btn-maps">📍 Lihat Foto & Rute (Maps)</a>
+            <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-wa">💬 Tanya via WA</a>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
 
-<!-- 12 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/nasi-jagung.jpg" alt="Nasi Jagung Sedudo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Nasi Jagung</span>
-  </div>
-  <div class="card-body">
-    <h3>12. Nasi Jagung Sedudo</h3>
-    <p>📍 Sekitar Sedudo<br><b>MENU:</b> Nasi Jagung Rp 10.000 | + Ikan Asin Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Jagung+Sedudo+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    // FUNGSI FILTER & SEARCH
+    function filterData() {
+      const keyword = searchInput.value.toLowerCase();
+      const filtered = dataKuliner.filter(k => {
+        const matchKat = currentCategory === 'SEMUA' || k.kat === currentCategory;
+        const matchSearch = k.nama.toLowerCase().includes(keyword) || k.desc.toLowerCase().includes(keyword);
+        return matchKat && matchSearch;
+      });
+      renderCards(filtered);
+    }
 
-<!-- 13 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/kerupuk-upil.jpg" alt="Kerupuk Upil" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Kerupuk Upil</span>
-  </div>
-  <div class="card-body">
-    <h3>13. Kerupuk Upil</h3>
-    <p>📍 Pasar Nganjuk<br><b>MENU:</b> Kerupuk Upil Rp 10.000 | Paket Rp 25.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Kerupuk+Upil+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    window.filterCategory = function(kat, btn) {
+      currentCategory = kat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      filterData();
+    }
 
-<!-- 14 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/tepo.jpg" alt="Tepo Mbah Umbruk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Tepo</span>
-  </div>
-  <div class="card-body">
-    <h3>14. Tepo Mbah Umbruk</h3>
-    <p>📍 Bagor<br><b>MENU:</b> Tepo + Sayur Rp 10.000 | + Kacang Tolo Rp 12.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Tepo+Mbah+Umbruk+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    searchInput.addEventListener('input', filterData);
 
-<!-- 15 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/soto-ayam.jpg" alt="Soto Ayam Cak Har" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Soto Ayam</span>
-  </div>
-  <div class="card-body">
-    <h3>15. Soto Ayam Kampung Cak Har</h3>
-    <p>📍 Jl. Gatot Subroto<br><b>MENU:</b> Soto Ayam Rp 12.000 | + Sate Rp 18.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Soto+Ayam+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    // FUNGSI RATING & KOMENTAR
+    window.setRating = function(id, rating) {
+      localStorage.setItem('rating_' + id, rating);
+      const starsContainer = document.getElementById('stars-' + id);
+      const spans = starsContainer.querySelectorAll('span');
+      spans.forEach((s, idx) => {
+        if (idx < rating) s.classList.add('active');
+        else s.classList.remove('active');
+      });
+      starsContainer.nextElementSibling.textContent = 'Rating Anda: ' + rating + '/5';
+    }
 
-<!-- 16 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/rawon.jpg" alt="Rawon Pak Kumis" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Rawon</span>
-  </div>
-  <div class="card-body">
-    <h3>16. Rawon Pak Kumis</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Rawon Rp 18.000 | + Telur Asin Rp 22.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Rawon+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
+    window.addComment = function(id) {
+      const input = document.getElementById('input-' + id);
+      const val = input.value.trim();
+      if (!val) return;
+      
+      const savedComments = JSON.parse(localStorage.getItem('komentar_' + id) || '[]');
+      savedComments.push(val);
+      localStorage.setItem('komentar_' + id, JSON.stringify(savedComments));
+      
+      input.value = '';
+      const container = document.getElementById('comments-' + id);
+      container.innerHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+    }
 
-<!-- 17 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/mie-ayam.jpg" alt="Mie Ayam Pakde Karso" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Mie Ayam</span>
-  </div>
-  <div class="card-body">
-    <h3>17. Mie Ayam Bakso Pakde Karso</h3>
-    <p>📍 Jl. A. Yani<br><b>MENU:</b> Mie Ayam Rp 12.000 | + Bakso Rp 15.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Mie+Ayam+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 18 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/mie-gacoan.jpg" alt="Mie Gacoan Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Mie Gacoan</span>
-  </div>
-  <div class="card-body">
-    <h3>18. Mie Gacoan Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Mie Gacoan Rp 12.000–15.000 | Dimsum Rp 10.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Mie+Gacoan+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 19 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/bakmi-jawa.jpg" alt="Bakmi Jawa Mbah Mo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Bakmi Jawa</span>
-  </div>
-  <div class="card-body">
-    <h3>19. Bakmi Jawa Mbah Mo</h3>
-    <p>📍 Nganjuk Kota • Malam<br><b>MENU:</b> Bakmi Goreng Rp 15.000 | Bakmi Kuah Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Bakmi+Jawa+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 20 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/soto-daging.jpg" alt="Soto Daging & Soto Babat" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Soto Daging</span>
-  </div>
-  <div class="card-body">
-    <h3>20. Soto Daging & Soto Babat</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Soto Daging Rp 15.000 | Soto Babat Rp 16.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Soto+Daging+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 21 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/sate-gule.jpg" alt="Sate Gule Kambing Pak Min" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Sate Gule</span>
-  </div>
-  <div class="card-body">
-    <h3>21. Sate Gule Kambing Pak Min</h3>
-    <p>📍 Bagor<br><b>MENU:</b> Sate Kambing Rp 22.000 | Gule Rp 20.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Sate+Gule+Kambing+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 22 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/sate-taichan.jpg" alt="Sate Taichan Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Sate Taichan</span>
-  </div>
-  <div class="card-body">
-    <h3>22. Sate Taichan Nganjuk</h3>
-    <p>📍 Nganjuk Kota • Malam<br><b>MENU:</b> Sate Taichan Rp 15.000 | + Lontong Rp 18.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Sate+Taichan+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 23 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/dimsum.jpg" alt="Dimsum Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Dimsum</span>
-  </div>
-  <div class="card-body">
-    <h3>23. Dimsum Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Dimsum Ayam Rp 10.000 | Mentai Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Dimsum+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 24 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/cwie-mie.jpg" alt="Cwie Mie Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Cwie Mie</span>
-  </div>
-  <div class="card-body">
-    <h3>24. Cwie Mie Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Cwie Mie Rp 15.000 | + Pangsit Rp 18.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Cwie+Mie+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 25 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/parama.jpg" alt="Parama Kuliner" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Parama Kuliner</span>
-  </div>
-  <div class="card-body">
-    <h3>25. Parama Kuliner</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Bebek Bakar Rp 25.000 | Paket Pelajar Rp 15.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Parama+Kuliner+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 26 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/ayam-geprek.jpg" alt="Ayam Geprek Sambal Korek" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Ayam Geprek</span>
-  </div>
-  <div class="card-body">
-    <h3>26. Ayam Geprek Sambal Korek</h3>
-    <p>📍 Dekat SMA 1<br><b>MENU:</b> Ayam Geprek Rp 14.000 | + Keju Rp 18.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Ayam+Geprek+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 27 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pecel-lele.jpg" alt="Pecel Lele Lamongan" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pecel Lele</span>
-  </div>
-  <div class="card-body">
-    <h3>27. Pecel Lele Lamongan</h3>
-    <p>📍 Jl. Raya Nganjuk–Kediri<br><b>MENU:</b> Pecel Lele Rp 15.000 | Pecel Ayam Rp 18.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Pecel+Lele+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 28 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/ayam-bakar.jpg" alt="Ayam Bakar Pak Dullah" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Ayam Bakar</span>
-  </div>
-  <div class="card-body">
-    <h3>28. Ayam Bakar Pak Dullah</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Ayam Bakar Rp 18.000 | + Nasi Rp 22.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Ayam+Bakar+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 29 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/lontong-kikil.jpg" alt="Lontong Kikil Bu Tin" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Lontong Kikil</span>
-  </div>
-  <div class="card-body">
-    <h3>29. Lontong Kikil Bu Tin</h3>
-    <p>📍 Nganjuk Kota • Pagi<br><b>MENU:</b> Lontong Kikil Rp 12.000 | + Telur Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Lontong+Kikil+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 30 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/nasi-kuning.jpg" alt="Nasi Kuning Mbak Sari" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Nasi Kuning</span>
-  </div>
-  <div class="card-body">
-    <h3>30. Nasi Kuning Mbak Sari</h3>
-    <p>📍 Nganjuk Kota • Pagi<br><b>MENU:</b> Nasi Kuning Rp 10.000 | + Ayam Suwir Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Kuning+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 31 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/nasgor-babat.jpg" alt="Nasi Goreng Babat Mbah Mo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Nasi Goreng Babat</span>
-  </div>
-  <div class="card-body">
-    <h3>31. Nasi Goreng Babat Mbah Mo</h3>
-    <p>📍 Alun-Alun • Malam<br><b>MENU:</b> Nasi Goreng Babat Rp 15.000 | Nasi Goreng Ayam Rp 14.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Nasi+Goreng+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 32 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/warung-apung.jpg" alt="Warung Apung Lesehan" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Warung Apung</span>
-  </div>
-  <div class="card-body">
-    <h3>32. Warung Apung / Lesehan</h3>
-    <p>📍 Pinggir Sawah<br><b>MENU:</b> Gurame Bakar Rp 30.000 | Nila Goreng Rp 25.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Warung+Apung+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 33 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/seblak.jpg" alt="Seblak Jeletot" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Seblak</span>
-  </div>
-  <div class="card-body">
-    <h3>33. Seblak Jeletot</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Seblak Original Rp 12.000 | Seblak Ceker Rp 15.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Seblak+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 34 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/rujak-cingur.jpg" alt="Rujak Cingur Mbak Sri" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Rujak Cingur</span>
-  </div>
-  <div class="card-body">
-    <h3>34. Rujak Cingur Mbak Sri</h3>
-    <p>📍 Pasar Nganjuk<br><b>MENU:</b> Rujak Cingur Rp 15.000 | Rujak Buah Rp 12.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Rujak+Cingur+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 35 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/rujak-buah.jpg" alt="Rujak Buah Rujak Petis" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Rujak Buah</span>
-  </div>
-  <div class="card-body">
-    <h3>35. Rujak Buah / Rujak Petis</h3>
-    <p>📍 Alun-Alun<br><b>MENU:</b> Rujak Buah Rp 10.000 | Rujak Petis Rp 12.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Rujak+Buah+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 36 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/cilok.jpg" alt="Cilok Cimol Cireng" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Cilok</span>
-  </div>
-  <div class="card-body">
-    <h3>36. Cilok / Cimol / Cireng</h3>
-    <p>📍 Depan Sekolah<br><b>MENU:</b> Cilok Kuah Rp 8.000 | Cimol Rp 8.000 | Cireng Rp 8.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Cilok+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 37 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pisang-goreng.jpg" alt="Pisang Goreng Madu" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pisang Goreng</span>
-  </div>
-  <div class="card-body">
-    <h3>37. Pisang Goreng Madu</h3>
-    <p>📍 Nganjuk Kota • Sore<br><b>MENU:</b> Pisang Goreng Madu Rp 10.000 | + Keju Rp 12.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Pisang+Goreng+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 38 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/martabak.jpg" alt="Martabak Manis Bangka" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Martabak</span>
-  </div>
-  <div class="card-body">
-    <h3>38. Martabak Manis Bangka</h3>
-    <p>📍 Jl. Yos Sudarso • Malam<br><b>MENU:</b> Martabak Coklat Keju Rp 25.000 | Telur Rp 20.000<br>⭐ 4.7</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Martabak+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 39 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/leker.jpg" alt="Leker Kue Leker" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Leker</span>
-  </div>
-  <div class="card-body">
-    <h3>39. Leker / Kue Leker</h3>
-    <p>📍 Pasar Nganjuk<br><b>MENU:</b> Leker Coklat Rp 5.000 | Keju Rp 6.000<br>⭐ 4.5</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Leker+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 40 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/tahu-campur.jpg" alt="Tahu Campur Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Tahu Campur</span>
-  </div>
-  <div class="card-body">
-    <h3>40. Tahu Campur Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Tahu Campur Rp 13.000 | + Daging Rp 18.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Tahu+Campur+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 41 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/es-dawet.jpg" alt="Es Dawet Ayu Sidodadi" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Es Dawet</span>
-  </div>
-  <div class="card-body">
-    <h3>41. Es Dawet Ayu Sidodadi</h3>
-    <p>📍 Sidodadi<br><b>MENU:</b> Es Dawet Rp 8.000 | + Tape Ketan Rp 10.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Es+Dawet+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 42 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/es-teler.jpg" alt="Es Teler Es Campur" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Es Teler</span>
-  </div>
-  <div class="card-body">
-    <h3>42. Es Teler / Es Campur</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Es Teler Rp 12.000 | Es Campur Rp 10.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Es+Teler+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 43 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/kopi.jpg" alt="Kopi Klotok Kopi Khas" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Kopi</span>
-  </div>
-  <div class="card-body">
-    <h3>43. Kopi Klotok / Kopi Khas</h3>
-    <p>📍 Cafe Nganjuk<br><b>MENU:</b> Kopi Tubruk Rp 8.000 | Kopi Susu Rp 12.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Kopi+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 44 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/wedang-ronde.jpg" alt="Wedang Ronde Angsle" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Wedang Ronde</span>
-  </div>
-  <div class="card-body">
-    <h3>44. Wedang Ronde / Angsle</h3>
-    <p>📍 Nganjuk Kota • Malam<br><b>MENU:</b> Wedang Ronde Rp 10.000 | Angsle Rp 10.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Wedang+Ronde+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 45 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/es-teh.jpg" alt="Es Teh Jumbo" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Es Teh Jumbo</span>
-  </div>
-  <div class="card-body">
-    <h3>45. Es Teh Jumbo</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Es Teh Jumbo Rp 5.000 | + Lemon Rp 7.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Es+Teh+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 46 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/bubur-ayam.jpg" alt="Bubur Ayam Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Bubur Ayam</span>
-  </div>
-  <div class="card-body">
-    <h3>46. Bubur Ayam Nganjuk</h3>
-    <p>📍 Nganjuk Kota • Pagi<br><b>MENU:</b> Bubur Ayam Rp 10.000 | + Sate Usus Rp 13.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Bubur+Ayam+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 47 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/bakso-tetelan.jpg" alt="Bakso Tetelan Ndas Sapi" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Bakso Tetelan</span>
-  </div>
-  <div class="card-body">
-    <h3>47. Bakso Tetelan Ndas Sapi — VIRAL</h3>
-    <p>📍 Jl. Wilis • 09.00–21.00<br><b>MENU:</b> Bakso Tetelan Ndas Rp 20.000 | Bakso Jumbo Rp 25.000<br>⭐ 4.9 — Paling viral!</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Bakso+Tetelan+Ndas+Sapi+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a> <a class="tel" href="tel:082229964486">📞 TELEPON</a></div>
-  </div>
-</div>
-
-<!-- 48 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pangsit-chilioil.jpg" alt="Pangsit Chili Oil POP Cafe" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pangsit Chili Oil</span>
-  </div>
-  <div class="card-body">
-    <h3>48. Pangsit Chili Oil - POP Cafe</h3>
-    <p>📍 POP Cafe, Nganjuk Kota<br><b>MENU:</b> Pangsit Chili Oil Rp 18.000 | + Kopi Rp 30.000<br>⭐ 4.8</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/POP+Cafe+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 49 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/pizza-burger.jpg" alt="Pizza Burger Nganjuk" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Pizza/Burger</span>
-  </div>
-  <div class="card-body">
-    <h3>49. Pizza / Burger Nganjuk</h3>
-    <p>📍 Nganjuk Kota<br><b>MENU:</b> Burger Rp 15.000 | Pizza Mini Rp 20.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Burger+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<!-- 50 -->
-<div class="card">
-  <div class="card-photo">
-    <img src="img/donat-roti.jpg" alt="Donat Roti Bakar" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-    <span class="placeholder-text" style="display:none">📷 Foto: Donat/Roti Bakar</span>
-  </div>
-  <div class="card-body">
-    <h3>50. Donat & Roti Bakar</h3>
-    <p>📍 Nganjuk Kota • Sore-Malam<br><b>MENU:</b> Donat Rp 8.000 | Roti Bakar Coklat Keju Rp 12.000<br>⭐ 4.6</p>
-    <div class="actions"><a class="map" href="https://www.google.com/maps/search/Donat+Nganjuk" target="_blank" rel="noopener">📍 MAPS</a></div>
-  </div>
-</div>
-
-<a class="back" href="index.html">⬅ KEMBALI KE BERANDA</a>
-
-<div class="disclaimer">
-  <b>⚠️ Disclaimer:</b> Harga dan ketersediaan dapat berubah sewaktu-waktu. Foto adalah ilustrasi. Situs ini bukan situs resmi pemerintah.
-</div>
-
-</main>
-
-<footer>
-  <strong>KRAKK NGANJUK</strong><br>
-  © <span id="tahun"></span> — Harga bisa berubah
-</footer>
-
-<script>
-  document.getElementById('tahun').textContent = new Date().getFullYear();
-</script>
-
+    // TAMPILKAN AWAL
+    renderCards(dataKuliner);
+  </script>
 </body>
-  </html>
+</html>
