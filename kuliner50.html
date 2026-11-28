@@ -161,7 +161,7 @@
     const searchInput = document.getElementById('searchInput');
     let currentCategory = 'SEMUA';
 
-    // FUNGSI RENDER KARTU
+    // FUNGSI RENDER KARTU (TANPA GAMBAR/FOTO)
     function renderCards(data) {
       container.innerHTML = '';
       if (data.length === 0) {
@@ -170,6 +170,7 @@
       }
 
       data.forEach(k => {
+        // Ambil data rating & komentar dari localStorage
         const savedRating = localStorage.getItem('rating_' + k.id) || 0;
         const savedComments = JSON.parse(localStorage.getItem('komentar_' + k.id) || '[]');
         
@@ -179,6 +180,7 @@
         }
 
         let commentsHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+        
         const mapsUrl = `https://www.google.com/maps/search/${encodeURIComponent(k.nama + ' ' + k.alamat)}`;
         const waUrl = `https://wa.me/?text=${encodeURIComponent('Halo, saya mau tanya rute ke ' + k.nama + ' ' + k.alamat)}`;
 
