@@ -66,19 +66,24 @@ def main():
     try:
         items = fetch_rss()
         
-        # Ini filter super ketat di akhir
         filtered_items = []
+        # Daftar situs/kota yang beritanya sering nyasar dan tidak relevan
+        situs_luar = ["magetan", "malang", "surabaya", "kediri", "blitar", "madiun", "jakarta", "jatim", "jawa"]
+        
         for item in items:
             judul = item['title'].lower()
-            # Wajib ada kata nganjuk, dan buang tahun 2023/2024/2025
-            if "nganjuk" in judul and not re.search(r"202[0-5]", judul):
+            sumber = item['source'].lower()
+            
+            # 1. Judul wajib mengandung "nganjuk"
+            # 2. Buang berita tahun lama (2020-2025)
+            # 3. Buang kalau sumbernya dari situs luar kota yang tidak relevan
+            if "nganjuk" in judul and not re.search(r"202[0-5]", judul) and not any(kota in sumber for kota in situs_luar):
                 filtered_items.append(item)
                 
-        # Kalau kosong, kita isi array kosong
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             json.dump(filtered_items, f, ensure_ascii=False, indent=2)
             
-        print(f"✅ {len(filtered_items)} berita valid disimpan.")
+        print(f"✅ {len(filtered_items)} berita loker Nganjuk berhasil disimpan.")
         
     except Exception as e:
         print(f"❌ Gagal: {e}")
