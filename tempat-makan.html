@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a7a42">
+  <title>Tempat Makan Nganjuk | KRAKK NGANJUK</title>
+  <meta name="description" content="Daftar tempat makan spesifik di Nganjuk. Lihat foto asli, rute, rating, dan komentar.">
+  
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --green: #0a7a42; --green-dark: #075c31; --orange: #ff8c00; --blue: #1a73e8; --text: #222; --text-muted: #555; --bg: #f2f2f2; --radius: 14px; --max-width: 640px; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { text-decoration: none; color: inherit; }
+    
+    /* HEADER */
+    header { background: var(--green); color: #fff; padding: 12px 16px 16px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    header .back-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: #fff; background: rgba(255,255,255,0.15); padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
+    header h1 { font-size: clamp(1.1rem, 4vw, 1.3rem); letter-spacing: 0.5px; line-height: 1.25; }
+    header p { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
+
+    /* TOOLBAR */
+    .toolbar { background: #fff; padding: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: sticky; top: 62px; z-index: 99; }
+    .search-box { width: 100%; padding: 10px 14px; border: 2px solid #ddd; border-radius: 20px; font-size: 0.85rem; outline: none; transition: border-color 0.2s; }
+    .search-box:focus { border-color: var(--green); }
+    .filter-row { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; scrollbar-width: none; }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-btn { background: #f2f2f2; border: none; padding: 6px 14px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); cursor: pointer; white-space: nowrap; transition: 0.2s; }
+    .filter-btn.active { background: var(--green); color: #fff; }
+
+    /* WRAP & CARD */
+    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 12px; }
+    .card { background: #fff; border-radius: var(--radius); padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+    .card h2 { font-size: 1rem; line-height: 1.3; color: var(--text); }
+    .tag { background: #e8f5ee; color: var(--green); font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 20px; white-space: nowrap; }
+    
+    .desc { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; }
+    
+    .info-grid { display: grid; grid-template-columns: 1fr; gap: 6px; margin-bottom: 12px; background: #f9f9f9; padding: 10px; border-radius: 8px; }
+    .info-item { font-size: 0.75rem; color: #444; }
+    .info-item b { display: block; font-size: 0.6rem; color: #888; text-transform: uppercase; margin-bottom: 1px; }
+
+    /* RATING & KOMENTAR */
+    .review-section { border-top: 1px dashed #ddd; padding-top: 10px; margin-bottom: 12px; }
+    .stars { display: flex; gap: 4px; font-size: 1.2rem; cursor: pointer; color: #ccc; }
+    .stars span.active { color: #ffb400; }
+    .review-text { font-size: 0.72rem; color: #888; margin-top: 4px; }
+    
+    .comment-box { display: flex; gap: 6px; margin-top: 8px; }
+    .comment-input { flex: 1; padding: 8px; border: 1px solid #ddd; border-radius: 8px; font-size: 0.78rem; outline: none; }
+    .comment-btn { background: var(--green); color: #fff; border: none; padding: 8px 12px; border-radius: 8px; font-weight: bold; font-size: 0.72rem; cursor: pointer; }
+    .comment-list { margin-top: 10px; font-size: 0.72rem; color: #444; }
+    .comment-item { background: #f2f2f2; padding: 6px 10px; border-radius: 6px; margin-bottom: 4px; }
+
+    /* TOMBOL AKSI (TANPA GAMBAR) */
+    .action-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 10px 16px; border-radius: 10px; font-size: 0.78rem; font-weight: 700; color: #fff; flex: 1; transition: transform 0.15s; }
+    .btn:active { transform: scale(0.97); }
+    .btn-maps { background: var(--blue); }
+    .btn-wa { background: #25D366; }
+
+    .back { display: block; text-align: center; background: #eee; color: #222; font-weight: 700; font-size: 0.9rem; padding: 14px; border-radius: 10px; margin: 16px 0 0; }
+    footer { background: #111; color: #aaa; text-align: center; padding: 20px 16px; font-size: 0.72rem; line-height: 1.7; margin-top: 20px; }
+    
+    @media (min-width: 768px) {
+      .toolbar { top: 68px; } .card { padding: 20px; } .card h2 { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header role="banner">
+    <a class="back-link" href="index.html">⬅ Kembali ke Beranda</a>
+    <h1>🍜 TEMPAT MAKAN NGANJUK</h1>
+    <p>Daftar Tempat Spesifik & Terverifikasi</p>
+  </header>
+
+  <div class="toolbar">
+    <input type="text" id="searchInput" class="search-box" placeholder="Cari nama tempat...">
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" onclick="filterCategory('SEMUA', this)">Semua</button>
+      <button class="filter-btn" onclick="filterCategory('LEGENDARIS', this)">Legendaris</button>
+      <button class="filter-btn" onclick="filterCategory('KAKI LIMA', this)">Kaki Lima</button>
+      <button class="filter-btn" onclick="filterCategory('CAFE', this)">Cafe / Resto</button>
+    </div>
+  </div>
+
+  <main class="wrap" id="kulinerContainer"></main>
+
+  <footer>
+    <strong>KRAKK NGANJUK</strong><br>
+    © <span id="tahun"></span> — Bukan situs resmi pemerintah.<br>
+    Foto & rute diverifikasi via Google Maps.
+  </footer>
+
+  <script>
+    document.getElementById('tahun').textContent = new Date().getFullYear();
+
+    // DATABASE TEMPAT MAKAN (Murni Nama Tempat)
+    const dataKuliner = [
+      { id: 1, nama: "Nasi Becek & Sate Kambing Pojok", kat: "LEGENDARIS", desc: "Ikon Nganjuk. Kuah santan kental, sate kambing empuk.", alamat: "Jl. Dr. Soetomo, Nganjuk" },
+      { id: 2, nama: "Nasi Becek Bunda", kat: "LEGENDARIS", desc: "Nasi becek kambing muda, porsi lengkap dengan sate.", alamat: "Jl. Letjen S. Parman, Cangkringan, Nganjuk" },
+      { id: 3, nama: "Nasi Pecel Mbok Emi", kat: "LEGENDARIS", desc: "Pecel legendaris, bumbu kacang kental dan rempeyek renyah.", alamat: "Jl. Dr. Sutomo, Nganjuk" },
+      { id: 4, nama: "Pecel Tumpang Mbah Yah", kat: "LEGENDARIS", desc: "Pecel tumpang disajikan di daun pisang, bertahan 27 tahun.", alamat: "Jl. Imam Bonjol, Nganjuk" },
+      { id: 5, nama: "Pecel Tumpang Bu Tari", kat: "LEGENDARIS", desc: "Pecel tumpang khas dengan bumbu legit.", alamat: "Jl. Imam Bonjol, Nganjuk" },
+      { id: 6, nama: "Depot Murni", kat: "LEGENDARIS", desc: "Masakan rumahan Jawa Timur: rawon, sayur asem, ayam goreng.", alamat: "Jl. A. Yani No. 33, Nganjuk" },
+      { id: 7, nama: "Bakso President", kat: "LEGENDARIS", desc: "Bakso urat dan bakso telur, kuah kaldu gurih.", alamat: "Jl. Diponegoro No. 45, Nganjuk" },
+      { id: 8, nama: "Soto Mangkuk Mini Pak Ipin", kat: "KAKI LIMA", desc: "Soto ayam mini cuma Rp 6rb, porsi besar Rp 13rb.", alamat: "Jl. Dermojoyo, Nganjuk" },
+      { id: 9, nama: "Asem-Asem Kambing Bu Harsuni", kat: "LEGENDARIS", desc: "Legendaris ratusan tahun. Kuah asam segar, daging empuk.", alamat: "Ds. Gampeng, Ngluyu, Nganjuk" },
+      { id: 10, nama: "Soto Madura Warung Embongan", kat: "KAKI LIMA", desc: "Soto Madura asli, kuah bening tanpa santan.", alamat: "Jl. Megantoro No. 59, Nganjuk" },
+      { id: 11, nama: "Djoglo Bercakap", kat: "CAFE", desc: "Resto & cafe baru, konsep klasik-modern.", alamat: "Jl. Veteran, Nganjuk" },
+      { id: 12, nama: "Warung Nasi Pecel Mbah Mbleh", kat: "LEGENDARIS", desc: "Pecel malam legendaris sejak 1965.", alamat: "Desa Kendalrejo, Bagor, Nganjuk" },
+      { id: 13, nama: "Pecel Tumpang Mbah Mi", kat: "LEGENDARIS", desc: "Berdiri sejak 1961. Pecel tumpang dengan tempe medem.", alamat: "Desa Pandantoyo, Kertosono, Nganjuk" },
+      { id: 14, nama: "Ayam Geprek Kharisma", kat: "KAKI LIMA", desc: "Ayam geprek dengan level kepedasan, sambal dadakan.", alamat: "Jl. Merdeka Barat No. 18, Nganjuk" },
+      { id: 15, nama: "Kerupuk Pecel Bu Penik", kat: "LEGENDARIS", desc: "Viral sejak 1998, sambal pecel disajikan dengan kerupuk.", alamat: "Jl. Merapi, Desa Besuk, Loceret, Nganjuk" },
+      { id: 16, nama: "Mafia Cheese", kat: "KAKI LIMA", desc: "Makaroni dan sosis dibakar di atas keju raksasa.", alamat: "Pasar GOR Bung Karno, Nganjuk" },
+      { id: 17, nama: "Bakso Tetelan Ndas Sapi", kat: "KAKI LIMA", desc: "Bakso tetelan viral dengan kuah kaldu.", alamat: "Jl. Wilis, Nganjuk" },
+      { id: 18, nama: "Pangsit Chili Oil POP Cafe", kat: "CAFE", desc: "Pangsit chili oil viral di IG.", alamat: "POP Cafe, Nganjuk" },
+      { id: 19, nama: "Mie Gacoan Nganjuk", kat: "CAFE", desc: "Mie pedas level dengan dimsum.", alamat: "Nganjuk Kota" },
+      { id: 20, nama: "Bakmi Jawa Mbah Mo", kat: "KAKI LIMA", desc: "Bakmi jawa masak arang, buka malam.", alamat: "Nganjuk Kota" },
+      { id: 21, nama: "Sate Gule Kambing Pak Min", kat: "KAKI LIMA", desc: "Sate kambing dan gule khas Bagor.", alamat: "Bagor, Nganjuk" },
+      { id: 22, nama: "Lontong Kikil Bu Tin", kat: "KAKI LIMA", desc: "Lontong kikil kuah santan, buka pagi.", alamat: "Nganjuk Kota" },
+      { id: 23, nama: "Nasi Goreng Babat Mbah Mo", kat: "KAKI LIMA", desc: "Nasi goreng babat khas malam.", alamat: "Alun-Alun, Nganjuk" },
+      { id: 24, nama: "Seblak Jeletot", kat: "KAKI LIMA", desc: "Seblak pedas dengan ceker.", alamat: "Nganjuk Kota" },
+      { id: 25, nama: "Martabak Manis Bangka", kat: "KAKI LIMA", desc: "Martabak manis aneka topping, buka malam.", alamat: "Jl. Yos Sudarso, Nganjuk" },
+      { id: 26, nama: "Pecel Lele Lamongan", kat: "KAKI LIMA", desc: "Pecel lele dan ayam khas Lamongan.", alamat: "Jl. Raya Nganjuk–Kediri" },
+      { id: 27, nama: "Tahu Campur Nganjuk", kat: "KAKI LIMA", desc: "Tahu campur dengan kuah petis.", alamat: "Nganjuk Kota" },
+      { id: 28, nama: "Tahu Tek", kat: "KAKI LIMA", desc: "Tahu tek piring dengan bumbu petis.", alamat: "Nganjuk Kota" },
+      { id: 29, nama: "Es Dawet Ayu Sidodadi", kat: "KAKI LIMA", desc: "Es dawet segar dengan tape ketan.", alamat: "Sidodadi, Nganjuk" },
+      { id: 30, nama: "Bubur Ayam Nganjuk", kat: "KAKI LIMA", desc: "Bubur ayam pagi dengan sate usus.", alamat: "Nganjuk Kota" },
+      { id: 31, nama: "Cwie Mie Nganjuk", kat: "KAKI LIMA", desc: "Cwie mie pangsit khas.", alamat: "Nganjuk Kota" },
+      { id: 32, nama: "Dimsum Nganjuk", kat: "KAKI LIMA", desc: "Dimsum ayam dan mentai.", alamat: "Nganjuk Kota" },
+      { id: 33, nama: "Sate Taichan Nganjuk", kat: "KAKI LIMA", desc: "Sate taichan pedas dengan sambal.", alamat: "Nganjuk Kota" },
+      { id: 34, nama: "Parama Kuliner", kat: "CAFE", desc: "Bebek bakar dan paket pelajar.", alamat: "Nganjuk Kota" },
+      { id: 35, nama: "Warung Apung / Lesehan", kat: "CAFE", desc: "Gurame bakar dan nila goreng pinggir sawah.", alamat: "Pinggir Sawah, Nganjuk" },
+      { id: 36, nama: "Cilok / Cimol / Cireng", kat: "KAKI LIMA", desc: "Jajanan anak sekolah.", alamat: "Depan Sekolah, Nganjuk" },
+      { id: 37, nama: "Pisang Goreng Madu", kat: "KAKI LIMA", desc: "Pisang goreng madu crispy.", alamat: "Nganjuk Kota" },
+      { id: 38, nama: "Leker / Kue Leker", kat: "KAKI LIMA", desc: "Leker crispy isi coklat atau keju.", alamat: "Pasar Nganjuk" },
+      { id: 39, nama: "Onde-Onde Njeblos", kat: "KAKI LIMA", desc: "Onde-onde isi kacang hijau yang legit.", alamat: "Pasar Nganjuk" },
+      { id: 40, nama: "Gethuk Pisang Mulya Rasa", kat: "KAKI LIMA", desc: "Oleh-oleh khas, tekstur kenyal manis.", alamat: "Desa Watudandang, Prambon, Nganjuk" },
+      { id: 41, nama: "Sego Kucing Angkringan", kat: "KAKI LIMA", desc: "Nasi kucing bungkus kecil, khas angkringan.", alamat: "Angkringan Nganjuk" },
+      { id: 42, nama: "Dawet Srugut Sukomoro", kat: "KAKI LIMA", desc: "Dawet gelas khas Sukomoro.", alamat: "Sukomoro, Nganjuk" },
+      { id: 43, nama: "Rawon Pak Kumis", kat: "KAKI LIMA", desc: "Rawon daging dengan kuah kluwek pekat.", alamat: "Nganjuk Kota" },
+      { id: 44, nama: "Sate Ayam Mbok Berek", kat: "KAKI LIMA", desc: "Sate ayam dengan bumbu kacang.", alamat: "Nganjuk Kota" },
+      { id: 45, nama: "Ayam Bakar Pak Dullah", kat: "KAKI LIMA", desc: "Ayam bakar dengan bumbu kecap.", alamat: "Nganjuk Kota" },
+      { id: 46, nama: "Nasi Kuning Mbak Sari", kat: "KAKI LIMA", desc: "Nasi kuning dengan ayam suwir.", alamat: "Nganjuk Kota" },
+      { id: 47, nama: "Rujak Cingur Mbak Sri", kat: "KAKI LIMA", desc: "Rujak cingur dengan petis khas.", alamat: "Pasar Nganjuk" },
+      { id: 48, nama: "Es Teler / Es Campur", kat: "KAKI LIMA", desc: "Es teler dan es campur buah.", alamat: "Nganjuk Kota" },
+      { id: 49, nama: "Wedang Ronde / Angsle", kat: "KAKI LIMA", desc: "Minuman hangat malam hari.", alamat: "Nganjuk Kota" },
+      { id: 50, nama: "Kopi Nganjuk (Cafe Lokal)", kat: "CAFE", desc: "Kopi tubruk dan kopi susu di cafe lokal.", alamat: "Nganjuk Kota" }
+    ];
+
+    const container = document.getElementById('kulinerContainer');
+    const searchInput = document.getElementById('searchInput');
+    let currentCategory = 'SEMUA';
+
+    function renderCards(data) {
+      container.innerHTML = '';
+      if (data.length === 0) {
+        container.innerHTML = '<p style="text-align:center; padding:20px; color:#888;">Tempat tidak ditemukan.</p>';
+        return;
+      }
+
+      data.forEach(k => {
+        const savedRating = localStorage.getItem('rating_' + k.id) || 0;
+        const savedComments = JSON.parse(localStorage.getItem('komentar_' + k.id) || '[]');
+        
+        let starsHTML = '';
+        for (let i = 1; i <= 5; i++) {
+          starsHTML += `<span onclick="setRating(${k.id}, ${i})" class="${i <= savedRating ? 'active' : ''}">★</span>`;
+        }
+
+        let commentsHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+        
+        const mapsUrl = `https://www.google.com/maps/search/${encodeURIComponent(k.nama + ' ' + k.alamat)}`;
+        const waUrl = `https://wa.me/?text=${encodeURIComponent('Halo, saya mau tanya rute ke ' + k.nama)}`;
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-header">
+            <h2>${k.id}. ${k.nama}</h2>
+            <span class="tag">${k.kat}</span>
+          </div>
+          <p class="desc">${k.desc}</p>
+          
+          <div class="info-grid">
+            <div class="info-item"><b>📍 Alamat</b> ${k.alamat}</div>
+          </div>
+
+          <div class="review-section">
+            <div class="stars" id="stars-${k.id}">${starsHTML}</div>
+            <div class="review-text">${savedRating > 0 ? 'Rating Anda: ' + savedRating + '/5' : 'Belum ada rating'}</div>
+            
+            <div class="comment-box">
+              <input type="text" class="comment-input" id="input-${k.id}" placeholder="Tulis komentar...">
+              <button class="comment-btn" onclick="addComment(${k.id})">Kirim</button>
+            </div>
+            <div class="comment-list" id="comments-${k.id}">
+              ${commentsHTML || '<span style="color:#aaa; font-size:0.7rem;">Belum ada komentar.</span>'}
+            </div>
+          </div>
+
+          <div class="action-row">
+            <a href="${mapsUrl}" target="_blank" rel="noopener" class="btn btn-maps">📍 Lihat Foto & Rute (Maps)</a>
+            <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-wa">💬 Tanya via WA</a>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function filterData() {
+      const keyword = searchInput.value.toLowerCase();
+      const filtered = dataKuliner.filter(k => {
+        const matchKat = currentCategory === 'SEMUA' || k.kat === currentCategory;
+        const matchSearch = k.nama.toLowerCase().includes(keyword) || k.desc.toLowerCase().includes(keyword);
+        return matchKat && matchSearch;
+      });
+      renderCards(filtered);
+    }
+
+    window.filterCategory = function(kat, btn) {
+      currentCategory = kat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      filterData();
+    }
+
+    searchInput.addEventListener('input', filterData);
+
+    window.setRating = function(id, rating) {
+      localStorage.setItem('rating_' + id, rating);
+      const starsContainer = document.getElementById('stars-' + id);
+      const spans = starsContainer.querySelectorAll('span');
+      spans.forEach((s, idx) => {
+        if (idx < rating) s.classList.add('active');
+        else s.classList.remove('active');
+      });
+      starsContainer.nextElementSibling.textContent = 'Rating Anda: ' + rating + '/5';
+    }
+
+    window.addComment = function(id) {
+      const input = document.getElementById('input-' + id);
+      const val = input.value.trim();
+      if (!val) return;
+      
+      const savedComments = JSON.parse(localStorage.getItem('komentar_' + id) || '[]');
+      savedComments.push(val);
+      localStorage.setItem('komentar_' + id, JSON.stringify(savedComments));
+      
+      input.value = '';
+      const container = document.getElementById('comments-' + id);
+      container.innerHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+    }
+
+    renderCards(dataKuliner);
+  </script>
+</body>
+</html>
