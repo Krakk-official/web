@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>50 Kuliner Nganjuk | KRAKK NGANJUK</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}header{background:#0a7a42;color:#fff;padding:16px;text-align:center;position:sticky;top:0}header a{color:#fff;font-size:13px}.top{background:#fff;margin:12px;border-radius:14px;padding:14px;text-align:center}.card{background:#fff;margin:12px;border-radius:14px;padding:14px}.card h3{font-size:15px}.card small{color:#666;font-size:12px;line-height:1.6}.menu{background:#f9f9f9;border-radius:8px;padding:10px;margin:8px 0;font-size:12px;line-height:1.8}.star{color:#ffb400}.map{display:inline-block;background:#1a73e8;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:12px;margin-top:6px}.tel{display:inline-block;background:#25D366;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:12px}.back{display:block;text-align:center;background:#eee;color:#222;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin:12px}footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:12px}</style></head><body>
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>50 Kuliner Nganjuk | KRAKK NGANJUK</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}header{background:#0a7a42;color:#fff;padding:16px;text-align:center;position:sticky;top:0}header a{color:#fff;font-size:13px}.top{background:#fff;margin:12px;border-radius:14px;padding:14px;text-align:center}.card{background:#fff;margin:12px;border-radius:14px;padding:14px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:10px;display:block}.card h3{font-size:15px}.card small{color:#666;font-size:12px;line-height:1.6}.menu{background:#f9f9f9;border-radius:8px;padding:10px;margin:8px 0;font-size:12px;line-height:1.8}.star{color:#ffb400}.map{display:inline-block;background:#1a73e8;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:12px;margin-top:6px}.tel{display:inline-block;background:#25D366;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:12px}.back{display:block;text-align:center;background:#eee;color:#222;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin:12px}footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:12px}</style></head><body>
 <header><a href="index.html">⬅ Kembali ke Beranda</a><h1 style="margin-top:6px">🍜 KULINER NGANJUK</h1><p>50 Kuliner - Dari 1940 Sampai 2026</p></header>
 <div class="top"><h2>🍜 50 Daftar Kuliner Nganjuk Lengkap</h2><p>Urut dari <b>TERLAMA</b> sampai <b>TERBARU / VIRAL 2026</b>.<br>Nomor hanya yang punya nomor resmi.</p><input id="cari" oninput="filter()" placeholder="🔍 Cari kuliner... misal: bakso, soto, pecel" style="width:100%;padding:12px;border-radius:20px;border:1px solid #ddd;margin-top:10px"></div>
 <div id="list"></div>
@@ -6,39 +6,66 @@
 <footer><b>KRAKK NGANJUK</b><br>© 2026 - Harga bisa berubah, cek langsung ke tempatnya.</footer>
 <script>
 const data=[
-["Nasi Becek & Sate Kambing Pojok","Jl. Dr. Soetomo, Payaman • 09.00-21.00 • 1940","IKON Nganjuk! Kuah gulai kambing kental.","Nasi Becek Rp 18.000 | Sate Kambing Rp 20.000 | Es Dawet Rp 10.000","4.9","Nasi Becek Pojok Nganjuk",""],
-["Nasi Becek Bu Suprapti","Jl. A. Yani, Nganjuk Kota • 1940","Turun-temurun sejak 1940.","Nasi Becek Rp 15.000 | Nasi Becek + Sate Rp 25.000","4.8","Nasi Becek Bu Suprapti Nganjuk",""],
-["Pecel Tumpang Bu Reso","Nganjuk Kota • Pagi-Siang • 1975","Sayur + sambal tumpang tempe semangit.","Pecel Tumpang Rp 10.000 | + Telur Asin Rp 14.000 | + Ayam Rp 20.000","4.9","Pecel Tumpang Bu Reso Nganjuk",""],
-["Dumbleg Khas Nganjuk","Pasar Gondang & Alun-Alun","Mirip dodol, manis legit kenyal.","Dumbleg Merah Rp 9.000 | Putih Rp 10.000 | Paket isi 5 Rp 45.000","4.7","Dumbleg Nganjuk",""],
-["Sego Banting Warung Dipo","Nganjuk Kota • Sore-Malam • 90-an","Mirip sego kucing tapi lebih gede & pedes.","Sego Banting Rp 5.000 | + Sate Usus Rp 10.000","4.8","Sego Banting Nganjuk",""],
-["Nasi Pecel Pincuk Mbak Tutik","Jl. Raya Kediri-Nganjuk, Loceret","Pecel pincuk daun pisang, sambel medok.","Pecel Pincuk Rp 10.000 | + Ayam Rp 18.000","4.8","Nasi Pecel Pincuk Mbak Tutik Nganjuk",""],
-["Sate Ayam Mbok Berek","Nganjuk Kota • Sore-Malam","Bakar arang, bumbu kacang kental.","Sate Ayam 10 tusuk Rp 15.000 | + Lontong Rp 18.000","4.7","Sate Ayam Mbok Berek Nganjuk",""],
-["Sate Kelinci Nganjuk","Nganjuk Kota","Kuliner unik, daging empuk gak amis.","Sate Kelinci Rp 20.000 | Tongseng Kelinci Rp 22.000","4.6","Sate Kelinci Nganjuk",""],
-["Asem-Asem Kambing","Nganjuk Kota","Kuah segar asem gurih.","Asem-Asem Kambing Rp 18.000 | Nasi + Asem Rp 22.000","4.6","Asem Asem Kambing Nganjuk",""],
-["Gethuk Pisang","Pasar Nganjuk","Manis lembut, temen ngopi.","Gethuk Pisang Rp 8.000 | Paket isi 4 Rp 30.000","4.5","Gethuk Pisang Nganjuk",""],
-["Onde-Onde Njeblos","Pasar Nganjuk","Onde-onde mekar, isi kacang ijo.","Onde-Onde Rp 5.000 | Isi 3 Rp 12.000","4.5","Onde Onde Njeblos Nganjuk",""],
-["Nasi Jagung Sedudo","Sekitar Sedudo","Nasi jagung gurih.","Nasi Jagung Rp 10.000 | + Ikan Asin Rp 15.000","4.6","Nasi Jagung Sedudo Nganjuk",""],
-["Kerupuk Upil / Kerupuk Pasir","Pasar Nganjuk & Toko Oleh-oleh","Digoreng pakai pasir panas, renyah.","Kerupuk Upil Rp 10.000 | Paket Oleh-oleh Rp 25.000","4.5","Kerupuk Upil Nganjuk",""],
-["Tepo Mbah Umbruk","Bagor, Nganjuk","Mirip lontong + kacang tolo.","Tepo + Sayur Rp 10.000 | + Kacang Tolo Rp 12.000","4.6","Tepo Mbah Umbruk Nganjuk",""],
-["Soto Ayam Kampung Cak Har","Jl. Gatot Subroto, Nganjuk","Kuah bening seger.","Soto Ayam Rp 12.000 | Soto + Sate Rp 18.000","4.8","Soto Ayam Cak Har Nganjuk",""],
-["Rawon Nganjuk Pak Kumis","Nganjuk Kota","Rawon daging hitam.","Rawon Daging Rp 18.000 | + Telur Asin Rp 22.000","4.7","Rawon Nganjuk",""],
-["Mie Ayam Bakso Pakde Karso","Jl. A. Yani, Nganjuk","Mie ayam + bakso.","Mie Ayam Rp 12.000 | Mie Ayam + Bakso Rp 15.000","4.7","Mie Ayam Bakso Nganjuk",""],
-["Mie Gacoan Nganjuk","Nganjuk Kota","Rame anak muda.","Mie Gacoan Rp 12.000-15.000 | Dimsum Rp 10.000","4.8","Mie Gacoan Nganjuk",""],
-["Bakmi Jawa Mbah Mo","Nganjuk Kota • Malam","Bakmi godog / goreng.","Bakmi Goreng Rp 15.000 | Bakmi Kuah Rp 15.000","4.6","Bakmi Jawa Nganjuk",""],
-["Soto Daging & Soto Babat","Nganjuk Kota","Soto daging / babat.","Soto Daging Rp 15.000 | Soto Babat Rp 16.000","4.6","Soto Daging Nganjuk",""],
-["Sate Gule Kambing Pak Min","Bagor, Nganjuk","Sate + Gule kambing.","Sate Kambing Rp 22.000 | Gule Rp 20.000","4.7","Sate Gule Kambing Nganjuk",""],
-["Sate Taichan Nganjuk","Nganjuk Kota • Malam","Sate taichan pedes.","Sate Taichan Rp 15.000 | + Lontong Rp 18.000","4.6","Sate Taichan Nganjuk",""],
-["Dimsum Nganjuk","Nganjuk Kota","Dimsum kukus.","Dimsum Ayam Rp 10.000 | Dimsum Mentai Rp 15.000","4.6","Dimsum Nganjuk",""],
-["Cwie Mie Nganjuk","Nganjuk Kota","Cwie mie ayam.","Cwie Mie Rp 15.000 | + Pangsit Rp 18.000","4.6","Cwie Mie Nganjuk",""],
-["Parama Kuliner","Nganjuk Kota","Tempat makan keluarga.","Bebek Bakar Sambal Goang Rp 25.000 | Paket Pelajar Rp 15.000","4.8","Parama Kuliner Nganjuk",""],
-["Ayam Geprek Sambal Korek","Dekat SMA 1 Nganjuk","Geprek level 1-10.","Ayam Geprek Rp 14.000 | + Keju Rp 18.000","4.7","Ayam Geprek Nganjuk",""],
-["Pecel Lele Lamongan","Jl. Raya Nganjuk-Kediri","Pecel lele + ayam.","Pecel Lele Rp 15.000 | Pecel Ayam Rp 18.000","4.6","Pecel Lele Nganjuk",""],
-["Ayam Bakar Pak Dullah","Nganjuk Kota","Ayam bakar manis gurih.","Ayam Bakar Rp 18.000 | + Nasi Rp 22.000","4.6","Ayam Bakar Nganjuk",""],
-["Lontong Kikil Bu Tin","Nganjuk Kota • Pagi","Lontong + kikil pedes.","Lontong Kikil Rp 12.000 | + Telur Rp 15.000","4.6","Lontong Kikil Nganjuk",""],
-["Nasi Kuning Mbak Sari","Nganjuk Kota • Pagi","Nasi kuning gurih.","Nasi Kuning Rp 10.000 | + Ayam Suwir Rp 15.000","4.6","Nasi Kuning Nganjuk",""],
-["Nasi Goreng Babat Mbah Mo","Alun-Alun Nganjuk • Malam","Nasi goreng babat.","Nasi Goreng Babat Rp 15.000 | Nasi Goreng Ayam Rp 14.000","4.7","Nasi Goreng Babat Nganjuk",""],
-["Warung Apung / Lesehan","Pinggir Sawah, Nganjuk","Makan sambil liat sawah.","Gurame Bakar Rp 30.000 | Nila Goreng Rp 25.000","4.6","Warung Apung Nganjuk",""],
-["Seblak Jeletot Nganjuk","Nganjuk Kota","Seblak pedes jeletot.","Seblak Original Rp 12.000 | Seblak Ceker Rp 15.000","4.6","Seblak Nganjuk",""],
-["Rujak Cingur Mbak Sri","Pasar Nganjuk","Rujak cingur pedes manis.","Rujak Cingur Rp 15.000 | Rujak Buah Rp 12.000","4.6","Rujak Cingur Nganjuk",""],
-["Rujak Buah / Rujak Petis","Alun-Alun Nganjuk","Rujak buah seger.","Rujak Buah Rp 10.000 | Rujak Petis Rp 12.000","4.5","Rujak Buah Nganjuk",""],
-["Cilok / Cimol / Cireng","Depan Sekolah, Nganjuk","Jajanan anak sekolah.","Cilok Kuah Rp 8.
+["Nasi Becek & Sate Kambing Pojok","Jl. Dr. Soetomo, Payaman • 09.00-21.00 • 1940","IKON Nganjuk! Kuah gulai kambing kental.","Nasi Becek Rp 18.000 | Sate Kambing Rp 20.000 | Es Dawet Rp 10.000","4.9","Nasi Becek Pojok Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Nasi Becek Bu Suprapti","Jl. A. Yani, Nganjuk Kota • 1940","Turun-temurun sejak 1940.","Nasi Becek Rp 15.000 | Nasi Becek + Sate Rp 25.000","4.8","Nasi Becek Bu Suprapti Nganjuk","https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80"],
+["Pecel Tumpang Bu Reso","Nganjuk Kota • Pagi-Siang • 1975","Sayur + sambal tumpang tempe semangit.","Pecel Tumpang Rp 10.000 | + Telur Asin Rp 14.000 | + Ayam Rp 20.000","4.9","Pecel Tumpang Bu Reso Nganjuk","https://images.unsplash.com/photo-1540189549336-e6e99c4299bd?w=800&q=80"],
+["Dumbleg Khas Nganjuk","Pasar Gondang & Alun-Alun","Mirip dodol, manis legit kenyal.","Dumbleg Merah Rp 9.000 | Putih Rp 10.000 | Paket isi 5 Rp 45.000","4.7","Dumbleg Nganjuk","https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800&q=80"],
+["Sego Banting Warung Dipo","Nganjuk Kota • Sore-Malam • 90-an","Mirip sego kucing tapi lebih gede & pedes.","Sego Banting Rp 5.000 | + Sate Usus Rp 10.000","4.8","Sego Banting Nganjuk","https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80"],
+["Nasi Pecel Pincuk Mbak Tutik","Jl. Raya Kediri-Nganjuk, Loceret","Pecel pincuk daun pisang, sambel medok.","Pecel Pincuk Rp 10.000 | + Ayam Rp 18.000","4.8","Nasi Pecel Pincuk Mbak Tutik Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Sate Ayam Mbok Berek","Nganjuk Kota • Sore-Malam","Bakar arang, bumbu kacang kental.","Sate Ayam 10 tusuk Rp 15.000 | + Lontong Rp 18.000","4.7","Sate Ayam Mbok Berek Nganjuk","https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80"],
+["Sate Kelinci Nganjuk","Nganjuk Kota","Kuliner unik, daging empuk gak amis.","Sate Kelinci Rp 20.000 | Tongseng Kelinci Rp 22.000","4.6","Sate Kelinci Nganjuk","https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"],
+["Asem-Asem Kambing","Nganjuk Kota","Kuah segar asem gurih.","Asem-Asem Kambing Rp 18.000 | Nasi + Asem Rp 22.000","4.6","Asem Asem Kambing Nganjuk","https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80"],
+["Gethuk Pisang","Pasar Nganjuk","Manis lembut, temen ngopi.","Gethuk Pisang Rp 8.000 | Paket isi 4 Rp 30.000","4.5","Gethuk Pisang Nganjuk","https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800&q=80"],
+["Onde-Onde Njeblos","Pasar Nganjuk","Onde-onde mekar, isi kacang ijo.","Onde-Onde Rp 5.000 | Isi 3 Rp 12.000","4.5","Onde Onde Njeblos Nganjuk","https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&q=80"],
+["Nasi Jagung Sedudo","Sekitar Sedudo","Nasi jagung gurih.","Nasi Jagung Rp 10.000 | + Ikan Asin Rp 15.000","4.6","Nasi Jagung Sedudo Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Kerupuk Upil / Kerupuk Pasir","Pasar Nganjuk & Toko Oleh-oleh","Digoreng pakai pasir panas, renyah.","Kerupuk Upil Rp 10.000 | Paket Oleh-oleh Rp 25.000","4.5","Kerupuk Upil Nganjuk","https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80"],
+["Tepo Mbah Umbruk","Bagor, Nganjuk","Mirip lontong + kacang tolo.","Tepo + Sayur Rp 10.000 | + Kacang Tolo Rp 12.000","4.6","Tepo Mbah Umbruk Nganjuk","https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80"],
+["Soto Ayam Kampung Cak Har","Jl. Gatot Subroto, Nganjuk","Kuah bening seger.","Soto Ayam Rp 12.000 | Soto + Sate Rp 18.000","4.8","Soto Ayam Cak Har Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Rawon Nganjuk Pak Kumis","Nganjuk Kota","Rawon daging hitam.","Rawon Daging Rp 18.000 | + Telur Asin Rp 22.000","4.7","Rawon Nganjuk","https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80"],
+["Mie Ayam Bakso Pakde Karso","Jl. A. Yani, Nganjuk","Mie ayam + bakso.","Mie Ayam Rp 12.000 | Mie Ayam + Bakso Rp 15.000","4.7","Mie Ayam Bakso Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Mie Gacoan Nganjuk","Nganjuk Kota","Rame anak muda.","Mie Gacoan Rp 12.000-15.000 | Dimsum Rp 10.000","4.8","Mie Gacoan Nganjuk","https://images.unsplash.com/photo-1555126634-323283e090fa?w=800&q=80"],
+["Bakmi Jawa Mbah Mo","Nganjuk Kota • Malam","Bakmi godog / goreng.","Bakmi Goreng Rp 15.000 | Bakmi Kuah Rp 15.000","4.6","Bakmi Jawa Nganjuk","https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"],
+["Soto Daging & Soto Babat","Nganjuk Kota","Soto daging / babat.","Soto Daging Rp 15.000 | Soto Babat Rp 16.000","4.6","Soto Daging Nganjuk","https://images.unsplash.com/photo-1547592166-23ac45744acd?w=800&q=80"],
+["Sate Gule Kambing Pak Min","Bagor, Nganjuk","Sate + Gule kambing.","Sate Kambing Rp 22.000 | Gule Rp 20.000","4.7","Sate Gule Kambing Nganjuk","https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80"],
+["Sate Taichan Nganjuk","Nganjuk Kota • Malam","Sate taichan pedes.","Sate Taichan Rp 15.000 | + Lontong Rp 18.000","4.6","Sate Taichan Nganjuk","https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=800&q=80"],
+["Dimsum Nganjuk","Nganjuk Kota","Dimsum kukus.","Dimsum Ayam Rp 10.000 | Dimsum Mentai Rp 15.000","4.6","Dimsum Nganjuk","https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=800&q=80"],
+["Cwie Mie Nganjuk","Nganjuk Kota","Cwie mie ayam.","Cwie Mie Rp 15.000 | + Pangsit Rp 18.000","4.6","Cwie Mie Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Parama Kuliner","Nganjuk Kota","Tempat makan keluarga.","Bebek Bakar Sambal Goang Rp 25.000 | Paket Pelajar Rp 15.000","4.8","Parama Kuliner Nganjuk","https://images.unsplash.com/photo-1604908176997-125f25cc6efe?w=800&q=80"],
+["Ayam Geprek Sambal Korek","Dekat SMA 1 Nganjuk","Geprek level 1-10.","Ayam Geprek Rp 14.000 | + Keju Rp 18.000","4.7","Ayam Geprek Nganjuk","https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"],
+["Pecel Lele Lamongan","Jl. Raya Nganjuk-Kediri","Pecel lele + ayam.","Pecel Lele Rp 15.000 | Pecel Ayam Rp 18.000","4.6","Pecel Lele Nganjuk","https://images.unsplash.com/photo-1540189549336-e6e99c4299bd?w=800&q=80"],
+["Ayam Bakar Pak Dullah","Nganjuk Kota","Ayam bakar manis gurih.","Ayam Bakar Rp 18.000 | + Nasi Rp 22.000","4.6","Ayam Bakar Nganjuk","https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&q=80"],
+["Lontong Kikil Bu Tin","Nganjuk Kota • Pagi","Lontong + kikil pedes.","Lontong Kikil Rp 12.000 | + Telur Rp 15.000","4.6","Lontong Kikil Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Nasi Kuning Mbak Sari","Nganjuk Kota • Pagi","Nasi kuning gurih.","Nasi Kuning Rp 10.000 | + Ayam Suwir Rp 15.000","4.6","Nasi Kuning Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Nasi Goreng Babat Mbah Mo","Alun-Alun Nganjuk • Malam","Nasi goreng babat.","Nasi Goreng Babat Rp 15.000 | Nasi Goreng Ayam Rp 14.000","4.7","Nasi Goreng Babat Nganjuk","https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80"],
+["Warung Apung / Lesehan","Pinggir Sawah, Nganjuk","Makan sambil liat sawah.","Gurame Bakar Rp 30.000 | Nila Goreng Rp 25.000","4.6","Warung Apung Nganjuk","https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"],
+["Seblak Jeletot Nganjuk","Nganjuk Kota","Seblak pedes jeletot.","Seblak Original Rp 12.000 | Seblak Ceker Rp 15.000","4.6","Seblak Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Rujak Cingur Mbak Sri","Pasar Nganjuk","Rujak cingur pedes manis.","Rujak Cingur Rp 15.000 | Rujak Buah Rp 12.000","4.6","Rujak Cingur Nganjuk","https://images.unsplash.com/photo-1540189549336-e6e99c4299bd?w=800&q=80"],
+["Rujak Buah / Rujak Petis","Alun-Alun Nganjuk","Rujak buah seger.","Rujak Buah Rp 10.000 | Rujak Petis Rp 12.000","4.5","Rujak Buah Nganjuk","https://images.unsplash.com/photo-1540189549336-e6e99c4299bd?w=800&q=80"],
+["Cilok / Cimol / Cireng","Depan Sekolah, Nganjuk","Jajanan anak sekolah.","Cilok Kuah Rp 8.000 | Cimol Rp 7.000 | Cireng Rp 8.000","4.6","Cilok Nganjuk","https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80"],
+["Es Dawet / Es Cendol Nganjuk","Alun-Alun Nganjuk","Es dawet segar manis.","Es Dawet Rp 8.000 | Es Cendol Rp 8.000","4.7","Es Dawet Nganjuk","https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80"],
+["Es Teler & Es Campur","Nganjuk Kota","Es teler segar.","Es Teler Rp 12.000 | Es Campur Rp 10.000","4.6","Es Teler Nganjuk","https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80"],
+["Martabak Manis & Telur","Nganjuk Kota • Malam","Martabak manis legit.","Martabak Manis Rp 20.000 | Martabak Telur Rp 18.000","4.7","Martabak Nganjuk","https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80"],
+["Bakso Arema / Bakso Tetelan","Nganjuk Kota","Bakso urat tetelan.","Bakso Tetelan Rp 15.000 | Bakso Urat Rp 14.000","4.8","Bakso Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Bakso Bakar Nganjuk","Alun-Alun Nganjuk","Bakso bakar pedas manis.","Bakso Bakar Rp 12.000 | Bakso Bakar Keju Rp 15.000","4.7","Bakso Bakar Nganjuk","https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"],
+["Soto Lamongan Cak Mad","Jl. Raya Nganjuk","Soto Lamongan koya.","Soto Lamongan Rp 13.000 | + Koya Rp 15.000","4.7","Soto Lamongan Nganjuk","https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80"],
+["Pecel Pincuk & Nasi Jagung","Loceret, Nganjuk","Pecel pincuk + nasi jagung.","Pecel Rp 10.000 | Nasi Jagung Rp 10.000","4.7","Pecel Pincuk Nganjuk","https://images.unsplash.com/photo-1540189549336-e6e99c4299bd?w=800&q=80"],
+["Wedang Ronde & Angsle","Alun-Alun Nganjuk • Malam","Hangat, cocok malam.","Wedang Ronde Rp 8.000 | Angsle Rp 9.000","4.6","Wedang Ronde Nganjuk","https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80"],
+["Kopi & Angkringan Nganjuk","Alun-Alun Nganjuk • Malam","Ngopi + sego kucing.","Kopi Rp 5.000 | Sego Kucing Rp 4.000 | Sate Usus Rp 5.000","4.8","Angkringan Nganjuk","https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80"],
+["Pisang Goreng & Gorengan","Nganjuk Kota","Gorengan hangat.","Pisang Goreng Rp 5.000 | Tahu Isi Rp 4.000 | Tempe Mendoan Rp 5.000","4.6","Pisang Goreng Nganjuk","https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800&q=80"],
+["Leker & Kue Leker","Depan Pasar Nganjuk","Leker tipis renyah.","Leker Coklat Rp 8.000 | Leker Keju Rp 10.000","4.5","Leker Nganjuk","https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80"],
+["Donat & Roti Bakar Nganjuk","Nganjuk Kota","Donat empuk + roti bakar.","Donat Rp 7.000 | Roti Bakar Coklat Rp 12.000","4.6","Donat Nganjuk","https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80"],
+["Kebab & Burger Nganjuk","Nganjuk Kota","Kebab + burger anak muda.","Kebab Rp 12.000 | Burger Rp 15.000","4.6","Kebab Nganjuk","https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&q=80"],
+["Pizza & Pasta Nganjuk","Nganjuk Kota","Pizza + pasta.","Pizza Rp 25.000 | Pasta Rp 20.000","4.6","Pizza Nganjuk","https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80"]
+];
+function render(list){
+  document.getElementById('list').innerHTML = list.map((d,i)=>{
+    return `<div class="card"><img src="${d[6]}" alt="${d[0]}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80'"><h3>${i+1}. ${d[0]} <span class="star">★ ${d[4]}</span></h3><small>${d[1]}<br>${d[2]}</small><div class="menu">${d[3].split('|').join('<br>')}</div><a class="map" href="https://www.google.com/maps/search/${encodeURIComponent(d[5])}" target="_blank">📍 Lihat Maps</a></div>`;
+  }).join('');
+}
+function filter(){
+  const q = document.getElementById('cari').value.toLowerCase();
+  render(data.filter(d=>d.join(' ').toLowerCase().includes(q)));
+}
+render(data);
+</script>
+</body></html>
