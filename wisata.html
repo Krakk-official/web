@@ -1,10 +1,56 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>50 Wisata Nganjuk - KRAKK NGANJUK</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}a{text-decoration:none}header{background:#0a7a42;color:#fff;padding:16px;text-align:center;position:sticky;top:0;z-index:99}header h1{font-size:20px}nav{display:flex;gap:8px;overflow-x:auto;padding:10px;background:#fff}nav a{color:#222;font-size:13px;font-weight:bold;background:#eee;padding:8px 12px;border-radius:20px;white-space:nowrap}.top{padding:14px;text-align:center}.top h2{font-size:20px}.top p{font-size:13px;color:#666;margin-top:6px}#cari{width:calc(100% - 28px);margin:12px 14px;padding:12px;border-radius:12px;border:1px solid #ddd;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 12px 20px}.card{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;height:130px;object-fit:cover;display:block;background:#ddd}.card .t{padding:10px;flex:1}.card b{font-size:13px;line-height:1.3;display:block;min-height:34px}.card small{font-size:11px;color:#666;line-height:1.4;display:block;margin:3px 0}.alamat{font-size:11px;color:#333;background:#f0f8ff;padding:6px;border-radius:8px}.rating{color:#ff9800;font-size:13px}.btn{display:block;text-align:center;background:#0a7a42;color:#fff;padding:8px;border-radius:8px;font-size:12px;font-weight:bold;margin-top:6px}.btn-map{background:#1a73e8}.komentar{margin-top:8px;border-top:1px solid #eee;padding-top:8px}.komentar h4{font-size:12px}.komen-list{font-size:11px;color:#444;margin:6px 0;line-height:1.5}.komen-list div{background:#f9f9f9;padding:6px;border-radius:8px;margin-bottom:4px}.komen-input{width:100%;padding:8px;border:1px solid #ddd;border-radius:8px;font-size:12px;margin-top:4px}.btn-komen{background:#ff9800;color:#fff;border:none;padding:7px 10px;border-radius:8px;font-size:11px;font-weight:bold;margin-top:4px;width:100%}.stars button{border:none;background:none;font-size:18px;cursor:pointer}footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:12px}</style></head><body>
-<header><h1>🏞️ 50 WISATA NGANJUK</h1><p>Alamat • Rating • Komentar • KRAKK NGANJUK</p></header>
-<nav><a href="index.html">🏠 Beranda</a><a href="kuliner.html">🍜 Kuliner</a><a href="wisata.html">🏞️ Wisata</a><a href="loker.html">💼 Loker</a><a href="bansos.html">🎁 Bansos</a></nav>
-<div class="top"><h2>50 Wisata Nganjuk Paling Hits</h2><p>Klik ⭐ untuk kasih rating, tulis komentar di bawah tiap wisata!</p></div>
-<input id="cari" placeholder="🔍 Cari wisata... contoh: Sedudo, Candi, Waduk" oninput="filter()">
-<div class="grid" id="list"></div>
-<footer><b>KRAKK NGANJUK</b><br>© 2026 - Portal Informasi Nganjuk</footer>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a7a42">
+  <title>50 Wisata Nganjuk - KRAKK NGANJUK</title>
+  <meta name="description" content="50 Wisata Nganjuk paling hits: Air Terjun Sedudo, Candi, Waduk Semantok, lengkap alamat, rating & komentar.">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --green: #0a7a42; --green-dark: #075c31; --orange: #ff8c00; --red: #ff3b30; --text: #222; --text-muted: #555; --bg: #f2f2f2; --radius: 14px; --max-width: 640px; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    header { background: var(--green); color: #fff; padding: 14px 16px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    header h1 { font-size: 1.25rem; letter-spacing: 1px; }
+    header p { font-size: 0.75rem; opacity: 0.9; margin-top: 4px; }
+    nav { display: flex; gap: 8px; overflow-x: auto; padding: 10px 12px; background: #fff; white-space: nowrap; scrollbar-width: none; box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: sticky; top: 62px; z-index: 99; }
+    nav::-webkit-scrollbar { display: none; }
+    nav a { color: var(--text); font-size: 0.8rem; font-weight: 700; background: #f2f2f2; padding: 8px 14px; border-radius: 20px; flex-shrink: 0; }
+    nav a.active { background: #e8f5ee; color: var(--green); }
+    .top { background: #fff; margin: 12px; border-radius: var(--radius); padding: 16px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.05); max-width: var(--max-width); }
+    @media (min-width: 768px) { .top { margin: 16px auto; } }
+    .top h2 { font-size: 1.2rem; } .top p { font-size: 0.8rem; color: var(--text-muted); margin-top: 6px; }
+    #cari { display: block; width: calc(100% - 24px); max-width: var(--max-width); margin: 12px auto; padding: 12px; border-radius: 12px; border: 1px solid #ddd; font-size: 14px; background: #fff; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 12px 20px; max-width: 900px; margin: 0 auto; }
+    @media (min-width: 768px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .card { background: #fff; border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .card img { width: 100%; height: 140px; object-fit: cover; display: block; background: #ddd; }
+    .card .t { padding: 12px; flex: 1; }
+    .card b { font-size: 13px; line-height: 1.3; display: block; min-height: 34px; }
+    .card small { font-size: 11px; color: var(--text-muted); line-height: 1.4; display: block; margin: 3px 0; }
+    .alamat { font-size: 11px; color: #333; background: #f0f8ff; padding: 6px; border-radius: 8px; }
+    .rating { color: #ff9800; font-size: 12px; font-weight: bold; }
+    .btn { display: block; text-align: center; background: var(--green); color: #fff; padding: 8px; border-radius: 8px; font-size: 12px; font-weight: bold; margin-top: 6px; }
+    .btn-map { background: #1a73e8; }
+    .komentar { margin-top: 8px; border-top: 1px solid #eee; padding-top: 8px; }
+    .komentar h4 { font-size: 12px; }
+    .komen-list { font-size: 11px; color: #444; margin: 6px 0; line-height: 1.5; }
+    .komen-list div { background: #f9f9f9; padding: 6px; border-radius: 8px; margin-bottom: 4px; }
+    .komen-input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 8px; font-size: 12px; margin-top: 4px; }
+    .btn-komen { background: var(--orange); color: #fff; border: none; padding: 7px 10px; border-radius: 8px; font-size: 11px; font-weight: bold; margin-top: 4px; width: 100%; cursor: pointer; }
+    .stars button { border: none; background: none; font-size: 18px; cursor: pointer; }
+    footer { background: #111; color: #aaa; text-align: center; padding: 20px 16px; font-size: 0.75rem; line-height: 1.7; }
+    footer strong { color: #ddd; }
+  </style>
+</head>
+<body>
+  <header><h1>🏞️ 50 WISATA NGANJUK</h1><p>Alamat • Rating • Komentar • KRAKK NGANJUK</p></header>
+  <nav><a href="index.html">🏠 Beranda</a><a href="bansos.html">🎁 Bansos</a><a href="loker.html">💼 Loker</a><a href="kuliner.html">🍜 Kuliner</a><a href="wisata.html" class="active">🏞️ Wisata</a></nav>
+  <div class="top"><h2>50 Wisata Nganjuk Paling Hits</h2><p>Klik ⭐ untuk kasih rating, tulis komentar di bawah tiap wisata!</p></div>
+  <input id="cari" placeholder="🔍 Cari wisata... contoh: Sedudo, Candi, Waduk" oninput="filter()">
+  <div class="grid" id="list"></div>
+  <footer><strong>KRAKK NGANJUK</strong><br>© 2026 - Portal Informasi Nganjuk</footer>
 <script>
 const fotoAsli={0:"https://travelspromo.com/wp-content/uploads/2020/03/19-air-terjun-sedudo-putut-wijanarko.jpg",1:"https://dzofar.com/wp-content/uploads/2013/12/air-terjun-singikromo-indah.jpg",2:"https://nativeindonesia.com/wp-content/uploads/2020/11/air-terjun-roro-kuning-1.jpg",5:"https://kombi.id/wp-content/uploads/2025/11/94501-melihat-bendungan-semantok-yang-jadi-bendungan-terpanjang-di-indonesia-dukung-ketahanan-pa6914827671412",6:"https://aventuro.funding.ninja/api/places/59058/images/3?v=4",10:"https://aventuro.funding.ninja/api/places/65133/images/0?v=4",11:"https://awsimages.detik.net.id/community/media/visual/2025/04/15/candi-ngetos-di-nganjuk-ditetapkan-jadi-cagar-budaya-1744694927426_169.jpeg?w=700&q=90",12:"https://cdn.wisata.app/diary/82dd432c-2929-48d7-a654-e3bc48d14f46.jpg",14:"https://nativeindonesia.com/foto/2023/08/wisata-goa-margo-tresno-nganjuk.jpg",16:"https://dzofar.com/wp-content/uploads/2015/06/bukit-cinta-panorama-.jpg",20:"https://aventuro.funding.ninja/api/places/12785/images/0?v=4",21:"https://awsimages.detik.net.id/community/media/visual/2026/06/28/taman-nyawiji-nganjuk-jadi-jujugan-rekreasi-keluarga-saat-libur-panjang-sekolah-1782626394843_169.jpeg?w=700&q=90",23:"https://aventuro.funding.ninja/api/places/2225270/images/0?v=4",25:"https://nativeindonesia.com/foto/2023/08/wisata-sendang-putri-wilis.jpg",29:"https://mojok.co/terminal/wp-content/uploads/2023/04/Desain-tanpa-judul-2023-04-29T060220.965-750x375.jpg",30:"https://static.promediateknologi.id/crop/0x0:0x0/750x500/webp/photo/p1/967/2023/10/14/FotoJet-8-965986165.jpg",34:"https://hariansurabaya.com/wp-content/uploads/2023/04/Tinjau-Pasar-Wage-Nganjuk-Gubernur-Khofifah-Pantau-Harga-Bahan-Pokok-dan-Pastikan-Stoknya-Dalam-Kondisi-Aman-696x500.jpg",43:"https://dl.kaskus.id/imagizer.imageshack.us/v2/523x392q90/923/uenByv.jpg",44:"https://blog.pigijo.com/wp-content/uploads/2021/11/Gambar-1-Gunung-Wilis-HD.jpg"};
 const data=[
@@ -63,7 +109,9 @@ function getKomen(i){try{return JSON.parse(localStorage.getItem("komen_wisata_"+
 function getRate(i){return localStorage.getItem("rate_wisata_"+i)||""}
 function setRate(i,v){localStorage.setItem("rate_wisata_"+i,v);render(data)}
 function addKomen(i){let inp=document.getElementById("in"+i);let nama=document.getElementById("nama"+i);if(!inp.value.trim())return alert("Tulis komentar dulu met!");let arr=getKomen(i);arr.push({n:nama.value||"Pengunjung",t:inp.value});localStorage.setItem("komen_wisata_"+i,JSON.stringify(arr));render(data)}
-function render(arr){document.getElementById("list").innerHTML=arr.map(d=>{let idx=data.indexOf(d);let img=fotoAsli[idx]||"https://picsum.photos/seed/nganjuk"+idx+"/800/400";let label=fotoAsli[idx]?"📸 FOTO ASLI":"🖼️ ILUSTRASI";let komen=getKomen(idx);let rate=getRate(idx);let stars=[1,2,3,4,5].map(s=>`<button onclick="setRate(${idx},${s})">${s<=rate?"⭐":"☆"}</button>`).join("");return `<div class="card"><img src="${img}" onerror="this.src='https://picsum.photos/seed/nganjuk${idx}/800/400'"><div class="t"><b>${idx+1}. ${d[0]}</b><small>${d[3]}</small><div class="alamat">📍 ${d[2]}</div><div class="rating">⭐ ${d[3]} / 5.0 ${label}</div><div class="stars">${stars} <small>${rate?"Kamu kasih "+rate+" ⭐":"Kasih rating!"}</small></div><a class="btn btn-map" href="https://www.google.com/maps/search/${encodeURIComponent(d[0]+' Nganjuk')}" target="_blank">📍 Buka di Google Maps</a><div class="komentar"><h4>💬 Komentar (${komen.length})</h4><div class="komen-list">${komen.length?komen.map(k=>`<div><b>${k.n}:</b> ${k.t}</div>`).join(""):"<small>Belum ada komentar. Jadi yang pertama!</small>"}</div><input class="komen-input" id="nama${idx}" placeholder="Nama kamu..."><input class="komen-input" id="in${idx}" placeholder="Tulis pengalaman kamu di sini..."><button class="btn-komen" onclick="addKomen(${idx})">Kirim Komentar</button></div></div></div>`}).join("")}
+function render(arr){document.getElementById("list").innerHTML=arr.map(d=>{let idx=data.indexOf(d);let img=fotoAsli[idx]||"https://picsum.photos/seed/nganjuk"+idx+"/800/400";let label=fotoAsli[idx]?"📸 FOTO ASLI":"🖼️ ILUSTRASI";let komen=getKomen(idx);let rate=getRate(idx);let stars=[1,2,3,4,5].map(s=>`<button onclick="setRate(${idx},${s})">${s<=rate?"⭐":"☆"}</button>`).join("");return `<div class="card"><img src="${img}" onerror="this.src='https://picsum.photos/seed/nganjuk${idx}/800/400'"><div class="t"><b>${idx+1}. ${d[0]}</b><small>${d[4]}</small><div class="alamat">📍 ${d[2]}</div><div class="rating">⭐ ${d[3]} / 5.0 ${label}</div><div class="stars">${stars} <small>${rate?"Kamu kasih "+rate+" ⭐":"Kasih rating!"}</small></div><a class="btn btn-map" href="https://www.google.com/maps/search/${encodeURIComponent(d[0]+' Nganjuk')}" target="_blank">📍 Buka di Google Maps</a><div class="komentar"><h4>💬 Komentar (${komen.length})</h4><div class="komen-list">${komen.length?komen.map(k=>`<div><b>${k.n}:</b> ${k.t}</div>`).join(""):"<small>Belum ada komentar. Jadi yang pertama!</small>"}</div><input class="komen-input" id="nama${idx}" placeholder="Nama kamu..."><input class="komen-input" id="in${idx}" placeholder="Tulis pengalaman kamu di sini..."><button class="btn-komen" onclick="addKomen(${idx})">Kirim Komentar</button></div></div></div>`}).join("")}
 function filter(){let q=document.getElementById("cari").value.toLowerCase();render(data.filter(d=>d[0].toLowerCase().includes(q)||d[1].toLowerCase().includes(q)||d[2].toLowerCase().includes(q)))}
 render(data);
-</script></body></html>
+</script>
+</body>
+</html>
