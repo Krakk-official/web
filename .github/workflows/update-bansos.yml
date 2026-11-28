@@ -2,9 +2,8 @@ name: Update Berita Bansos
 
 on:
   schedule:
-    # Setiap 6 jam (UTC). 00:00, 06:00, 12:00, 18:00 UTC
     - cron: "0 */6 * * *"
-  workflow_dispatch: {}  # supaya bisa dijalankan manual dari tab Actions
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -32,6 +31,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Tidak ada perubahan."
           else
-            git commit -m "chore: update berita bansos $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore: update berita bansos"
             git push
           fi
