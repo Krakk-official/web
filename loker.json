@@ -7,6 +7,51 @@
     "pendidikan": "SMA/SMK",
     "deskripsi": "Pria/Wanita, maks 25 tahun, siap kerja shift.",
     "wa": "6281234567890",
-    "status": "buka"
+    "status": "buka",
+    "expire": "2026-12-15"
+  },
+  {
+    "judul": "Part Time Store Crew",
+    "perusahaan": "NINETYNINE",
+    "lokasi": "Jl. Yos Sudarso No.25, Nganjuk",
+    "gaji": "Part Time 6 Jam",
+    "pendidikan": "SMA/SMK",
+    "deskripsi": "Cewek 20-27 thn, berhijab, tidak kuliah.",
+    "wa": "6281234567890",
+    "status": "buka",
+    "expire": "2026-12-20"
+  },
+  {
+    "judul": "Chef / Juru Masak",
+    "perusahaan": "Dapur Radin",
+    "lokasi": "Payaman, Nganjuk",
+    "gaji": "Rp 1 Juta+ + Makan",
+    "pendidikan": "SMA/SMK",
+    "deskripsi": "Cewek, bisa masak, rajin.",
+    "wa": "6285793872805",
+    "status": "buka",
+    "expire": "2026-12-31"
+  },
+  {
+    "judul": "Sales Executive GoTo Financial",
+    "perusahaan": "Staffinc Group",
+    "lokasi": "Kab. Nganjuk",
+    "gaji": "Rp 3,15 - 3,25 Juta + Bonus",
+    "pendidikan": "SMA/SMK",
+    "deskripsi": "Suka lapangan, komunikatif.",
+    "wa": "6281234567890",
+    "status": "buka",
+    "expire": "2026-12-10"
+  },
+  {
+    "judul": "Promotor Outlet Indodana",
+    "perusahaan": "MyRobin",
+    "lokasi": "Nganjuk",
+    "gaji": "Rp 3 - 5 Juta",
+    "pendidikan": "SMA/SMK",
+    "deskripsi": "18-32 thn, tanpa pengalaman bisa, stay di outlet.",
+    "wa": "6281234567890",
+    "status": "buka",
+    "expire": "2026-12-25"
   }
 ]
