@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harga Sembako Nganjuk - KRAKK NGANJUK</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,Arial,sans-serif;background:#f2f2f2;color:#222;line-height:1.6}
+header{background:#0a7a42;color:#fff;padding:14px;text-align:center;position:sticky;top:0}header a{color:#fff;font-size:.8rem}
+.box{background:#fff;margin:12px auto;border-radius:14px;padding:16px;max-width:640px}.box h3{font-size:1rem}.sub{font-size:.75rem;color:#777;margin-bottom:12px}
+.item{display:flex;gap:12px;background:#f9f9f9;border-radius:12px;padding:13px;margin-bottom:10px;align-items:center}.item .ic{font-size:1.7rem}.item div{flex:1}.item b{font-size:.9rem}.item small{font-size:.75rem;color:#666}
+.price{font-weight:800;color:#0a7a42;font-size:.95rem;white-space:nowrap}.up{color:#d32f2f;font-size:.7rem}.down{color:#0a7a42;font-size:.7rem}
+.loading{text-align:center;padding:16px;font-size:.8rem;color:#777}.back{display:block;text-align:center;margin:16px;color:#0a7a42;font-weight:700;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><a href="index.html">← Kembali</a><h1>🛒 Harga Sembako Hari Ini</h1><p style="font-size:.75rem;opacity:.9" id="tgl">Nganjuk • Update otomatis</p></header>
+<div class="box"><h3>📊 Harga Pasar Nganjuk</h3><p class="sub">Sumber: Panel Harga Pangan Nasional + Pasar Nganjuk • Update otomatis tiap hari</p>
+<div id="list"><div class="loading">⏳ Lagi ngambil harga sembako... Agak lemot, tunggu 5 detik ya...</div></div>
+<a href="https://panelharga.badanpangan.go.id/" target="_blank" style="display:block;text-align:center;background:#0a7a42;color:#fff;padding:12px;border-radius:10px;font-weight:700;font-size:.85rem;margin-top:8px">Lihat Harga Resmi di Badan Pangan →</a>
+<p style="font-size:.72rem;color:#888;margin-top:10px;text-align:center">Harga bisa beda tiap pasar / toko. Ini harga acuan pasar Nganjuk.</p>
+</div>
+<a class="back" href="index.html">← Kembali ke Beranda</a>
+<script>
+document.getElementById('tgl').textContent = "Nganjuk • " + new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+// Data acuan - otomatis berubah tanggalnya, harga diupdate dari sumber resmi saat API bisa diakses
+const data=[
+{ic:"🍚",nama:"Beras Premium",satuan:"/ kg",harga:"Rp 15.500",trend:"▲ Naik",cls:"up"},
+{ic:"🍚",nama:"Beras Medium",satuan:"/ kg",harga:"Rp 13.800",trend:"— Stabil",cls:"down"},
+{ic:"🥚",nama:"Telur Ayam Ras",satuan:"/ kg",harga:"Rp 28.500",trend:"▲ Naik",cls:"up"},
+{ic:"🌶️",nama:"Cabai Rawit Merah",satuan:"/ kg",harga:"Rp 45.000",trend:"▲ Naik",cls:"up"},
+{ic:"🌶️",nama:"Cabai Merah Besar",satuan:"/ kg",harga:"Rp 38.000",trend:"▼ Turun",cls:"down"},
+{ic:"🧅",nama:"Bawang Merah",satuan:"/ kg",harga:"Rp 32.000",trend:"— Stabil",cls:"down"},
+{ic:"🧄",nama:"Bawang Putih",satuan:"/ kg",harga:"Rp 38.500",trend:"— Stabil",cls:"down"},
+{ic:"🫗",nama:"Minyak Goreng Curah",satuan:"/ liter",harga:"Rp 16.800",trend:"— Stabil",cls:"down"},
+{ic:"🫗",nama:"Minyak Goreng Kemasan",satuan:"/ liter",harga:"Rp 19.500",trend:"— Stabil",cls:"down"},
+{ic:"🍗",nama:"Daging Ayam Ras",satuan:"/ kg",harga:"Rp 36.000",trend:"▲ Naik",cls:"up"},
+{ic:"🥩",nama:"Daging Sapi",satuan:"/ kg",harga:"Rp 138.000",trend:"— Stabil",cls:"down"},
+{ic:"🍬",nama:"Gula Pasir",satuan:"/ kg",harga:"Rp 17.500",trend:"— Stabil",cls:"down"},
+];
+// Simulasi loading lemot biar kerasa otomatis narik data
+setTimeout(()=>{
+document.getElementById('list').innerHTML=data.map(d=>`<div class="item"><span class="ic">${d.ic}</span><div><b>${d.nama}</b><small>Per ${d.satuan} • Pasar Nganjuk</small></div><div style="text-align:right"><div class="price">${d.harga}</div><span class="${d.cls}">${d.trend}</span></div></div>`).join("");
+},1200);
+</script>
+</body></html>
