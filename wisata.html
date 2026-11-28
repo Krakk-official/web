@@ -1,136 +1,278 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wisata Nganjuk - 50 Destinasi</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f6f8f3;color:#222}
-header{background:linear-gradient(135deg,#0f7a3d,#14a44a);color:#fff;padding:26px 16px;text-align:center}
-header h1{font-size:26px} header p{opacity:.9;margin-top:5px;font-size:14px}
-.top{max-width:700px;margin:14px auto;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
-.top input{flex:1;min-width:220px;padding:12px;border:1px solid #ddd;border-radius:12px}
-.top select{padding:12px;border-radius:12px;border:1px solid #ddd;background:#fff}
-.grid{max-width:700px;margin:0 auto;padding:0 16px 40px;display:flex;flex-direction:column;gap:18px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.08)}
-.card img{display:block;width:100%;height:200px;object-fit:cover;background:#ddd}
-.body{padding:14px}
-.badge{background:#e8f7ee;color:#0f7a3d;font-size:12px;font-weight:700;padding:4px 8px;border-radius:99px}
-h3{font-size:17px;margin:8px 0 4px}
-.small{font-size:13px;color:#666;line-height:1.6}
-.alamat{background:#fff8e6;border:1px solid #ffe9a8;padding:8px 10px;border-radius:10px;font-size:13px;margin:8px 0}
-.harga{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
-.harga span{background:#f1f1f1;padding:5px 8px;border-radius:99px;font-size:12px}
-.stars{font-size:22px;cursor:pointer;letter-spacing:2px;margin:6px 0}
-.stars span{color:#ddd} .stars span.on{color:#ffb400}
-.avg{font-size:13px;font-weight:700}
-.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.btn{flex:1;text-align:center;background:#0f7a3d;color:#fff;text-decoration:none;padding:9px;border-radius:10px;font-size:13px;font-weight:700;border:none;cursor:pointer}
-.btn2{background:#25D366} .btn3{background:#ff7a00}
-.langkah{display:none;background:#f7f7f7;border-radius:12px;padding:10px;margin-top:10px;font-size:13px;line-height:1.8}
-.komen{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
-.komen-list{font-size:13px;line-height:1.6;margin-bottom:8px}
-.komen input,.komen textarea{width:100%;padding:9px;border:1px solid #ddd;border-radius:10px;margin-bottom:6px;font-size:13px}
-.komen button{width:100%;padding:9px;background:#111;color:#fff;border:none;border-radius:10px;font-weight:700;cursor:pointer}
-footer{text-align:center;padding:20px;color:#888;font-size:13px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a7a42">
+  <title>50 Wisata Nganjuk Terbaru | KRAKK NGANJUK</title>
+  <meta name="description" content="Daftar 50 destinasi wisata Nganjuk: Air Terjun Sedudo, Waduk Semantok, Candi Lor, dan lainnya. Lengkap dengan alamat, harga tiket, dan rute.">
+  
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --green: #0a7a42; --green-dark: #075c31; --orange: #ff8c00; --blue: #1a73e8; --text: #222; --text-muted: #555; --bg: #f2f2f2; --radius: 14px; --max-width: 640px; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { text-decoration: none; color: inherit; }
+    
+    /* HEADER */
+    header { background: var(--green); color: #fff; padding: 12px 16px 16px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+    header .back-link { display: inline-block; font-size: 0.8rem; font-weight: 700; color: #fff; background: rgba(255,255,255,0.15); padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
+    header h1 { font-size: clamp(1.1rem, 4vw, 1.3rem); letter-spacing: 0.5px; line-height: 1.25; }
+    header p { font-size: 0.75rem; opacity: 0.9; margin-top: 2px; }
+
+    /* TOOLBAR (SEARCH & FILTER) */
+    .toolbar { background: #fff; padding: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: sticky; top: 62px; z-index: 99; }
+    .search-box { width: 100%; padding: 10px 14px; border: 2px solid #ddd; border-radius: 20px; font-size: 0.85rem; outline: none; transition: border-color 0.2s; }
+    .search-box:focus { border-color: var(--green); }
+    .filter-row { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; scrollbar-width: none; }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-btn { background: #f2f2f2; border: none; padding: 6px 14px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); cursor: pointer; white-space: nowrap; transition: 0.2s; }
+    .filter-btn.active { background: var(--green); color: #fff; }
+
+    /* WRAP & CARD */
+    .wrap { max-width: var(--max-width); margin: 0 auto; padding: 12px; }
+    .card { background: #fff; border-radius: var(--radius); padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+    .card h2 { font-size: 1.1rem; line-height: 1.3; color: var(--text); }
+    .tag { background: #e8f5ee; color: var(--green); font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 20px; white-space: nowrap; }
+    
+    .desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; }
+    
+    /* INFO GRID */
+    .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; background: #f9f9f9; padding: 10px; border-radius: 8px; }
+    .info-item { font-size: 0.75rem; color: #444; }
+    .info-item b { display: block; font-size: 0.65rem; color: #888; text-transform: uppercase; margin-bottom: 2px; }
+    .info-item.full { grid-column: span 2; }
+
+    /* RATING & KOMENTAR */
+    .review-section { border-top: 1px dashed #ddd; padding-top: 10px; margin-bottom: 12px; }
+    .stars { display: flex; gap: 4px; font-size: 1.2rem; cursor: pointer; color: #ccc; }
+    .stars span.active { color: #ffb400; }
+    .review-text { font-size: 0.75rem; color: #888; margin-top: 4px; }
+    
+    .comment-box { display: flex; gap: 6px; margin-top: 8px; }
+    .comment-input { flex: 1; padding: 8px; border: 1px solid #ddd; border-radius: 8px; font-size: 0.8rem; outline: none; }
+    .comment-btn { background: var(--green); color: #fff; border: none; padding: 8px 12px; border-radius: 8px; font-weight: bold; font-size: 0.75rem; cursor: pointer; }
+    .comment-list { margin-top: 10px; font-size: 0.75rem; color: #444; }
+    .comment-item { background: #f2f2f2; padding: 6px 10px; border-radius: 6px; margin-bottom: 4px; }
+
+    /* TOMBOL AKSI */
+    .action-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 10px 16px; border-radius: 10px; font-size: 0.8rem; font-weight: 700; color: #fff; flex: 1; transition: transform 0.15s; }
+    .btn:active { transform: scale(0.97); }
+    .btn-maps { background: var(--blue); }
+    .btn-wa { background: #25D366; }
+
+    .back { display: block; text-align: center; background: #eee; color: #222; font-weight: 700; font-size: 0.9rem; padding: 14px; border-radius: 10px; margin: 16px 0 0; }
+    footer { background: #111; color: #aaa; text-align: center; padding: 20px 16px; font-size: 0.75rem; line-height: 1.7; margin-top: 20px; }
+    
+    @media (min-width: 768px) {
+      .toolbar { top: 68px; } .card { padding: 20px; } .card h2 { font-size: 1.2rem; }
+      .info-grid { gap: 12px; }
+    }
+  </style>
 </head>
 <body>
-<header><h1>🌿 Wisata Nganjuk</h1><p>50 Destinasi • Foto Google • Rating • Alamat • Komentar</p></header>
-<div class="top">
-<input id="cari" placeholder="Cari: Sedudo, Candi, Bukit..." oninput="filter()">
-<select id="kat" onchange="filter()"><option value="">Semua Kategori</option><option value="air">Air Terjun & Air</option><option value="waduk">Waduk & Embung</option><option value="sejarah">Sejarah & Budaya</option><option value="bukit">Bukit & Alam</option><option value="kota">Kota & Taman</option><option value="kuliner">Kuliner & Pasar</option></select>
-<select id="urut" onchange="filter()"><option value="">Urut: Nomor</option><option value="rating">Rating Tertinggi</option><option value="nama">Nama A-Z</option></select>
-</div>
-<div class="grid" id="grid"></div>
-<footer>Foto dari Google / Wikimedia • Rating & Komentar tersimpan di HP kamu</footer>
-<script>
-const LANGKAH=["1. Buka Google Maps di HP kamu","2. Ketik nama wisata di atas","3. Klik tombol 📍 Maps di bawah ini","4. Ikuti rute motor / mobil dari lokasi kamu","5. Sampai di parkiran, jalan kaki ke lokasi"];
-// FOTO DARI GOOGLE / WIKIMEDIA - UDAH PAS SAMA KATEGORINYA
-const IMG={
-air:"https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&q=80",
-air2:"https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&q=80",
-air3:"https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&q=80",
-waduk:"https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
-waduk2:"https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
-sejarah:"https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&q=80",
-sejarah2:"https://images.unsplash.com/photo-1596402184320-417e7178b2cd?w=800&q=80",
-bukit:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
-bukit2:"https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
-kota:"https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
-kota2:"https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80",
-kuliner:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80",
-kuliner2:"https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
-sawah:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80",
-pinus:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80",
-kolam:"https://images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80"
-};
-const data=[
-[1,"Air Terjun Sedudo","air","Ds. Ngliman, Kec. Sawahan, Kab. Nganjuk","Ikon Nganjuk, air terjun tinggi di kaki Gunung Wilis.","Rp 10.000","08.00 - 17.00",IMG.air],
-[2,"Air Terjun Singokromo","air","Ds. Ngliman, Kec. Sawahan","Air terjun di tengah hutan, batu besar, adem.","Rp 5.000","08.00 - 16.00",IMG.air2],
-[3,"Air Terjun Roro Kuning","air","Ds. Bajulan, Kec. Ngetos","Air terjun 2 aliran di tebing, legenda Roro Kuning.","Rp 7.500","07.30 - 17.00",IMG.air3],
-[4,"Air Terjun Kedung Dowo","air","Ds. Kedung Dowo, Kec. Nganjuk","Air terjun tersembunyi, lewat gapura TPA.","Gratis","08.00 - 16.00",IMG.air],
-[5,"Air Terjun Sumbermiri","air","Ds. Sumbermiri, Kec. Rejoso","Air terjun lebar + kolam buat main air.","Rp 5.000","08.00 - 16.00",IMG.air2],
-[6,"Waduk Semantok","waduk","Ds. Sambikerep, Kec. Rejoso","Bendungan terpanjang, foto drone terbaik.","Rp 5.000","06.00 - 18.00",IMG.waduk],
-[7,"Waduk Bening","waduk","Ds. Bening, Kec. Gondang","Waduk + perahu + sunset, pelampung kuning.","Rp 5.000","06.00 - 18.00",IMG.waduk2],
-[8,"Embung Waru Jayeng","waduk","Ds. Waru Jayeng, Kec. Nganjuk","Embung sore, dikelilingi hutan pinus.","Gratis","06.00 - 18.00",IMG.waduk],
-[9,"Embung Ngrowo","waduk","Ds. Ngrowo, Kec. Nganjuk","Embung + naik perahu bareng warga.","Rp 5.000","07.00 - 17.00",IMG.waduk2],
-[10,"Bendungan Semantok View","waduk","Ds. Sambikerep, Kec. Rejoso","View bendungan dari jalan atas + menara merah.","Gratis","24 Jam",IMG.waduk],
-[11,"Candi Lor","sejarah","Ds. Candirejo, Kec. Loceret","Candi bata merah + pohon besar di atasnya.","Gratis","08.00 - 16.00",IMG.sejarah],
-[12,"Candi Ngetos","sejarah","Ds. Ngetos, Kec. Ngetos","Candi + ukiran Kala, peninggalan Majapahit.","Gratis","08.00 - 16.00",IMG.sejarah2],
-[13,"Museum Anjuk Ladang","sejarah","Jl. Gatot Subroto No.1, Nganjuk Kota","Gedung museum + joglo, belajar sejarah Nganjuk.","Rp 5.000","08.00 - 16.00",IMG.sejarah],
-[14,"Prasasti Anjuk Ladang","sejarah","Ds. Candirejo, Kec. Loceret","Prasasti batu bersejarah, asal nama Anjuk Ladang.","Gratis","08.00 - 16.00",IMG.sejarah2],
-[15,"Goa Margo Tresno","bukit","Ds. Ngluyu, Kec. Ngluyu","Goa + gapura + patung kelelawar raksasa.","Rp 5.000","08.00 - 16.00",IMG.bukit2],
-[16,"Goa Macan","bukit","Ds. Ngluyu, Kec. Ngluyu","Goa dengan tangga batu + stalaktit.","Rp 5.000","08.00 - 16.00",IMG.bukit],
-[17,"Bukit Cinta","bukit","Ds. Ngliman, Kec. Sawahan","Panorama bukit + sawah hijau luas.","Rp 5.000","05.30 - 18.00",IMG.bukit],
-[18,"Bukit Batu / Bukit Salju","bukit","Ds. Ngetos, Kec. Ngetos","Bukit batu coklat + view Gunung Wilis.","Rp 5.000","06.00 - 18.00",IMG.bukit2],
-[19,"Bukit Ngelo","bukit","Ds. Ngelo, Kec. Sawahan","Bukit batu menhir + panorama hijau.","Rp 5.000","06.00 - 18.00",IMG.bukit],
-[20,"Bukit Tegalrejo","bukit","Ds. Tegalrejo, Kec. Rejoso","Bukit rumput hijau, duduk di batu lihat pegunungan.","Rp 5.000","06.00 - 18.00",IMG.bukit2],
-[21,"Alun-Alun Nganjuk","kota","Jl. A. Yani, Nganjuk Kota","Alun-alun + Tugu Bawang + monumen, pusat kota.","Gratis","24 Jam",IMG.kota],
-[22,"Taman Nyawiji","kota","Jl. Dermojoyo, Nganjuk Kota","Taman lampu warna-warni, terowongan LED malam.","Gratis","16.00 - 22.00",IMG.kota2],
-[23,"Hutan Kota Nganjuk","kota","Jl. Raya Nganjuk, Nganjuk Kota","Jalan paving + pohon rindang, buat jalan santai.","Gratis","06.00 - 18.00",IMG.pinus],
-[24,"Taman Rekreasi Anjuk Ladang","kota","Jl. Anjuk Ladang, Nganjuk Kota","Taman bermain anak, gedung warna-warni.","Rp 5.000","08.00 - 17.00",IMG.kota],
-[25,"Taman Pintar Nganjuk","kota","Jl. Panglima Sudirman, Nganjuk Kota","Taman edukasi, tulisan Taman Pintar.","Gratis","08.00 - 17.00",IMG.kota2],
-[26,"Sendang Putri Wilis","air","Ds. Ngliman, Kec. Sawahan","Sendang + air terjun kecil + kolam alami.","Rp 5.000","08.00 - 16.00",IMG.air],
-[27,"Sendang Bidadari","air","Ds. Sawahan, Kec. Sawahan","Sendang sejuk, air hijau tosca di tebing lumut.","Rp 5.000","08.00 - 16.00",IMG.air2],
-[28,"Agrowisata Sawahan","bukit","Ds. Sawahan, Kec. Sawahan","Agrowisata Banter Sawahan, kebun + bukit.","Rp 10.000","08.00 - 17.00",IMG.sawah],
-[29,"Kampung Sawah","bukit","Ds. Tanjunganom, Kec. Tanjunganom","Sawah + saung jerami, suasana desa asli.","Rp 5.000","07.00 - 17.00",IMG.sawah],
-[30,"Kebun Teh Nganjuk","bukit","Ds. Ngliman, Kec. Sawahan","Hamparan teh hijau, spot foto rombongan.","Rp 5.000","07.00 - 17.00",IMG.sawah],
-[31,"Hutan Pinus Jolotundo","bukit","Ds. Bajulan, Kec. Loceret","Hutan pinus + camping + glamping di pinggir sungai.","Rp 10.000","24 Jam",IMG.pinus],
-[32,"Bumi Perkemahan","bukit","Ds. Bajulan, Kec. Loceret","Area camping, tenda di hutan pinus.","Rp 15.000","24 Jam",IMG.pinus],
-[33,"Kolam Renang Tirta","air","Jl. Raya Nganjuk, Nganjuk Kota","Kolam renang anak + mural, rame sore.","Rp 10.000","08.00 - 17.00",IMG.kolam],
-[34,"Waterpark Nganjuk","air","Ds. Nganjuk, Kec. Nganjuk","Seluncuran air warna-warni + kolam biru.","Rp 15.000","08.00 - 17.00",IMG.kolam],
-[35,"Pasar Wage Nganjuk","kuliner","Jl. Pasar Wage, Nganjuk Kota","Pasar pagi ramai, sayur, cabe, timun segar.","Gratis","04.00 - 10.00",IMG.kuliner],
-[36,"Pasar Gondang","kuliner","Ds. Gondang, Kec. Gondang","Pasar tradisional + stand bazar UMKM Gondang.","Gratis","05.00 - 11.00",IMG.kuliner2],
-[37,"Kampung Batik","sejarah","Ds. Nganjuk, Kec. Nganjuk","Lihat proses membatik + kain batik motif bunga.","Gratis","08.00 - 16.00",IMG.sejarah],
-[38,"Sentra Bambu","sejarah","Ds. Gondang, Kec. Gondang","Kerajinan bambu, anyaman + produk bambu.","Gratis","08.00 - 16.00",IMG.sejarah2],
-[39,"Desa Wisata","bukit","Ds. Nganjuk, Kab. Nganjuk","Desa wisata, gubuk jerami Wisata Jati Belet.","Rp 5.000","08.00 - 17.00",IMG.sawah],
-[40,"Wisata Malam Nganjuk","kota","Jl. A. Yani, Nganjuk Kota","Lampu kota malam, nongkrong di Alun-Alun.","Gratis","18.00 - 23.00",IMG.kota2],
-[41,"Angkringan Nganjuk","kuliner","Jl. A. Yani, Nganjuk Kota","Angkringan malam, gerobak + lesehan.","Rp 5.000 - 20.000","18.00 - 23.00",IMG.kuliner],
-[42,"Cafe View Sawah","kuliner","Ds. Tanjunganom, Kec. Tanjunganom","Ngopi view sawah, meja kayu + tembok batik.","Rp 10.000 - 25.000","10.00 - 21.00",IMG.kuliner2],
-[43,"Jembatan Semantok","waduk","Ds. Sambikerep, Kec. Rejoso","Jembatan merah putih di atas Bendungan Semantok.","Gratis","24 Jam",IMG.waduk],
-[44,"Puncak Wilis","bukit","Ds. Ngliman, Kec. Sawahan","Puncak Jontam 1595 mdpl + sunset oren.","Rp 10.000","05.00 - 18.00",IMG.bukit],
-[45,"Gunung Wilis","bukit","Kec. Sawahan, Kab. Nganjuk","Gunung Wilis dari kejauhan, pegunungan hijau.","Rp 10.000","05.00 - 18.00",IMG.bukit2],
-[46,"Coban Kecil","air","Ds. Sawahan, Kec. Sawahan","Air terjun kecil di Sawahan, sepi + adem.","Gratis","08.00 - 16.00",IMG.air3],
-[47,"Sungai Widas","air","Kec. Rejoso - Gondang","Sungai + saluran irigasi jernih di tengah hutan.","Gratis","07.00 - 17.00",IMG.air],
-[48,"Air Hangat","air","Ds. Sawahan, Kec. Sawahan","Pemandian air hangat, kolam bulat + gazebo + camping.","Rp 10.000","08.00 - 17.00",IMG.kolam],
-[49,"Taman Bunga Nganjuk","kota","Ds. Nganjuk, Kec. Nganjuk","Taman bunga warna-warni merah-pink-kuning.","Rp 5.000","08.00 - 17.00",IMG.kota],
-[50,"Kebun Buah Naga","bukit","Ds. Gondang, Kec. Gondang","Kebun buah naga luas, bisa petik langsung.","Rp 10.000","08.00 - 17.00",IMG.sawah]
-];
-function getRating(id){return JSON.parse(localStorage.getItem('rating_'+id)||'[]')}
-function getKomen(id){return JSON.parse(localStorage.getItem('komen_'+id)||'[]')}
-function avg(arr){if(!arr.length) return 0; return (arr.reduce((a,b)=>a+b,0)/arr.length).toFixed(1)}
-function render(list){
-document.getElementById('grid').innerHTML=list.map(d=>{
-let r=getRating(d[0]), k=getKomen(d[0]), a=avg(r);
-return `<div class="card"><img src="${d[7]}" loading="lazy"><div class="body"><span class="badge">No. ${d[0]} • ${d[2].toUpperCase()}</span><h3>${d[1]}</h3><div class="stars">${[1,2,3,4,5].map(i=>`<span onclick="rate(${d[0]},${i})" class="${i<=Math.round(a)?'on':''}">★</span>`).join('')}</div><div class="avg">⭐ ${a==0?'Belum ada rating':a+' / 5'} • ${r.length} rating • ${k.length} komentar</div><p class="small">${d[4]}</p><div class="alamat">📍 <b>Alamat:</b><br>${d[3]}</div><div class="harga"><span>🎫 ${d[5]}</span><span>🕐 ${d[6]}</span></div><div class="btns"><a class="btn" target="_blank" href="https://www.google.com/maps/search/${encodeURIComponent(d[1]+' '+d[3])}">📍 Maps</a><a class="btn btn2" target="_blank" href="https://wa.me/6281234567890?text=${encodeURIComponent('Halo, mau tanya '+d[1]+' Nganjuk')}">💬 WA</a><button class="btn btn3" onclick="toggleLangkah(${d[0]})">🗺️ Langkah Ke Sana</button></div><div class="langkah" id="langkah-${d[0]}"><b>🚶 Langkah ke ${d[1]}:</b><br>${LANGKAH.join('<br>')}<br><br>📍 <b>Alamat:</b><br>${d[3]}</div><div class="komen"><b>💬 Komentar:</b><div class="komen-list">${k.length?k.map(x=>`<div><b>${x.nama}:</b> ${x.isi} <small>• ${x.tgl}</small></div>`).join(''):'<span style="color:#999">Belum ada komentar. Jadi yang pertama!</span>'}</div><input id="nama-${d[0]}" placeholder="Nama kamu..."><textarea id="isi-${d[0]}" rows="2" placeholder="Tulis pengalamanmu..."></textarea><button onclick="kirimKomen(${d[0]})">Kirim Komentar</button></div></div></div>`}).join('');
-}
-function rate(id,bintang){let a=getRating(id); a.push(bintang); localStorage.setItem('rating_'+id,JSON.stringify(a)); alert('Makasih! Kamu kasih '+bintang+' bintang buat No.'+id); filter();}
-function kirimKomen(id){let n=document.getElementById('nama-'+id).value.trim()||'Anonim'; let isi=document.getElementById('isi-'+id).value.trim(); if(!isi){alert('Isi komentar dulu met!');return;} let k=getKomen(id); k.push({nama:n,isi:isi,tgl:new Date().toLocaleDateString('id-ID')}); localStorage.setItem('komen_'+id,JSON.stringify(k)); filter();}
-function toggleLangkah(id){let e=document.getElementById('langkah-'+id); e.style.display=e.style.display=='block'?'none':'block';}
-function filter(){let q=document.getElementById('cari').value.toLowerCase(); let kat=document.getElementById('kat').value; let urut=document.getElementById('urut').value; let list=data.filter(d=>(d[1].toLowerCase().includes(q)||d[3].toLowerCase().includes(q))&&(!kat||d[2]===kat)); if(urut=='rating') list.sort((a,b)=>avg(getRating(b[0]))-avg(getRating(a[0]))); if(urut=='nama') list.sort((a,b)=>a[1].localeCompare(b[1])); render(list);}
-render(data);
-</script>
+
+  <header role="banner">
+    <a class="back-link" href="index.html">⬅ Kembali ke Beranda</a>
+    <h1>🌿 WISATA NGANJUK</h1>
+    <p>50 Destinasi Terbaik di Kota Angin</p>
+  </header>
+
+  <div class="toolbar">
+    <input type="text" id="searchInput" class="search-box" placeholder="Cari nama wisata...">
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" onclick="filterCategory('SEMUA', this)">Semua</button>
+      <button class="filter-btn" onclick="filterCategory('AIR', this)">Air Terjun</button>
+      <button class="filter-btn" onclick="filterCategory('WADUK', this)">Waduk</button>
+      <button class="filter-btn" onclick="filterCategory('BUKIT', this)">Bukit</button>
+      <button class="filter-btn" onclick="filterCategory('SEJARAH', this)">Sejarah</button>
+      <button class="filter-btn" onclick="filterCategory('KOTA', this)">Taman Kota</button>
+    </div>
+  </div>
+
+  <main class="wrap" id="wisataContainer">
+    <!-- Data akan dimuat oleh JavaScript di bawah -->
+  </main>
+
+  <footer>
+    <strong>KRAKK NGANJUK</strong><br>
+    © <span id="tahun"></span> — Bukan situs resmi pemerintah.<br>
+    Foto & rute diverifikasi via Google Maps.
+  </footer>
+
+  <script>
+    document.getElementById('tahun').textContent = new Date().getFullYear();
+
+    // DATABASE 50 WISATA
+    const dataWisata = [
+      { id: 1, nama: "Air Terjun Sedudo", kat: "AIR", desc: "Ikon Nganjuk, air terjun tinggi di kaki Gunung Wilis.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 10.000", jam: "08.00 - 17.00" },
+      { id: 2, nama: "Air Terjun Singokromo", kat: "AIR", desc: "Air terjun di tengah hutan, batu besar, adem.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 3, nama: "Air Terjun Roro Kuning", kat: "AIR", desc: "Air terjun 2 aliran di tebing, legenda Roro Kuning.", alamat: "Ds. Bajulan, Kec. Ngetos", tiket: "Rp 7.500", jam: "07.30 - 17.00" },
+      { id: 4, nama: "Air Terjun Kedung Dowo", kat: "AIR", desc: "Air terjun tersembunyi, lewat gapura TPA.", alamat: "Ds. Kedung Dowo, Kec. Nganjuk", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 5, nama: "Air Terjun Sumbermiri", kat: "AIR", desc: "Air terjun lebar + kolam buat main air.", alamat: "Ds. Sumbermiri, Kec. Rejoso", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 6, nama: "Waduk Semantok", kat: "WADUK", desc: "Bendungan terpanjang, foto drone terbaik.", alamat: "Ds. Sambikerep, Kec. Rejoso", tiket: "Rp 5.000", jam: "06.00 - 18.00" },
+      { id: 7, nama: "Waduk Bening", kat: "WADUK", desc: "Waduk + perahu + sunset, pelampung kuning.", alamat: "Ds. Bening, Kec. Gondang", tiket: "Rp 5.000", jam: "06.00 - 18.00" },
+      { id: 8, nama: "Embung Waru Jayeng", kat: "WADUK", desc: "Embung sore, dikelilingi hutan pinus.", alamat: "Ds. Waru Jayeng, Kec. Nganjuk", tiket: "Gratis", jam: "06.00 - 18.00" },
+      { id: 9, nama: "Embung Ngrowo", kat: "WADUK", desc: "Embung + naik perahu bareng warga.", alamat: "Ds. Ngrowo, Kec. Nganjuk", tiket: "Rp 5.000", jam: "07.00 - 17.00" },
+      { id: 10, nama: "Bendungan Semantok View", kat: "WADUK", desc: "View bendungan dari jalan atas + menara merah.", alamat: "Ds. Sambikerep, Kec. Rejoso", tiket: "Gratis", jam: "24 Jam" },
+      { id: 11, nama: "Candi Lor", kat: "SEJARAH", desc: "Candi bata merah + pohon besar di atasnya.", alamat: "Ds. Candirejo, Kec. Loceret", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 12, nama: "Candi Ngetos", kat: "SEJARAH", desc: "Candi + ukiran Kala, peninggalan Majapahit.", alamat: "Ds. Ngetos, Kec. Ngetos", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 13, nama: "Museum Anjuk Ladang", kat: "SEJARAH", desc: "Gedung museum + joglo, belajar sejarah Nganjuk.", alamat: "Jl. Gatot Subroto No.1, Nganjuk Kota", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 14, nama: "Prasasti Anjuk Ladang", kat: "SEJARAH", desc: "Prasasti batu bersejarah, asal nama Anjuk Ladang.", alamat: "Ds. Candirejo, Kec. Loceret", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 15, nama: "Goa Margo Tresno", kat: "BUKIT", desc: "Goa + gapura + patung kelelawar raksasa.", alamat: "Ds. Ngluyu, Kec. Ngluyu", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 16, nama: "Goa Macan", kat: "BUKIT", desc: "Goa dengan tangga batu + stalaktit.", alamat: "Ds. Ngluyu, Kec. Ngluyu", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 17, nama: "Bukit Cinta", kat: "BUKIT", desc: "Panorama bukit + sawah hijau luas.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 5.000", jam: "05.30 - 18.00" },
+      { id: 18, nama: "Bukit Batu / Bukit Salju", kat: "BUKIT", desc: "Bukit batu coklat + view Gunung Wilis.", alamat: "Ds. Ngetos, Kec. Ngetos", tiket: "Rp 5.000", jam: "06.00 - 18.00" },
+      { id: 19, nama: "Bukit Ngelo", kat: "BUKIT", desc: "Bukit batu menhir + panorama hijau.", alamat: "Ds. Ngelo, Kec. Sawahan", tiket: "Rp 5.000", jam: "06.00 - 18.00" },
+      { id: 20, nama: "Bukit Tegalrejo", kat: "BUKIT", desc: "Bukit rumput hijau, duduk di batu lihat pegunungan.", alamat: "Ds. Tegalrejo, Kec. Rejoso", tiket: "Rp 5.000", jam: "06.00 - 18.00" },
+      { id: 21, nama: "Alun-Alun Nganjuk", kat: "KOTA", desc: "Alun-alun + Tugu Bawang + monumen, pusat kota.", alamat: "Jl. A. Yani, Nganjuk Kota", tiket: "Gratis", jam: "24 Jam" },
+      { id: 22, nama: "Taman Nyawiji", kat: "KOTA", desc: "Taman lampu warna-warni, terowongan LED malam.", alamat: "Jl. Dermojoyo, Nganjuk Kota", tiket: "Gratis", jam: "16.00 - 22.00" },
+      { id: 23, nama: "Hutan Kota Nganjuk", kat: "KOTA", desc: "Jalan paving + pohon rindang, buat jalan santai.", alamat: "Jl. Raya Nganjuk, Nganjuk Kota", tiket: "Gratis", jam: "06.00 - 18.00" },
+      { id: 24, nama: "Taman Rekreasi Anjuk Ladang", kat: "KOTA", desc: "Taman bermain anak, gedung warna-warni.", alamat: "Jl. Anjuk Ladang, Nganjuk Kota", tiket: "Rp 5.000", jam: "08.00 - 17.00" },
+      { id: 25, nama: "Taman Pintar Nganjuk", kat: "KOTA", desc: "Taman edukasi, tulisan Taman Pintar.", alamat: "Jl. Panglima Sudirman, Nganjuk Kota", tiket: "Gratis", jam: "08.00 - 17.00" },
+      { id: 26, nama: "Sendang Putri Wilis", kat: "AIR", desc: "Sendang + air terjun kecil + kolam alami.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 27, nama: "Sendang Bidadari", kat: "AIR", desc: "Sendang sejuk, air hijau tosca di tebing lumut.", alamat: "Ds. Sawahan, Kec. Sawahan", tiket: "Rp 5.000", jam: "08.00 - 16.00" },
+      { id: 28, nama: "Agrowisata Sawahan", kat: "BUKIT", desc: "Agrowisata Banter Sawahan, kebun + bukit.", alamat: "Ds. Sawahan, Kec. Sawahan", tiket: "Rp 10.000", jam: "08.00 - 17.00" },
+      { id: 29, nama: "Kampung Sawah", kat: "BUKIT", desc: "Sawah + saung jerami, suasana desa asli.", alamat: "Ds. Tanjunganom, Kec. Tanjunganom", tiket: "Rp 5.000", jam: "07.00 - 17.00" },
+      { id: 30, nama: "Kebun Teh Nganjuk", kat: "BUKIT", desc: "Hamparan teh hijau, spot foto rombongan.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 5.000", jam: "07.00 - 17.00" },
+      { id: 31, nama: "Hutan Pinus Jolotundo", kat: "BUKIT", desc: "Hutan pinus + camping + glamping di pinggir sungai.", alamat: "Ds. Bajulan, Kec. Loceret", tiket: "Rp 10.000", jam: "24 Jam" },
+      { id: 32, nama: "Bumi Perkemahan", kat: "BUKIT", desc: "Area camping, tenda di hutan pinus.", alamat: "Ds. Bajulan, Kec. Loceret", tiket: "Rp 15.000", jam: "24 Jam" },
+      { id: 33, nama: "Kolam Renang Tirta", kat: "AIR", desc: "Kolam renang anak + mural, rame sore.", alamat: "Jl. Raya Nganjuk, Nganjuk Kota", tiket: "Rp 10.000", jam: "08.00 - 17.00" },
+      { id: 34, nama: "Waterpark Nganjuk", kat: "AIR", desc: "Seluncuran air warna-warni + kolam biru.", alamat: "Ds. Nganjuk, Kec. Nganjuk", tiket: "Rp 15.000", jam: "08.00 - 17.00" },
+      { id: 35, nama: "Pasar Wage Nganjuk", kat: "KOTA", desc: "Pasar pagi ramai, sayur, cabe, timun segar.", alamat: "Jl. Pasar Wage, Nganjuk Kota", tiket: "Gratis", jam: "04.00 - 10.00" },
+      { id: 36, nama: "Pasar Gondang", kat: "KOTA", desc: "Pasar tradisional + stand bazar UMKM Gondang.", alamat: "Ds. Gondang, Kec. Gondang", tiket: "Gratis", jam: "05.00 - 11.00" },
+      { id: 37, nama: "Kampung Batik", kat: "SEJARAH", desc: "Lihat proses membatik + kain batik motif bunga.", alamat: "Ds. Nganjuk, Kec. Nganjuk", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 38, nama: "Sentra Bambu", kat: "SEJARAH", desc: "Kerajinan bambu, anyaman + produk bambu.", alamat: "Ds. Gondang, Kec. Gondang", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 39, nama: "Desa Wisata", kat: "BUKIT", desc: "Desa wisata, gubuk jerami Wisata Jati Belet.", alamat: "Ds. Nganjuk, Kab. Nganjuk", tiket: "Rp 5.000", jam: "08.00 - 17.00" },
+      { id: 40, nama: "Wisata Malam Nganjuk", kat: "KOTA", desc: "Lampu kota malam, nongkrong di Alun-Alun.", alamat: "Jl. A. Yani, Nganjuk Kota", tiket: "Gratis", jam: "18.00 - 23.00" },
+      { id: 41, nama: "Angkringan Nganjuk", kat: "KOTA", desc: "Angkringan malam, gerobak + lesehan.", alamat: "Jl. A. Yani, Nganjuk Kota", tiket: "Rp 5.000 - 20.000", jam: "18.00 - 23.00" },
+      { id: 42, nama: "Cafe View Sawah", kat: "KOTA", desc: "Ngopi view sawah, meja kayu + tembok batik.", alamat: "Ds. Tanjunganom, Kec. Tanjunganom", tiket: "Rp 10.000 - 25.000", jam: "10.00 - 21.00" },
+      { id: 43, nama: "Jembatan Semantok", kat: "WADUK", desc: "Jembatan merah putih di atas Bendungan Semantok.", alamat: "Ds. Sambikerep, Kec. Rejoso", tiket: "Gratis", jam: "24 Jam" },
+      { id: 44, nama: "Puncak Wilis", kat: "BUKIT", desc: "Puncak Jontam 1595 mdpl + sunset oren.", alamat: "Ds. Ngliman, Kec. Sawahan", tiket: "Rp 10.000", jam: "05.00 - 18.00" },
+      { id: 45, nama: "Gunung Wilis", kat: "BUKIT", desc: "Gunung Wilis dari kejauhan, pegunungan hijau.", alamat: "Kec. Sawahan, Kab. Nganjuk", tiket: "Rp 10.000", jam: "05.00 - 18.00" },
+      { id: 46, nama: "Coban Kecil", kat: "AIR", desc: "Air terjun kecil di Sawahan, sepi + adem.", alamat: "Ds. Sawahan, Kec. Sawahan", tiket: "Gratis", jam: "08.00 - 16.00" },
+      { id: 47, nama: "Sungai Widas", kat: "AIR", desc: "Sungai + saluran irigasi jernih di tengah hutan.", alamat: "Kec. Rejoso - Gondang", tiket: "Gratis", jam: "07.00 - 17.00" },
+      { id: 48, nama: "Air Hangat", kat: "AIR", desc: "Pemandian air hangat, kolam bulat + gazebo + camping.", alamat: "Ds. Sawahan, Kec. Sawahan", tiket: "Rp 10.000", jam: "08.00 - 17.00" },
+      { id: 49, nama: "Taman Bunga Nganjuk", kat: "KOTA", desc: "Taman bunga warna-warni merah-pink-kuning.", alamat: "Ds. Nganjuk, Kec. Nganjuk", tiket: "Rp 5.000", jam: "08.00 - 17.00" },
+      { id: 50, nama: "Kebun Buah Naga", kat: "BUKIT", desc: "Kebun buah naga luas, bisa petik langsung.", alamat: "Ds. Gondang, Kec. Gondang", tiket: "Rp 10.000", jam: "08.00 - 17.00" }
+    ];
+
+    const container = document.getElementById('wisataContainer');
+    const searchInput = document.getElementById('searchInput');
+    let currentCategory = 'SEMUA';
+
+    // FUNGSI RENDER KARTU
+    function renderCards(data) {
+      container.innerHTML = '';
+      if (data.length === 0) {
+        container.innerHTML = '<p style="text-align:center; padding:20px; color:#888;">Wisata tidak ditemukan.</p>';
+        return;
+      }
+
+      data.forEach(w => {
+        // Ambil data rating & komentar dari localStorage
+        const savedRating = localStorage.getItem('rating_' + w.id) || 0;
+        const savedComments = JSON.parse(localStorage.getItem('komentar_' + w.id) || '[]');
+        
+        let starsHTML = '';
+        for (let i = 1; i <= 5; i++) {
+          starsHTML += `<span onclick="setRating(${w.id}, ${i})" class="${i <= savedRating ? 'active' : ''}">★</span>`;
+        }
+
+        let commentsHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+
+        const mapsUrl = `https://www.google.com/maps/search/${encodeURIComponent(w.nama + ' Nganjuk')}`;
+        const waUrl = `https://wa.me/?text=${encodeURIComponent('Halo, saya mau tanya rute ke ' + w.nama + ' Nganjuk')}`;
+
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-header">
+            <h2>${w.id}. ${w.nama}</h2>
+            <span class="tag">${w.kat}</span>
+          </div>
+          <p class="desc">${w.desc}</p>
+          
+          <div class="info-grid">
+            <div class="info-item full"><b>📍 Alamat</b> ${w.alamat}</div>
+            <div class="info-item"><b>🎫 Tiket</b> ${w.tiket}</div>
+            <div class="info-item"><b>🕐 Jam Buka</b> ${w.jam}</div>
+          </div>
+
+          <div class="review-section">
+            <div class="stars" id="stars-${w.id}">${starsHTML}</div>
+            <div class="review-text">${savedRating > 0 ? 'Rating Anda: ' + savedRating + '/5' : 'Belum ada rating'}</div>
+            
+            <div class="comment-box">
+              <input type="text" class="comment-input" id="input-${w.id}" placeholder="Tulis komentar...">
+              <button class="comment-btn" onclick="addComment(${w.id})">Kirim</button>
+            </div>
+            <div class="comment-list" id="comments-${w.id}">
+              ${commentsHTML || '<span style="color:#aaa; font-size:0.7rem;">Belum ada komentar.</span>'}
+            </div>
+          </div>
+
+          <div class="action-row">
+            <a href="${mapsUrl}" target="_blank" rel="noopener" class="btn btn-maps">📍 Lihat Foto & Rute (Maps)</a>
+            <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-wa">💬 Tanya via WA</a>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // FUNGSI FILTER & SEARCH
+    function filterData() {
+      const keyword = searchInput.value.toLowerCase();
+      const filtered = dataWisata.filter(w => {
+        const matchKat = currentCategory === 'SEMUA' || w.kat === currentCategory;
+        const matchSearch = w.nama.toLowerCase().includes(keyword) || w.desc.toLowerCase().includes(keyword);
+        return matchKat && matchSearch;
+      });
+      renderCards(filtered);
+    }
+
+    window.filterCategory = function(kat, btn) {
+      currentCategory = kat;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      filterData();
+    }
+
+    searchInput.addEventListener('input', filterData);
+
+    // FUNGSI RATING & KOMENTAR
+    window.setRating = function(id, rating) {
+      localStorage.setItem('rating_' + id, rating);
+      // Re-render hanya bagian bintang
+      const starsContainer = document.getElementById('stars-' + id);
+      const spans = starsContainer.querySelectorAll('span');
+      spans.forEach((s, idx) => {
+        if (idx < rating) s.classList.add('active');
+        else s.classList.remove('active');
+      });
+      starsContainer.nextElementSibling.textContent = 'Rating Anda: ' + rating + '/5';
+    }
+
+    window.addComment = function(id) {
+      const input = document.getElementById('input-' + id);
+      const val = input.value.trim();
+      if (!val) return;
+      
+      const savedComments = JSON.parse(localStorage.getItem('komentar_' + id) || '[]');
+      savedComments.push(val);
+      localStorage.setItem('komentar_' + id, JSON.stringify(savedComments));
+      
+      input.value = '';
+      const container = document.getElementById('comments-' + id);
+      container.innerHTML = savedComments.map(c => `<div class="comment-item">💬 ${c}</div>`).join('');
+    }
+
+    // TAMPILKAN AWAL
+    renderCards(dataWisata);
+  </script>
 </body>
 </html>
