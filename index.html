@@ -1,11 +1,376 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KRAKK NGANJUK - Info Nganjuk Terlengkap</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f2f2f2}header{background:#0a7a42;color:#fff;padding:12px;text-align:center;position:sticky;top:0;z-index:99}nav{background:#fff;display:flex;justify-content:space-around;padding:10px;position:sticky;top:52px;z-index:99;box-shadow:0 2px 5px #0001}nav a{text-decoration:none;color:#222;font-size:13px;font-weight:bold}.banner{background:#0a7a42;color:#fff;margin:10px;border-radius:14px;padding:18px;text-align:center}.banner h1{font-size:22px}.card{background:#fff;margin:10px;border-radius:14px;padding:14px}.card h2{font-size:16px}.card p{font-size:13px;color:#555;line-height:1.6;margin-top:6px}.btn{display:block;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px;font-size:14px}.green{background:#0a7a42;color:#fff}.orange{background:#ff8c00;color:#fff}.badge{background:#ff3b30;color:#fff;font-size:11px;padding:3px 8px;border-radius:20px}footer{background:#111;color:#aaa;text-align:center;padding:16px;font-size:12px}</style></head><body>
-<header><b>KRAKK NGANJUK</b><br><small>Info Nganjuk Terlengkap • Kota Angin</small></header>
-<nav><a href="index.html">🏠 Beranda</a><a href="kuliner50.html">🍜 Kuliner</a><a href="#">💼 Loker</a><a href="#">🌴 Wisata</a></nav>
-<div class="banner"><div style="font-size:36px">💰</div><h1>PKH NGANJUK<br>TAHAP 4 CAIR</h1><p>Oktober - Desember 2026</p></div>
-<div class="card"><span class="badge">🔴 PALING DICARI</span><h2 style="margin-top:8px">Cek Bansos PKH & BPNT Nganjuk November 2026</h2><p>Penyaluran bertahap lewat BRI, BNI, Mandiri, BSI.</p><a class="btn green" href="#">✅ CEK KEMENSOS</a><a class="btn orange" href="kuliner50.html">🍜 LIHAT KULINER</a></div>
-<div class="card"><h2>💼 Loker Nganjuk</h2><p><b>Crew Mie Gacoan Nganjuk</b><br>Full Time • 1-2,4 Jt • SMA</p></div>
-<div class="card"><h2>🍜 Kuliner Nganjuk Asli</h2><p>Dari yang legendaris 1940 sampai yang viral 2026. Ada Nasi Becek Pojok, Pecel Tumpang, Dumbleg, Bakso Tetelan, Pangsit Chili Oil, dan 45 lagi!</p><a class="btn green" href="kuliner50.html">👉 KLIK DISINI - LIHAT SEMUA KULINER NGANJUK (50 KULINER)</a><p style="font-size:11px;text-align:center;margin-top:6px">Klik tombol diatas, langsung pindah ke halaman khusus kuliner!</p></div>
-<div class="card"><h2>🌴 Wisata Nganjuk</h2><p><b>Air Terjun Sedudo</b> - Paling terkenal di Nganjuk</p></div>
-<div class="card"><h2>📢 Info Penting</h2><p><b>Samsat Keliling Nganjuk</b> - Senin-Sabtu</p></div>
-<footer>KRAKK NGANJUK<br>© 2026 - Bukan situs resmi pemerintah</footer>
-</body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a7a42">
+
+  <title>KRAKK NGANJUK - Info Nganjuk Terlengkap | Bansos, Loker, Kuliner, Wisata</title>
+  <meta name="description" content="Info Nganjuk terlengkap: cek bansos PKH & BPNT, loker Nganjuk, kuliner khas, dan wisata Nganjuk. Update terbaru 2025.">
+  <meta name="keywords" content="Nganjuk, bansos PKH, BPNT, loker Nganjuk, kuliner Nganjuk, wisata Nganjuk">
+  <meta name="author" content="KRAKK NGANJUK">
+
+  <!-- Open Graph (untuk share WhatsApp/Facebook) -->
+  <meta property="og:title" content="KRAKK NGANJUK - Info Nganjuk Terlengkap">
+  <meta property="og:description" content="Info bansos, loker, kuliner, dan wisata Nganjuk terbaru.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://krakk-official.github.io/web/">
+  <meta property="og:locale" content="id_ID">
+
+  <style>
+    /* ===== RESET & VARIABEL ===== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --green: #0a7a42;
+      --green-dark: #075c31;
+      --orange: #ff8c00;
+      --orange-dark: #e07b00;
+      --red: #ff3b30;
+      --text: #222;
+      --text-muted: #555;
+      --bg: #f2f2f2;
+      --radius: 14px;
+      --max-width: 640px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: var(--green);
+      color: #fff;
+      padding: 12px 16px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header b {
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+    }
+
+    header small {
+      display: block;
+      font-size: 0.75rem;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
+
+    /* ===== NAVIGASI ===== */
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 10px 4px;
+      position: sticky;
+      top: 60px; /* disesuaikan dengan tinggi header */
+      z-index: 99;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    nav::-webkit-scrollbar { display: none; }
+
+    nav a {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      background: #e8f5ee;
+      color: var(--green);
+    }
+
+    /* ===== BANNER ===== */
+    .banner {
+      background: linear-gradient(135deg, var(--green), var(--green-dark));
+      color: #fff;
+      margin: 12px;
+      border-radius: var(--radius);
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(10,122,66,0.25);
+    }
+
+    .banner .emoji {
+      font-size: 2.5rem;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .banner h1 {
+      font-size: clamp(1.35rem, 5vw, 1.6rem);
+      line-height: 1.2;
+      letter-spacing: 0.5px;
+    }
+
+    .banner p {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      margin-top: 6px;
+    }
+
+    /* ===== KARTU ===== */
+    .card {
+      background: #fff;
+      margin: 12px;
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .card h2 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ===== BADGE ===== */
+    .badge {
+      display: inline-block;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ===== TOMBOL ===== */
+    .btn {
+      display: block;
+      text-align: center;
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-top: 10px;
+      transition: background 0.2s, transform 0.15s;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .green {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .green:hover,
+    .green:focus-visible {
+      background: var(--green-dark);
+    }
+
+    .orange {
+      background: var(--orange);
+      color: #fff;
+    }
+
+    .orange:hover,
+    .orange:focus-visible {
+      background: var(--orange-dark);
+    }
+
+    .btn-note {
+      font-size: 0.7rem;
+      text-align: center;
+      color: #888;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* ===== DISCLAIMER ===== */
+    .disclaimer {
+      background: #fff7e6;
+      border-left: 4px solid var(--orange);
+      color: #8a5a00;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      padding: 10px 12px;
+      margin: 12px;
+      border-radius: 8px;
+    }
+
+    .disclaimer b { color: #6b4600; }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 0.78rem;
+      line-height: 1.7;
+      margin-top: 16px;
+    }
+
+    footer strong { color: #ddd; }
+
+    /* ===== RESPONSIVE UNTUK TABLET/DESKTOP ===== */
+    @media (min-width: 768px) {
+      header { padding: 16px; }
+      header b { font-size: 1.3rem; }
+      nav { top: 68px; }
+      nav a { font-size: 0.9rem; padding: 8px 16px; }
+      .banner, .card, .disclaimer { margin-left: auto; margin-right: auto; max-width: var(--max-width); }
+      .banner { padding: 32px 24px; }
+      .card { padding: 20px; }
+      .card h2 { font-size: 1.15rem; }
+      .card p { font-size: 0.95rem; }
+      .btn { font-size: 1rem; }
+    }
+
+    /* Hormati preferensi reduce motion */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header role="banner">
+    <b>KRAKK NGANJUK</b>
+    <small>Info Nganjuk Terlengkap • Kota Angin</small>
+  </header>
+
+  <!-- ===== NAVIGASI ===== -->
+  <nav aria-label="Navigasi utama">
+    <a href="index.html" aria-current="page">🏠 Beranda</a>
+    <a href="kuliner50.html">🍜 Kuliner</a>
+    <a href="#loker">💼 Loker</a>
+    <a href="#wisata">🌴 Wisata</a>
+  </nav>
+
+  <!-- ===== BANNER ===== -->
+  <div class="banner" role="region" aria-label="Info PKH Nganjuk">
+    <div class="emoji" aria-hidden="true">💰</div>
+    <h1>PKH NGANJUK<br>TAHAP 4 CAIR</h1>
+    <p>Oktober – Desember <span id="tahun">2025</span></p>
+  </div>
+
+  <!-- ===== DISCLAIMER ===== -->
+  <div class="disclaimer" role="note">
+    <b>⚠️ Disclaimer:</b> Situs ini adalah portal informasi independen, <b>bukan situs resmi pemerintah</b>. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id/" target="_blank" rel="noopener" style="color:#6b4600;text-decoration:underline">cekbansos.kemensos.go.id</a>.
+  </div>
+
+  <!-- ===== CARD: BANSOS ===== -->
+  <div class="card">
+    <span class="badge">🔴 PALING DICARI</span>
+    <h2 style="margin-top:8px">Cek Bansos PKH &amp; BPNT Nganjuk</h2>
+    <p>Penyaluran bertahap lewat BRI, BNI, Mandiri, BSI.</p>
+    <a class="btn green"
+       href="https://cekbansos.kemensos.go.id/"
+       target="_blank"
+       rel="noopener"
+       aria-label="Cek bansos di situs resmi Kemensos">
+      ✅ CEK KEMENSOS
+    </a>
+    <a class="btn orange" href="kuliner50.html">🍜 LIHAT KULINER</a>
+  </div>
+
+  <!-- ===== CARD: LOKER ===== -->
+  <div class="card" id="loker">
+    <h2>💼 Loker Nganjuk</h2>
+    <p>
+      <b>Crew Mie Gacoan Nganjuk</b><br>
+      Full Time • 1–2,4 Jt • SMA
+    </p>
+  </div>
+
+  <!-- ===== CARD: KULINER ===== -->
+  <div class="card">
+    <h2>🍜 Kuliner Nganjuk Asli</h2>
+    <p>
+      Dari yang legendaris 1940 sampai yang viral 2025. Ada Nasi Becek Pojok, Pecel Tumpang,
+      Dumbleg, Bakso Tetelan, Pangsit Chili Oil, dan 45 lagi!
+    </p>
+    <a class="btn green" href="kuliner50.html">
+      👉 KLIK DISINI - LIHAT SEMUA KULINER NGANJUK (50 KULINER)
+    </a>
+    <p class="btn-note">Klik tombol di atas untuk pindah ke halaman khusus kuliner.</p>
+  </div>
+
+  <!-- ===== CARD: WISATA ===== -->
+  <div class="card" id="wisata">
+    <h2>🌴 Wisata Nganjuk</h2>
+    <p>
+      <b>Air Terjun Sedudo</b> — Paling terkenal di Nganjuk.
+    </p>
+  </div>
+
+  <!-- ===== CARD: INFO PENTING ===== -->
+  <div class="card">
+    <h2>📢 Info Penting</h2>
+    <p>
+      <b>Samsat Keliling Nganjuk</b> — Senin–Sabtu.
+    </p>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <strong>KRAKK NGANJUK</strong><br>
+    © <span id="tahun-footer">2025</span> — Bukan situs resmi pemerintah.<br>
+    Portal informasi independen warga Nganjuk.
+  </footer>
+
+  <script>
+    // Tahun otomatis (banner + footer)
+    const tahunSekarang = new Date().getFullYear();
+    document.getElementById('tahun').textContent = tahunSekarang;
+    document.getElementById('tahun-footer').textContent = tahunSekarang;
+  </script>
+
+</body>
+  </html>
