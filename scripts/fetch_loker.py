@@ -4,7 +4,6 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import timezone
 
-# Kata kunci diperketat
 KEYWORDS = '"loker Nganjuk" OR "lowongan kerja Nganjuk" OR "rekrutmen Nganjuk" OR "lowongan Nganjuk"'
 MAX_ITEMS = 15
 OUTPUT_FILE = "loker_news.json"
@@ -32,16 +31,6 @@ def fetch_rss():
     
     for item in root.iter("item"):
         title = strip_html(item.findtext("title") or "")
-        
-        # FILTER 1: Wajib ada kata "nganjuk" di judul berita
-        if "nganjuk" not in title.lower():
-            continue
-            
-        # FILTER 2: Buang berita lama (tahun 2023, 2024, 2025)
-        # Karena kita sekarang di 2026, kita hanya mau berita terbaru
-        if re.search(r"202[0-5]", title):
-            continue
-
         link = (item.findtext("link") or "").strip()
         pub = item.findtext("pubDate") or ""
         
@@ -49,10 +38,7 @@ def fetch_rss():
         source = strip_html(source_el.text) if source_el is not None else "Google News"
         
         desc = strip_html(item.findtext("description") or "")
-        # Bersihkan deskripsi dari nama sumber yang menempel
         desc = re.sub(r"\s*" + re.escape(source) + r"\s*$", "", desc).strip()
-        
-        # Jika deskripsi kosong atau sama persis dengan judul, beri teks default
         summary = desc if desc and desc != title else "Klik untuk membaca berita selengkapnya."
         
         try:
@@ -79,19 +65,23 @@ def fetch_rss():
 def main():
     try:
         items = fetch_rss()
-        if not items:
-            print("⚠️ Tidak ada berita loker Nganjuk yang ditemukan saat ini.")
-            # Kita tetap tulis array kosong agar halaman web tidak error
-            with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-                json.dump([], f)
-            return
-
+        
+        # Ini filter super ketat di akhir
+        filtered_items = []
+        for item in items:
+            judul = item['title'].lower()
+            # Wajib ada kata nganjuk, dan buang tahun 2023/2024/2025
+            if "nganjuk" in judul and not re.search(r"202[0-5]", judul):
+                filtered_items.append(item)
+                
+        # Kalau kosong, kita isi array kosong
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-            json.dump(items, f, ensure_ascii=False, indent=2)
-        print(f"✅ {len(items)} berita loker Nganjuk berhasil disimpan ke {OUTPUT_FILE}")
+            json.dump(filtered_items, f, ensure_ascii=False, indent=2)
+            
+        print(f"✅ {len(filtered_items)} berita valid disimpan.")
         
     except Exception as e:
-        print(f"❌ Gagal mengambil berita: {e}")
+        print(f"❌ Gagal: {e}")
         raise SystemExit(1)
 
 if __name__ == "__main__":
