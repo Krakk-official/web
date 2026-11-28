@@ -25,6 +25,7 @@
       --orange: #ff8c00;
       --orange-dark: #e07b00;
       --red: #ff3b30;
+      --blue: #1a73e8;
       --text: #222;
       --text-muted: #555;
       --bg: #f2f2f2;
@@ -146,10 +147,6 @@
       transition: background 0.2s, transform 0.15s; -webkit-tap-highlight-color: transparent; cursor: pointer;
     }
     .btn:active { transform: scale(0.98); }
-    .green { background: var(--green); color: #fff; }
-    .green:hover, .green:focus-visible { background: var(--green-dark); }
-    .orange { background: var(--orange); color: #fff; }
-    .orange:hover, .orange:focus-visible { background: var(--orange-dark); }
     .white { background: #fff; color: var(--green); }
     .white:hover, .white:focus-visible { background: #e8f5ee; }
     .outline-white { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.7); }
@@ -185,9 +182,9 @@
   <nav aria-label="Navigasi utama">
     <a href="index.html" aria-current="page">🏠 Beranda</a>
     <a href="#menu">📋 Menu</a>
+    <a href="bansos.html">💰 Bansos</a>
+    <a href="loker.html">💼 Loker</a>
     <a href="kuliner50.html">🍜 Kuliner</a>
-    <a href="#loker">💼 Loker</a>
-    <a href="#wisata">🌴 Wisata</a>
   </nav>
 
   <!-- HERO / SAMBUTAN -->
@@ -208,13 +205,22 @@
 
   <div class="menu-grid">
 
-    <!-- MENU BANSOS: INI YANG KITA UBAH -->
-    <!-- href diubah ke bansos.html agar masuk ke halaman berita dulu -->
+    <!-- MENU BANSOS -->
     <a class="menu-card" href="bansos.html" aria-label="Baca berita dan cek bansos PKH & BPNT">
       <div class="icon-box" aria-hidden="true">💰</div>
       <div>
         <h3>Cek Bansos PKH &amp; BPNT <span class="badge">POPULER</span></h3>
         <p>Info penyaluran terbaru &amp; cara cek status bansos Nganjuk.</p>
+      </div>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
+
+    <!-- MENU LOKER -->
+    <a class="menu-card" href="loker.html" aria-label="Lihat info loker Nganjuk">
+      <div class="icon-box" aria-hidden="true">💼</div>
+      <div>
+        <h3>Loker Nganjuk</h3>
+        <p>Info lowongan kerja terbaru di sekitar Nganjuk.</p>
       </div>
       <span class="arrow" aria-hidden="true">›</span>
     </a>
@@ -229,16 +235,6 @@
       <span class="arrow" aria-hidden="true">›</span>
     </a>
 
-    <!-- MENU LOKER -->
-    <a class="menu-card" href="#loker" aria-label="Lihat info loker Nganjuk">
-      <div class="icon-box" aria-hidden="true">💼</div>
-      <div>
-        <h3>Loker Nganjuk</h3>
-        <p>Info lowongan kerja terbaru di sekitar Nganjuk.</p>
-      </div>
-      <span class="arrow" aria-hidden="true">›</span>
-    </a>
-
     <!-- MENU WISATA -->
     <a class="menu-card" href="#wisata" aria-label="Lihat info wisata Nganjuk">
       <div class="icon-box" aria-hidden="true">🌴</div>
@@ -249,15 +245,6 @@
       <span class="arrow" aria-hidden="true">›</span>
     </a>
 
-  </div>
-
-  <!-- SECTION LOKER (detail) -->
-  <div class="card" id="loker" style="background:#fff;margin:16px 12px;border-radius:14px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.05);max-width:640px;">
-    <h2 style="font-size:1rem;">💼 Loker Nganjuk (Terbaru)</h2>
-    <p style="font-size:0.875rem;color:#555;">
-      <b>Crew Mie Gacoan Nganjuk</b><br>
-      Full Time • 1–2,4 Jt • SMA
-    </p>
   </div>
 
   <!-- SECTION WISATA (detail) -->
