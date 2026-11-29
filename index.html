@@ -108,46 +108,44 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
 <script>
 document.getElementById('tahun').textContent = new Date().getFullYear();
 
-// FUNGSI SAKTI: Mengambil Google News via cors.dev (Anti CORS & Anti Limit)
+// API KEY DARI USER
+const API_KEY = "757ca8e4224d439a8e7ba6fbc3bda53c";
+
 async function loadBerita(targetId, isEvent) {
     const container = document.getElementById(targetId);
-    // Query pencarian berita Nganjuk
-    const query = "Nganjuk";
-    const googleRssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=id&gl=ID&ceid=ID:id`;
     
-    // Kita bungkus dengan cors.dev agar bisa diakses dari browser
-    const proxyUrl = `https://cors.dev/${googleRssUrl}`;
+    // Gunakan proxy agar tidak kena CORS
+    // Query "Nganjuk" untuk berita Nganjuk, atau "Event Nganjuk" untuk event
+    const query = isEvent ? "event Nganjuk" : "Nganjuk";
+    
+    // Kita minta 5 berita terbaru
+    const url = `https://newsapi.org/v2/everything?q=${encodeURIComponent(query)}&sortBy=publishedAt&pageSize=5&apiKey=${API_KEY}`;
+    const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`;
 
     try {
         const response = await fetch(proxyUrl);
-        if (!response.ok) throw new Error("Gagal koneksi ke berita");
+        const data = await response.json();
         
-        const xmlText = await response.text();
-        const parser = new DOMParser();
-        const xmlDoc = parser.parseFromString(xmlText, "text/xml");
-        const items = xmlDoc.querySelectorAll("item");
-        
-        if (items.length === 0) throw new Error("Tidak ada berita");
+        if (data.status !== "ok" || !data.articles || data.articles.length === 0) {
+            throw new Error("Tidak ada berita");
+        }
 
         let html = "";
         let count = 0;
 
-        for (let i = 0; i < items.length && count < 5; i++) {
-            const item = items[i];
-            const title = item.querySelector("title")?.textContent || "";
-            const link = item.querySelector("link")?.textContent || "#";
-            const pubDate = item.querySelector("pubDate")?.textContent || "";
+        data.articles.forEach(item => {
+            const title = item.title || "Judul tidak tersedia";
+            const link = item.url || "#";
+            // Ambil gambar dari API, jika tidak ada pakai gambar kantor berita
+            const imgUrl = item.urlToImage || "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80";
             
-            // Google News tidak menyertakan gambar di RSS. Kita pakai gambar cadangan yang relevan.
-            // Tapi kita tidak akan pakai kotak hijau lagi. Kita pakai foto kantor berita.
-            const imgUrl = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80"; 
-
             let date = "";
-            if (pubDate) {
-                date = new Date(pubDate).toLocaleDateString("id-ID", {day:"numeric", month:"short", year:"numeric"});
+            if (item.publishedAt) {
+                date = new Date(item.publishedAt).toLocaleDateString("id-ID", {day:"numeric", month:"short", year:"numeric"});
             }
 
             if (count === 0) {
+                // Berita Utama (Sorotan)
                 html += `
                 <a href="${link}" target="_blank" rel="noopener" class="sorotan">
                     <img src="${imgUrl}" alt="Berita" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
@@ -155,6 +153,7 @@ async function loadBerita(targetId, isEvent) {
                 </a>
                 <div>`;
             } else {
+                // List Berita Kecil
                 html += `
                 <a href="${link}" target="_blank" rel="noopener" class="list-berita">
                     <img src="${imgUrl}" alt="Foto" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
@@ -162,7 +161,7 @@ async function loadBerita(targetId, isEvent) {
                 </a>`;
             }
             count++;
-        }
+        });
         html += `</div>`;
         container.innerHTML = html;
 
