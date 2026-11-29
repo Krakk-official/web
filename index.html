@@ -1,146 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a7a42">
+<title>KRAKK NGANJUK - Portal Informasi Warga</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#0a7a42;--green-dark:#064e2a;--green-light:#e8f5ee;--orange:#ff8c00;--text:#222;--muted:#555;--bg:#f4f7f6;--radius:14px;--max:640px}
+html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{background:var(--green);color:#fff;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+header h1{font-size:1.25rem;letter-spacing:1px}header p{font-size:.75rem;opacity:.9;margin-top:4px}
+.hero{position:relative;background:linear-gradient(135deg,rgba(10,122,66,.9),rgba(6,78,42,.95));color:#fff;padding:40px 20px 60px;text-align:center}
+.hero-content{position:relative;z-index:10;max-width:var(--max);margin:0 auto}
+.hero h2{font-size:clamp(1.5rem,6vw,2rem);margin-bottom:8px}
+.hero p{font-size:0.85rem;opacity:0.95;max-width:500px;margin:0 auto 20px}
+.search-box{background:#fff;border-radius:30px;padding:6px 16px;display:flex;align-items:center;gap:10px;max-width:400px;margin:0 auto;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+.search-box input{border:none;outline:none;flex:1;padding:10px 0;font-size:0.9rem}
+.section-wrap{max-width:var(--max);margin:-30px auto 20px;padding:0 16px;position:relative;z-index:20}
+.box-menu{background:#fff;border-radius:16px;padding:20px 16px;box-shadow:0 4px 15px rgba(0,0,0,0.06);text-align:center}
+.box-menu h3{font-size:1.1rem;color:var(--green);margin-bottom:16px;text-align:left}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px}
+@media(max-width:480px){.menu-grid{gap:12px 4px;}}
+.menu-item{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);transition:0.2s}
+.menu-item:hover{transform:translateY(-3px)}
+.menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:8px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+.menu-item b{font-size:0.7rem;line-height:1.2;font-weight:600;color:#333}
+.ic-green{background:#e8f5ee;color:#0a7a42}.ic-orange{background:#fff3e0;color:#e65100}.ic-blue{background:#e3f2fd;color:#1565c0}.ic-purple{background:#f3e5f5;color:#6a1b9a}.ic-red{background:#ffebee;color:#c62828}
+.box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,0.04)}
+.box-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.box-header h3{font-size:1rem;color:var(--green)}
+.btn-lihat{font-size:0.7rem;color:var(--green);border:1px solid var(--green);padding:4px 10px;border-radius:20px}
+.sorotan{position:relative;border-radius:12px;overflow:hidden;margin-bottom:16px;display:block;}
+.sorotan img{width:100%;height:200px;object-fit:cover;display:block;background:#eee;}
+.sorotan .teks{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(0,0,0,0.9),transparent);color:#fff;padding:30px 16px 16px}
+.sorotan .teks h4{font-size:1rem;line-height:1.4}
+.sorotan .teks span{font-size:0.7rem;opacity:0.8}
+.list-berita{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center}
+.list-berita:last-child{border-bottom:none;padding-bottom:0}
+.list-berita img{width:70px;height:70px;object-fit:cover;border-radius:8px;background:#eee}
+.list-berita div{flex:1}
+.list-berita h4{font-size:0.85rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#333}
+.list-berita span{font-size:0.65rem;color:var(--green);display:block;margin-bottom:4px;font-weight:bold}
+.scroll-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.scroll-row::-webkit-scrollbar{display:none}
+.foto-card{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border:1px solid #f0f0f0}
+.foto-card img{width:100%;height:130px;object-fit:cover}
+.foto-card .isi{padding:10px}.foto-card b{font-size:.85rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#222}.foto-card small{font-size:.7rem;color:#777;display:block;margin-top:4px}
+.disclaimer{background:#fff8e1;border-left:4px solid var(--orange);margin:16px 0;border-radius:8px;padding:12px;font-size:.75rem;line-height:1.6;color:#8a5a00}
+footer{background:var(--green-dark);color:#fff;text-align:center;padding:24px 16px;font-size:.75rem;margin-top:20px}
+footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
+</style>
+</head>
+<body>
+
+<header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Selamat Datang di Nganjuk</h2>
+    <p>Pusat layanan & informasi warga. Cek bansos, cari loker, jelajahi kuliner & wisata.</p>
+    <div class="search-box"><span>🔍</span><input type="text" placeholder="Cari informasi..."></div>
+  </div>
+</section>
+
+<div class="section-wrap">
+  <div class="box-menu">
+    <h3>Layanan & Informasi</h3>
+    <div class="menu-grid">
+      <a href="bansos.html" class="menu-item"><div class="icon-box ic-red">🎁</div><b>Bansos PKH</b></a>
+      <a href="loker.html" class="menu-item"><div class="icon-box ic-blue">💼</div><b>Loker Nganjuk</b></a>
+      <a href="tempat-makan.html" class="menu-item"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
+      <a href="wisata.html" class="menu-item"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
+      <a href="nomor-penting.html" class="menu-item"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
+      <a href="jadwal.html" class="menu-item"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
+      <a href="sembako.html" class="menu-item"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
+      <a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
+    </div>
+  </div>
+</div>
+
+<div style="max-width:var(--max);margin:0 auto;padding:0 16px;">
+  <div class="box-white">
+    <div class="box-header"><h3>🔥 Lagi Rame di Nganjuk</h3></div>
+    <div class="scroll-row">
+      <a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400&q=80" alt="Sedudo" loading="lazy"><div class="isi"><b>Air Terjun Sedudo</b><small>Legenda 105 meter</small></div></a>
+      <a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&q=80" alt="Waduk" loading="lazy"><div class="isi"><b>Waduk Semantok</b><small>Spot sunset terbaik</small></div></a>
+      <a class="foto-card" href="tempat-makan.html"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Sate" loading="lazy"><div class="isi"><b>Kuliner Khas</b><small>Sate & Pecel Legendaris</small></div></a>
+    </div>
+  </div>
+
+  <div class="box-white">
+    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="event.html" class="btn-lihat">Lihat Semua</a></div>
+    <div id="kabar-list"><p style="text-align:center;padding:20px;color:#777;">Memuat berita...</p></div>
+  </div>
+
+  <div class="box-white">
+    <div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Lihat Semua</a></div>
+    <div id="event-list"><p style="text-align:center;padding:20px;color:#777;">Memuat event...</p></div>
+  </div>
+
+  <div class="disclaimer">⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a></div>
+</div>
+
+<footer><strong>KRAKK NGANJUK</strong><p>© <span id="tahun"></span> — Bukan situs resmi pemerintah.<br>Dibuat oleh warga untuk warga Nganjuk.</p></footer>
 
 <script>
-"use strict";
+document.getElementById('tahun').textContent = new Date().getFullYear();
 
-document.getElementById("tahun").textContent =
-  new Date().getFullYear();
-
-const FALLBACK_IMAGE =
-  "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80";
-
+// Fungsi untuk mengambil berita dari Google News RSS via proxy yang lebih stabil
 async function loadBerita(targetId, isEvent) {
-  const container = document.getElementById(targetId);
+    const container = document.getElementById(targetId);
+    
+    // Query untuk Nganjuk
+    const query = isEvent ? "event Nganjuk" : "Nganjuk";
+    const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=id&gl=ID&ceid=ID:id`;
+    
+    // Gunakan proxy corsproxy.io (lebih stabil dari allorigins)
+    const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(rssUrl)}`;
 
-  container.textContent = "Memuat informasi terbaru...";
+    try {
+        const response = await fetch(proxyUrl);
+        if (!response.ok) throw new Error("Gagal koneksi");
+        
+        const xmlText = await response.text();
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlText, "text/xml");
+        const items = xmlDoc.querySelectorAll("item");
+        
+        if (items.length === 0) throw new Error("Tidak ada berita");
 
-  const query = isEvent ? "event Nganjuk" : "Nganjuk";
-  const rssUrl =
-    `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=id&gl=ID&ceid=ID:id`;
+        let html = "";
+        let count = 0;
 
-  const proxyUrl =
-    "https://corsproxy.io/?url=" + encodeURIComponent(rssUrl);
+        for (let i = 0; i < items.length && count < 5; i++) {
+            const item = items[i];
+            const title = item.querySelector("title")?.textContent || "";
+            const link = item.querySelector("link")?.textContent || "#";
+            const pubDate = item.querySelector("pubDate")?.textContent || "";
+            
+            // Ambil gambar dari tag <media:content> atau <enclosure> jika ada
+            let imgUrl = "";
+            const media = item.getElementsByTagName("media:content")[0] || item.getElementsByTagName("enclosure")[0];
+            if (media) {
+                imgUrl = media.getAttribute("url") || "";
+            }
 
-  try {
-    const response = await fetch(proxyUrl);
+            // Jika tidak ada gambar, pakai gambar dari Unsplash (tema berita)
+            if (!imgUrl) {
+                imgUrl = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80";
+            }
 
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
+            let date = "";
+            if (pubDate) {
+                date = new Date(pubDate).toLocaleDateString("id-ID", {day:"numeric", month:"short", year:"numeric"});
+            }
+
+            if (count === 0) {
+                html += `
+                <a href="${link}" target="_blank" rel="noopener" class="sorotan">
+                    <img src="${imgUrl}" alt="Berita" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
+                    <div class="teks"><span>${date}</span><h4>${title}</h4></div>
+                </a>
+                <div>`;
+            } else {
+                html += `
+                <a href="${link}" target="_blank" rel="noopener" class="list-berita">
+                    <img src="${imgUrl}" alt="Foto" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
+                    <div><span>${isEvent ? '🎪 EVENT' : '📰 KABAR'} • ${date}</span><h4>${title}</h4></div>
+                </a>`;
+            }
+            count++;
+        }
+        html += `</div>`;
+        container.innerHTML = html;
+
+    } catch (error) {
+        console.error(error);
+        container.innerHTML = `<p style="text-align:center;padding:20px;color:#777;font-size:0.8rem;">Gagal memuat berita. Coba refresh halaman.</p>`;
     }
-
-    const xmlText = await response.text();
-    const xmlDoc = new DOMParser().parseFromString(
-      xmlText,
-      "application/xml"
-    );
-
-    if (xmlDoc.querySelector("parsererror")) {
-      throw new Error("Format RSS tidak valid");
-    }
-
-    const items = xmlDoc.querySelectorAll("item");
-
-    if (!items.length) {
-      throw new Error("Tidak ada berita");
-    }
-
-    container.replaceChildren();
-
-    let count = 0;
-
-    items.forEach((item) => {
-      if (count >= 5) return;
-
-      const title =
-        item.querySelector("title")?.textContent?.trim() || "";
-
-      const link =
-        item.querySelector("link")?.textContent?.trim() || "";
-
-      const pubDate =
-        item.querySelector("pubDate")?.textContent || "";
-
-      let url;
-
-      try {
-        url = new URL(link);
-        if (!["https:", "http:"].includes(url.protocol)) return;
-      } catch {
-        return;
-      }
-
-      if (!title) return;
-
-      const date = pubDate
-        ? new Date(pubDate).toLocaleDateString("id-ID", {
-            day: "numeric",
-            month: "short",
-            year: "numeric"
-          })
-        : "Tanggal tidak tersedia";
-
-      const anchor = document.createElement("a");
-      anchor.href = url.href;
-      anchor.target = "_blank";
-      anchor.rel = "noopener noreferrer";
-
-      if (count === 0) {
-        anchor.className = "sorotan";
-
-        const img = document.createElement("img");
-        img.src = FALLBACK_IMAGE;
-        img.alt = "Berita Nganjuk";
-        img.onerror = () => {
-          img.src = FALLBACK_IMAGE;
-        };
-
-        const teks = document.createElement("div");
-        teks.className = "teks";
-
-        const span = document.createElement("span");
-        span.textContent = date;
-
-        const heading = document.createElement("h4");
-        heading.textContent = title;
-
-        teks.append(span, heading);
-        anchor.append(img, teks);
-      } else {
-        anchor.className = "list-berita";
-
-        const img = document.createElement("img");
-        img.src = FALLBACK_IMAGE;
-        img.alt = "Berita";
-        img.loading = "lazy";
-
-        const copy = document.createElement("div");
-
-        const span = document.createElement("span");
-        span.textContent =
-          (isEvent ? "🎪 EVENT" : "📰 KABAR") + " • " + date;
-
-        const heading = document.createElement("h4");
-        heading.textContent = title;
-
-        copy.append(span, heading);
-        anchor.append(img, copy);
-      }
-
-      container.appendChild(anchor);
-      count++;
-    });
-
-    if (!count) {
-      throw new Error("Tidak ada berita valid");
-    }
-
-  } catch (error) {
-    console.error("KRAKK RSS:", error);
-
-    container.textContent =
-      "Berita sementara tidak dapat dimuat. Silakan coba kembali nanti.";
-  }
 }
 
-loadBerita("kabar-list", false);
-loadBerita("event-list", true);
+// Jalankan
+loadBerita('kabar-list', false);
+loadBerita('event-list', true);
 </script>
+</body>
+</html>
