@@ -5,129 +5,94 @@
 <meta name="theme-color" content="#0a7a42">
 <title>KRAKK NGANJUK - Portal Informasi Warga</title>
 <style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--green:#0a7a42;--green-dark:#064e2a;--green-light:#e8f5ee;--orange:#ff8c00;--text:#222;--muted:#555;--bg:#f4f7f6;--radius:14px;--max:640px}
-html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;background:#f4f7f6;color:#222;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{background:var(--green);color:#fff;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+header{background:#0a7a42;color:#fff;padding:12px 16px;text-align:center}
 header h1{font-size:1.25rem;letter-spacing:1px}header p{font-size:.75rem;opacity:.9;margin-top:4px}
-.hero{position:relative;background:linear-gradient(135deg,rgba(10,122,66,.85),rgba(6,78,42,.95)),url('images.jpeg') center/cover;color:#fff;padding:50px 20px 70px;text-align:center}
-.hero-content{position:relative;z-index:10;max-width:var(--max);margin:0 auto}
-.hero h2{font-size:clamp(1.5rem,6vw,2rem);margin-bottom:8px;text-shadow:0 2px 4px rgba(0,0,0,0.5)}
-.hero p{font-size:0.85rem;opacity:0.95;max-width:500px;margin:0 auto 20px;text-shadow:0 1px 3px rgba(0,0,0,0.5)}
-.search-box{background:#fff;border-radius:30px;padding:6px 16px;display:flex;align-items:center;gap:10px;max-width:400px;margin:0 auto;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
-.search-box input{border:none;outline:none;flex:1;padding:10px 0;font-size:0.9rem}
-.section-wrap{max-width:var(--max);margin:-30px auto 20px;padding:0 16px;position:relative;z-index:20}
-.box-menu{background:#fff;border-radius:16px;padding:20px 16px;box-shadow:0 4px 15px rgba(0,0,0,0.06);text-align:center}
-.box-menu h3{font-size:1.1rem;color:var(--green);margin-bottom:16px;text-align:left}
+.hero{background:linear-gradient(135deg,rgba(10,122,66,.88),rgba(6,78,42,.95)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=70') center/cover;color:#fff;padding:38px 20px;text-align:center}
+.hero h2{font-size:1.6rem;margin-bottom:8px;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+.hero p{font-size:.85rem;opacity:.95;max-width:500px;margin:0 auto 18px}
+.search-box{background:#fff;border-radius:30px;padding:6px 16px;display:flex;gap:10px;max-width:400px;margin:0 auto}
+.search-box input{border:none;outline:none;flex:1;padding:10px 0;font-size:.9rem}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+.box-menu{background:#fff;border-radius:16px;padding:20px 16px;box-shadow:0 4px 15px rgba(0,0,0,.06);text-align:center;margin-top:16px}
+.box-menu h3{font-size:1.1rem;color:#0a7a42;margin-bottom:16px;text-align:left}
 .menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px}
-@media(max-width:480px){.menu-grid{gap:12px 4px;}}
-.menu-item{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--text);transition:0.2s}
-.menu-item:hover{transform:translateY(-3px)}
-.menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:8px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
-.menu-item b{font-size:0.7rem;line-height:1.2;font-weight:600;color:#333}
-.ic-green{background:#e8f5ee;color:#0a7a42}.ic-orange{background:#fff3e0;color:#e65100}.ic-blue{background:#e3f2fd;color:#1565c0}.ic-purple{background:#f3e5f5;color:#6a1b9a}.ic-red{background:#ffebee;color:#c62828}
-.ads-container{max-width:var(--max); margin:0 auto 16px; padding:0 16px;}
-.ad-banner{display:flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(135deg, #ff8c00, #ff3b30); color:#fff; padding:16px; border-radius:12px; text-decoration:none; box-shadow:0 4px 12px rgba(255,140,0,0.3);}
-.ad-banner.blue{background:linear-gradient(135deg, #1a73e8, #0d47a1); box-shadow:0 4px 12px rgba(26,115,232,0.3);}
-.ad-text{font-size:1rem; font-weight:bold; letter-spacing:0.5px; text-align:center; margin:0;}
-.ad-subtext{font-size:0.75rem; opacity:0.9; margin:4px 0 0; text-align:center;}
-.ad-label{text-align:center; font-size:0.6rem; color:#aaa; margin-top:4px;}
-.box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,0.04)}
+.menu-item{display:flex;flex-direction:column;align-items:center;text-align:center}
+.menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:8px}
+.menu-item b{font-size:.7rem;line-height:1.2;color:#333}
+.ic-green{background:#e8f5ee}.ic-orange{background:#fff3e0}.ic-blue{background:#e3f2fd}.ic-purple{background:#f3e5f5}.ic-red{background:#ffebee}
+.ads-container{margin:16px 0}
+.ad-banner{display:block;background:linear-gradient(135deg,#ff8c00,#ff3b30);color:#fff;padding:16px;border-radius:12px;text-align:center}
+.ad-banner.blue{background:linear-gradient(135deg,#1a73e8,#0d47a1)}
+.ad-text{font-weight:bold}.ad-subtext{font-size:.75rem;opacity:.9;margin-top:4px}.ad-label{text-align:center;font-size:.6rem;color:#aaa;margin-top:4px}
+.box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
 .box-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.box-header h3{font-size:1rem;color:var(--green)}
-.btn-lihat{font-size:0.7rem;color:var(--green);border:1px solid var(--green);padding:4px 10px;border-radius:20px}
-.sorotan{position:relative;border-radius:12px;overflow:hidden;margin-bottom:16px;display:block;}
-.sorotan img{width:100%;height:200px;object-fit:cover;display:block;background:#eee;}
-.sorotan .teks{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(0,0,0,0.9),transparent);color:#fff;padding:30px 16px 16px}
-.sorotan .teks h4{font-size:1rem;line-height:1.4}
-.sorotan .teks span{font-size:0.7rem;opacity:0.8}
+.box-header h3{font-size:1rem;color:#0a7a42}.btn-lihat{font-size:.7rem;color:#0a7a42;border:1px solid #0a7a42;padding:4px 10px;border-radius:20px}
+.sorotan{position:relative;border-radius:12px;overflow:hidden;margin-bottom:16px;display:block;background:#eee}
+.sorotan img{width:100%;height:200px;object-fit:cover;display:block}
+.sorotan .teks{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent);color:#fff;padding:30px 16px 16px}
+.sorotan .teks h4{font-size:1rem;line-height:1.4}.sorotan .teks span{font-size:.7rem;opacity:.85}
 .list-berita{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center}
-.list-berita:last-child{border-bottom:none;padding-bottom:0}
-.list-berita img{width:70px;height:70px;object-fit:cover;border-radius:8px;background:#eee}
-.list-berita div{flex:1}
-.list-berita h4{font-size:0.85rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#333}
-.list-berita span{font-size:0.65rem;color:var(--green);display:block;margin-bottom:4px;font-weight:bold}
-.scroll-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.list-berita img{width:70px;height:70px;object-fit:cover;border-radius:8px;background:#eee;flex-shrink:0}
+.list-berita h4{font-size:.85rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#333}
+.list-berita span{font-size:.65rem;color:#0a7a42;display:block;margin-bottom:4px;font-weight:bold}
+.scroll-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
 .scroll-row::-webkit-scrollbar{display:none}
-.foto-card{min-width:220px;max-width:220px;scroll-snap-align:start;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border:1px solid #f0f0f0}
-.foto-card img{width:100%;height:130px;object-fit:cover}
-.foto-card .isi{padding:10px}.foto-card b{font-size:.85rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#222}.foto-card small{font-size:.7rem;color:#777;display:block;margin-top:4px}
-.disclaimer{background:#fff8e1;border-left:4px solid var(--orange);margin:16px 0;border-radius:8px;padding:12px;font-size:.75rem;line-height:1.6;color:#8a5a00}
-footer{background:var(--green-dark);color:#fff;text-align:center;padding:24px 16px;font-size:.75rem;margin-top:20px}
+.foto-card{min-width:220px;max-width:220px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);border:1px solid #f0f0f0}
+.foto-card img{width:100%;height:130px;object-fit:cover;display:block}
+.foto-card .isi{padding:10px}.foto-card b{font-size:.85rem}.foto-card small{font-size:.7rem;color:#777}
+.disclaimer{background:#fff8e1;border-left:4px solid #ff8c00;margin:16px 0;border-radius:8px;padding:12px;font-size:.75rem;line-height:1.6;color:#8a5a00}
+footer{background:#064e2a;color:#fff;text-align:center;padding:24px 16px;font-size:.75rem;margin-top:20px}
 footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
 </style>
 </head>
 <body>
-
 <header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
+<section class="hero"><h2>Selamat Datang di Nganjuk</h2><p>Pusat layanan & informasi warga. Cek bansos, cari loker, jelajahi kuliner & wisata.</p><div class="search-box"><span>🔍</span><input type="text" placeholder="Cari informasi..."></div></section>
 
-<section class="hero">
-  <div class="hero-content">
-    <h2>Selamat Datang di Nganjuk</h2>
-    <p>Pusat layanan & informasi warga. Cek bansos, cari loker, jelajahi kuliner & wisata.</p>
-    <div class="search-box"><span>🔍</span><input type="text" placeholder="Cari informasi..."></div>
-  </div>
-</section>
+<div class="wrap">
+<div class="ads-container"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="noopener" class="ad-banner"><div><p class="ad-text">✨ Promo Spesial Hari Ini ✨</p><p class="ad-subtext">Klik di sini untuk melihat penawaran menarik!</p></div></a><div class="ad-label">Iklan Sponsor</div></div>
 
-<div class="ads-container">
-  <a href="https://bicolink.com/EZB2dd6" target="_blank" rel="noopener" class="ad-banner">
-    <div>
-      <p class="ad-text">✨ Promo Spesial Hari Ini ✨</p>
-      <p class="ad-subtext">Klik di sini untuk melihat penawaran menarik!</p>
-    </div>
-  </a>
-  <div class="ad-label">Iklan Sponsor</div>
+<div class="box-menu"><h3>Layanan & Informasi</h3><div class="menu-grid">
+<a href="bansos.html" class="menu-item"><div class="icon-box ic-red">🎁</div><b>Bansos PKH</b></a>
+<a href="loker.html" class="menu-item"><div class="icon-box ic-blue">💼</div><b>Loker Nganjuk</b></a>
+<a href="tempat-makan.html" class="menu-item"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
+<a href="wisata.html" class="menu-item"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
+<a href="nomor-penting.html" class="menu-item"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
+<a href="jadwal.html" class="menu-item"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
+<a href="sembako.html" class="menu-item"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
+<a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
+</div></div>
+
+<div class="box-white"><div class="box-header"><h3>🔥 Lagi Rame di Nganjuk</h3></div><div class="scroll-row">
+<a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400&q=70" loading="lazy"><div class="isi"><b>Air Terjun Sedudo</b><br><small>Legenda 105 meter</small></div></a>
+<a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&q=70" loading="lazy"><div class="isi"><b>Waduk Semantok</b><br><small>Spot sunset terbaik</small></div></a>
+<a class="foto-card" href="tempat-makan.html"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=70" loading="lazy"><div class="isi"><b>Kuliner Khas</b><br><small>Sate & Pecel Legendaris</small></div></a>
+</div></div>
+
+<div class="box-white"><div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="https://radarnganjuk.jawapos.com/" target="_blank" class="btn-lihat">Lihat Semua</a></div>
+<a href="https://www.detik.com/jatim/berita/d-8773844/nik-mbak-yainem-nganjuk-aktif-terima-bansos-penerimanya-misterius" target="_blank" class="sorotan"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=70" loading="lazy"><div class="teks"><span>🔥 VIRAL • Detik Jatim • 29 Nov 2026</span><h4>NIK Mbak Yainem Nganjuk Aktif Terima Bansos, Penerimanya Misterius</h4></div></a>
+<a href="https://www.detik.com/jatim/foto/d-8764620/menhir-1-6-meter-ditemukan-di-nganjuk-terpanjang-yang-pernah-ada" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1599707367072-cd6ada2bc3b1?w=200&q=70" loading="lazy"><div><span>📰 DETIK • 28 Nov 2026</span><h4>Menhir 1,6 Meter Ditemukan di Nganjuk, Terpanjang yang Pernah Ada</h4></div></a>
+<a href="https://radarnganjuk.jawapos.com/berita/2611260006/ribuan-tiket-ka-nataru-di-nganjuk-dipesan-kai-tambah-jadwal-ka-brawijaya" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=200&q=70" loading="lazy"><div><span>📰 RADAR NGANJUK • 26 Nov 2026</span><h4>Ribuan Tiket KA Nataru di Nganjuk Dipesan, KAI Tambah Jadwal KA Brawijaya</h4></div></a>
+<a href="https://www.detik.com/jatim/berita/d-8771803/jejak-perjuangan-kemerdekaan-di-gedung-juang-45-nganjuk-yang-jadi-odcb" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=200&q=70" loading="lazy"><div><span>📰 DETIK • 28 Nov 2026</span><h4>Jejak Perjuangan Kemerdekaan di Gedung Juang 45 Nganjuk yang Jadi ODCB</h4></div></a>
+<a href="https://www.detik.com/jatim/bisnis/d-8767766/kdkmp-nglundo-nganjuk-serap-bawang-merah-petani-harga-di-atas-tengkulak" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&q=70" loading="lazy"><div><span>📰 DETIK • 28 Nov 2026</span><h4>KDKMP Nglundo Nganjuk Serap Bawang Merah Petani, Harga di Atas Tengkulak</h4></div></a>
+<a href="https://radarnganjuk.jawapos.com/kesehatan/2611280002/peringati-hkn-ke-62-pdgi-nganjuk-periksa-gigi-1000-santri" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=200&q=70" loading="lazy"><div><span>📰 RADAR NGANJUK • 28 Nov 2026</span><h4>Peringati HKN ke-62, PDGI Nganjuk Periksa Gigi 1000 Santri</h4></div></a>
+<a href="https://radarnganjuk.jawapos.com/berita/2611280001/kecamatan-tanjunganom-kampanyekan-antikorupsi-lewat-video-pohon-tepat-tumbuh-kuat" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=200&q=70" loading="lazy"><div><span>📰 RADAR NGANJUK • 28 Nov 2026</span><h4>Kecamatan Tanjunganom Kampanyekan Antikorupsi Lewat Video "Pohon Tepat, Tumbuh Kuat"</h4></div></a>
+<a href="https://radarnganjuk.jawapos.com/politik-pemerintahan/2611260010/bupati-nganjuk-marhaen-djumadi-borong-tiga-penghargaan-di-ajang-accfest-pariwara-antikorupsi" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?w=200&q=70" loading="lazy"><div><span>📰 RADAR NGANJUK • 26 Nov 2026</span><h4>Bupati Nganjuk Marhaen Djumadi Borong Tiga Penghargaan di Ajang ACCFEST</h4></div></a>
 </div>
 
-<div class="section-wrap" style="margin-top: 0;">
-  <div class="box-menu">
-    <h3>Layanan & Informasi</h3>
-    <div class="menu-grid">
-      <a href="bansos.html" class="menu-item"><div class="icon-box ic-red">🎁</div><b>Bansos PKH</b></a>
-      <a href="loker.html" class="menu-item"><div class="icon-box ic-blue">💼</div><b>Loker Nganjuk</b></a>
-      <a href="tempat-makan.html" class="menu-item"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
-      <a href="wisata.html" class="menu-item"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
-      <a href="nomor-penting.html" class="menu-item"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
-      <a href="jadwal.html" class="menu-item"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
-      <a href="sembako.html" class="menu-item"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
-      <a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
-    </div>
-  </div>
+<div class="box-white"><div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
+<a href="#" class="sorotan"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70" loading="lazy"><div class="teks"><span>Minggu, 29 November 2026 (Hari Ini)</span><h4>TAGO Festival 2026: Denny Caknan, Mr. Jono & Joni</h4></div></a>
+<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&q=70" loading="lazy"><div><span>🎪 EVENT • 13 Des 2026</span><h4>RUN TOMORO Nganjuk (Fun Run 5K)</h4></div></a>
+<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=200&q=70" loading="lazy"><div><span>🎪 EVENT • 17 Jan 2027</span><h4>SMADARUN Nganjuk 2027 (Lari 5K)</h4></div></a>
 </div>
 
-<div style="max-width:var(--max);margin:0 auto;padding:0 16px;">
-  <div class="box-white">
-    <div class="box-header"><h3>🔥 Lagi Rame di Nganjuk</h3></div>
-    <div class="scroll-row">
-      <a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400&q=80" alt="Sedudo" loading="lazy"><div class="isi"><b>Air Terjun Sedudo</b><small>Legenda 105 meter</small></div></a>
-      <a class="foto-card" href="wisata.html"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&q=80" alt="Waduk" loading="lazy"><div class="isi"><b>Waduk Semantok</b><small>Spot sunset terbaik</small></div></a>
-      <a class="foto-card" href="tempat-makan.html"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Sate" loading="lazy"><div class="isi"><b>Kuliner Khas</b><small>Sate & Pecel Legendaris</small></div></a>
-    </div>
-  </div>
-
-  <!-- KABAR NGANJUK - UPDATE 8 BERITA BARU -->
-  <div class="box-white">
-    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="https://radarnganjuk.jawapos.com/" target="_blank" class="btn-lihat">Lihat Semua</a></div>
-    <div>
-        <!-- SOROTAN UTAMA - YANG PALING RAME -->
-        <a href="https://www.detik.com/jatim/berita/d-8773844/nik-mbak-yainem-nganjuk-aktif-terima-bansos-penerimanya-misterius" target="_blank" class="sorotan">
-            <img src="https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?w=600&q=80" alt="Bansos Misterius">
-            <div class="teks">
-                <span>🔥 VIRAL • Detik Jatim • 29 Nov 2026</span>
-                <h4>NIK Mbak Yainem Nganjuk Aktif Terima Bansos, Penerimanya Misterius</h4>
-            </div>
-        </a>
-        <div>
-            <a href="https://www.detik.com/jatim/foto/d-8764620/menhir-1-6-meter-ditemukan-di-nganjuk-terpanjang-yang-pernah-ada" target="_blank" class="list-berita">
-                <img src="https://images.unsplash.com/photo-1599707367072-cd6ada2bc3b1?w=200&q=80" alt="Menhir">
-                <div>
-                    <span>📰 DETIK • 28 Nov 2026</span>
-                    <h4>Menhir 1,6 Meter Ditemukan di Nganjuk, Terpanjang yang Pernah Ada</h4>
-                </div>
-            </a>
-            <a href="https://radarnganjuk.jawapos.com/berita/2611260006/ribuan-tiket-ka-nataru-di-nganjuk-dipesan-kai-tambah-jadwal-ka-brawijaya" target="_blank" class="list-berita">
-                <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=200&q=80" alt="Kereta Api">
-                <div>
-                    <span>📰 RADAR NGANJUK • 26 Nov 2026</span>
-                    <h4>Ribuan Tiket KA Nataru
+<div class="ads-container"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="noopener" class="ad-banner blue"><div><p class="ad-text">🎬 Tonton Film Terbaru</p><p class="ad-subtext">Akses ribuan film dan serial favorit Anda sekarang.</p></div></a><div class="ad-label">Iklan Sponsor</div></div>
+<div class="disclaimer">⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a></div>
+</div>
+<footer><strong>KRAKK NGANJUK</strong><p>© <span id="tahun"></span> — Bukan situs resmi pemerintah.<br>Dibuat oleh warga untuk warga Nganjuk.</p></footer>
+<script>document.getElementById('tahun').textContent=new Date().getFullYear()</script>
+</body>
+</html>
