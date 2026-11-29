@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iklan Responsive</title>
+<style>
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:system-ui, sans-serif; background:#f5f5f5; padding:16px;}
+  .ad-wrap{
+    max-width:728px;
+    margin:16px auto;
+    text-align:center;
+  }
+  .ad-label{
+    font-size:11px; color:#888; letter-spacing:1px;
+  }
+  .ad-banner{
+    display:block;
+    margin-top:6px;
+    border-radius:12px;
+    overflow:hidden;
+    text-decoration:none;
+    background:#111;
+    color:#fff;
+    padding:28px 16px;
+  }
+  .ad-banner h2{font-size:22px; line-height:1.3;}
+  .ad-banner p{margin-top:8px; font-size:14px; opacity:.8;}
+  .ad-btn{
+    margin-top:16px;
+    display:inline-block;
+    background:#ffcc00;
+    color:#000;
+    padding:12px 24px;
+    border-radius:999px;
+    font-weight:700;
+  }
+  /* RESPONSIVE HP */
+  @media (max-width:480px){
+    body{padding:10px;}
+    .ad-wrap{max-width:100%; margin:12px 0;}
+    .ad-banner{padding:22px 12px; border-radius:10px;}
+    .ad-banner h2{font-size:19px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- IKLAN RESPONSIVE -->
+<div class="ad-wrap">
+  <span class="ad-label">IKLAN</span>
+  <a class="ad-banner" href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">
+    <h2>Tonton Film Favoritmu Di Sini</h2>
+    <p>Klik untuk lanjut</p>
+    <span class="ad-btn">LIHAT SEKARANG →</span>
+  </a>
+</div>
+
+<!-- CONTOH KONTEN ASLI - KLIK DI SINI AMAN, GAK MASUK IKLAN -->
+<article style="max-width:728px; margin:0 auto; background:#fff; padding:20px; border-radius:12px;">
+  <h1>Judul Artikel Kamu</h1>
+  <p style="margin-top:10px; line-height:1.6;">Isi artikel kamu di sini. Pengunjung bisa klik, scroll, dan baca dengan normal. Hanya kalau klik banner di atas yang masuk ke link iklan.</p>
+</article>
+
+</body>
+</html>
