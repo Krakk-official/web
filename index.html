@@ -18,7 +18,7 @@ header h1{font-size:1.25rem}header p{font-size:.75rem;opacity:.9}
 .box-menu{background:#fff;border-radius:16px;padding:16px;margin-top:16px}
 .box-menu h3{color:#0a7a42;margin-bottom:12px}
 .menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 8px}
-.menu-item{display:flex;flex-direction:column;align-items:center;text-align:center}
+.menu-item{display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer}
 .menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem}
 .menu-item b{font-size:.7rem}
 .ic-green{background:#e8f5ee}.ic-orange{background:#fff3e0}.ic-blue{background:#e3f2fd}.ic-purple{background:#f3e5f5}.ic-red{background:#ffebee}
@@ -35,6 +35,15 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 .sticky-ad a{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:12px;border-radius:10px;font-size:.9rem;font-weight:700}
 .sticky-close{position:absolute;top:-10px;right:10px;width:24px;height:24px;background:#000;color:#fff;border-radius:50%;font-size:14px;line-height:24px;cursor:pointer;border:none}
 @media(min-width:641px){.sticky-ad{max-width:640px;margin:0 auto;border-radius:12px 12px 0 0}}
+/* PENGANTARA - MUNCUL SAAT KLIK MENU, BUKAN REDIRECT PAKSA */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;display:none;align-items:center;justify-content:center;padding:16px}
+.overlay.show{display:flex}
+.pengantara{background:#fff;width:100%;max-width:400px;border-radius:16px;padding:20px;text-align:center}
+.pengantara h3{color:#0a7a42;margin-bottom:6px}
+.pengantara p{font-size:.85rem;color:#555;margin-bottom:14px}
+.btn-ad{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
+.btn-go{display:block;background:#0a7a42;color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
+.btn-back{display:block;background:#eee;color:#333;padding:12px;border-radius:10px;font-weight:600;border:none;width:100%;cursor:pointer}
 </style>
 </head>
 <body>
@@ -43,44 +52,25 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 <div class="wrap">
 <div class="ads-container"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
 <div class="box-menu"><h3>Layanan & Informasi</h3><div class="menu-grid">
-<a href="bansos.html" class="menu-item"><div class="icon-box ic-red">🎁</div><b>Bansos</b></a>
-<a href="loker.html" class="menu-item"><div class="icon-box ic-blue">💼</div><b>Loker</b></a>
-<a href="tempat-makan.html" class="menu-item"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
-<a href="wisata.html" class="menu-item"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
-<a href="nomor-penting.html" class="menu-item"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
-<a href="jadwal.html" class="menu-item"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
-<a href="sembako.html" class="menu-item"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
-<a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
+<a class="menu-item" data-target="bansos.html" data-nama="Bansos"><div class="icon-box ic-red">🎁</div><b>Bansos</b></a>
+<a class="menu-item" data-target="loker.html" data-nama="Loker"><div class="icon-box ic-blue">💼</div><b>Loker</b></a>
+<a class="menu-item" data-target="tempat-makan.html" data-nama="Kuliner"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
+<a class="menu-item" data-target="wisata.html" data-nama="Wisata"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
+<a class="menu-item" data-target="nomor-penting.html" data-nama="Nomor Darurat"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
+<a class="menu-item" data-target="jadwal.html" data-nama="Jadwal"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
+<a class="menu-item" data-target="sembako.html" data-nama="Sembako"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
+<a class="menu-item" data-target="event.html" data-nama="Event"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
 </div></div>
 
-<!-- ===== 📰 KABAR NGANJUK ===== -->
 <div class="box-white"><div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="https://radarnganjuk.jawapos.com/" target="_blank" class="btn-lihat">Lihat Semua</a></div>
-
-<!-- BERITA 1 -->
 <a href="https://www.detik.com/jatim/berita/d-8773844/nik-mbak-yainem-nganjuk-aktif-terima-bansos-penerimanya-misterius" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=200&q=70" loading="lazy"><div><span>🔥 VIRAL • DETIK</span><h4>NIK Mbak Yainem Nganjuk Aktif Terima Bansos, Penerimanya Misterius</h4></div></a>
-
-<!-- IKLAN SELIPAN 1 -->
 <div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
-
-<!-- BERITA 2 -->
 <a href="https://www.detik.com/jatim/foto/d-8764620/menhir-1-6-meter-ditemukan-di-nganjuk-terpanjang-yang-pernah-ada" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1599707367072-cd6ada2bc3b1?w=200&q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>Menhir 1,6 Meter Ditemukan di Nganjuk, Terpanjang yang Pernah Ada</h4></div></a>
-
-<!-- IKLAN SELIPAN 2 -->
-<div class="ad-infeed"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
-
-<!-- BERITA 3 -->
+<div class="ad-infeed"><a href="https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
 <a href="https://radarnganjuk.jawapos.com/berita/2611260006/ribuan-tiket-ka-nataru-di-nganjuk-dipesan-kai-tambah-jadwal-ka-brawijaya" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=200&q=70" loading="lazy"><div><span>RADAR • 26 Nov</span><h4>Ribuan Tiket KA Nataru di Nganjuk Dipesan, KAI Tambah Jadwal KA Brawijaya</h4></div></a>
-
-<!-- IKLAN SELIPAN 3 -->
-<div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Nonton Film Gratis</b><br><small>Klik untuk lanjut →</small></a><div class="ad-label">Iklan Sponsor</div></div>
-
-<!-- BERITA 4 -->
 <a href="https://www.detik.com/jatim/berita/d-8771803/jejak-perjuangan-kemerdekaan-di-gedung-juang-45-nganjuk-yang-jadi-odcb" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=200&q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>Jejak Perjuangan di Gedung Juang 45 Nganjuk yang Jadi ODCB</h4></div></a>
-
-<!-- BERITA SEMBUNYI -->
 <div id="berita-lain" style="display:none">
 <a href="https://www.detik.com/jatim/bisnis/d-8767766/kdkmp-nglundo-nganjuk-serap-bawang-merah-petani-harga-di-atas-tengkulak" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>KDKMP Nglundo Serap Bawang Merah Petani Harga di Atas Tengkulak</h4></div></a>
-<div class="ad-infeed"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
 <a href="https://radarnganjuk.jawapos.com/kesehatan/2611280002/peringati-hkn-ke-62-pdgi-nganjuk-periksa-gigi-1000-santri" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=200&q=70" loading="lazy"><div><span>RADAR • 28 Nov</span><h4>Peringati HKN ke-62, PDGI Nganjuk Periksa Gigi 1000 Santri</h4></div></a>
 <a href="https://radarnganjuk.jawapos.com/berita/2611280001/kecamatan-tanjunganom-kampanyekan-antikorupsi-lewat-video-pohon-tepat-tumbuh-kuat" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=200&q=70" loading="lazy"><div><span>RADAR • 28 Nov</span><h4>Tanjunganom Kampanyekan Antikorupsi Lewat Video Pohon Tepat</h4></div></a>
 <a href="https://radarnganjuk.jawapos.com/politik-pemerintahan/2611260010/bupati-nganjuk-marhaen-djumadi-borong-tiga-penghargaan-di-ajang-accfest-pariwara-antikorupsi" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?w=200&q=70" loading="lazy"><div><span>RADAR • 26 Nov</span><h4>Bupati Nganjuk Borong Tiga Penghargaan di ACCFEST</h4></div></a>
@@ -88,11 +78,9 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 <button class="btn-more" onclick="document.getElementById('berita-lain').style.display='block';this.style.display='none'">↓ Lihat Berita Lainnya</button>
 </div>
 
-<!-- ===== 🎪 EVENT ===== -->
 <div class="box-white"><div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
 <a href="#" class="sorotan"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70" loading="lazy"><div class="teks"><span>Hari Ini • 29 Nov 2026</span><h4>TAGO Festival 2026: Denny Caknan, Mr. Jono & Joni</h4></div></a>
 <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&q=70" loading="lazy"><div><span>🎪 13 Des 2026</span><h4>RUN TOMORO Nganjuk (Fun Run 5K)</h4></div></a>
-<div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
 <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=200&q=70" loading="lazy"><div><span>🎪 17 Jan 2027</span><h4>SMADARUN Nganjuk 2027 (Lari 5K)</h4></div></a>
 <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200&q=70" loading="lazy"><div><span>🎪 7 Des 2026</span><h4>Make Up Competition (Nganjuk Manturias)</h4></div></a>
 <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200&q=70" loading="lazy"><div><span>🎪 16 Jan 2027</span><h4>BRAINFL46RE 2026 (Olimpiade SMP/MTs)</h4></div></a>
@@ -104,11 +92,53 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 </div>
 <footer><strong>KRAKK NGANJUK</strong><p>© 2026 — Dibuat oleh warga untuk warga Nganjuk.</p><p style="margin-top:10px"><a href="tentang.html" style="color:#fff">Tentang Kami</a> | <a href="tentang.html" style="color:#fff">Privacy</a> | <a href="tentang.html" style="color:#fff">Kontak</a></p></footer>
 
-<!-- IKLAN BAWAH NEMPEL -->
 <div class="sticky-ad" id="stickyAd">
 <button class="sticky-close" onclick="document.getElementById('stickyAd').style.display='none'">×</button>
 <div class="ad-label">Iklan Sponsor</div>
 <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">🎬 Tonton Film Terbaru - Klik Di Sini →</a>
 </div>
 
+<!-- BOX PENGANTARA -->
+<div class="overlay" id="overlayPengantara">
+<div class="pengantara">
+<h3 id="judulPengantara">Lanjut ke Bansos</h3>
+<p id="teksPengantara">Dukung KRAKK NGANJUK dengan melihat iklan sponsor, atau langsung lanjut ke fitur.</p>
+<a id="btnIklan" href="#" target="_blank" rel="sponsored nofollow noopener" class="btn-ad">🎬 LIHAT IKLAN SPONSOR</a>
+<a id="btnLanjut" href="#" class="btn-go">LANJUT →</a>
+<button class="btn-back" onclick="tutupPengantara()">✕ Batal / Kembali</button>
+<div class="ad-label">Iklan Sponsor • Klik tombol iklan hanya jika kamu memang ingin melihatnya</div>
+</div>
+</div>
+
+<script>
+var linkIklan = [
+  "https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d",
+  "https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3"
+];
+var giliran = 0;
+var targetTujuan = "bansos.html";
+
+function bukaPengantara(target, nama){
+  targetTujuan = target;
+  var link = linkIklan[giliran % linkIklan.length];
+  giliran++;
+  document.getElementById('judulPengantara').textContent = "Lanjut ke " + nama;
+  document.getElementById('btnIklan').href = link;
+  document.getElementById('btnLanjut').href = target;
+  document.getElementById('btnLanjut').textContent = "LANJUT KE " + nama.toUpperCase() + " →";
+  document.getElementById('overlayPengantara').classList.add('show');
+}
+function tutupPengantara(){
+  document.getElementById('overlayPengantara').classList.remove('show');
+}
+document.querySelectorAll('.menu-item').forEach(function(el){
+  el.addEventListener('click', function(e){
+    e.preventDefault();
+    bukaPengantara(el.getAttribute('data-target'), el.getAttribute('data-nama'));
+  });
+});
+document.getElementById('overlayPengantara').addEventListener('click', function(e){
+  if(e.target.id === 'overlayPengantara'){ tutupPengantara(); }
+});
+</script>
 </body></html>
