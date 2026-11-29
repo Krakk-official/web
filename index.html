@@ -90,14 +90,46 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
     </div>
   </div>
 
+  <!-- KABAR NGANJUK (STATIS / MANUAL) -->
   <div class="box-white">
-    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="event.html" class="btn-lihat">Lihat Semua</a></div>
-    <div id="kabar-list"><p style="text-align:center;padding:20px;color:#777;">Memuat berita...</p></div>
+    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="#" class="btn-lihat">Info Terbaru</a></div>
+    <div>
+        <a href="https://nganjukkab.go.id" target="_blank" class="sorotan">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80" alt="Berita">
+            <div class="teks"><span>Hari Ini</span><h4>Portal Berita Nganjuk: Dapatkan update terkini seputar pembangunan, acara, dan kebijakan daerah.</h4></div>
+        </a>
+        <div>
+            <a href="https://nganjukkab.go.id" target="_blank" class="list-berita">
+                <img src="https://images.unsplash.com/photo-1541888051875-37b77b83e24a?w=400&q=80">
+                <div><span>📰 KABAR</span><h4>Pemkab Nganjuk Terus Berinovasi untuk Pelayanan Masyarakat</h4></div>
+            </a>
+            <a href="https://nganjukkab.go.id" target="_blank" class="list-berita">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&q=80">
+                <div><span>📰 KABAR</span><h4>Masyarakat Nganjuk Diminta Waspada Cuaca Ekstrem</h4></div>
+            </a>
+        </div>
+    </div>
   </div>
 
+  <!-- EVENT MENDATANG (STATIS / MANUAL) -->
   <div class="box-white">
-    <div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Lihat Semua</a></div>
-    <div id="event-list"><p style="text-align:center;padding:20px;color:#777;">Memuat event...</p></div>
+    <div class="box-header"><h3>🎪 Event Mendatang</h3><a href="#" class="btn-lihat">Agenda</a></div>
+    <div>
+        <a href="event.html" class="sorotan">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=400&q=80" alt="Event">
+            <div class="teks"><span>Segera</span><h4>Festival Budaya Nganjuk: Tampilkan Kesenian Khas Kota Angin</h4></div>
+        </a>
+        <div>
+            <a href="event.html" class="list-berita">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&q=80">
+                <div><span>🎪 EVENT</span><h4>Konser Musik dan Bazar UMKM di Alun-Alun Nganjuk</h4></div>
+            </a>
+            <a href="event.html" class="list-berita">
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&q=80">
+                <div><span>🎪 EVENT</span><h4>Lomba Foto dan Jelajah Alam Gunung Wilis</h4></div>
+            </a>
+        </div>
+    </div>
   </div>
 
   <div class="disclaimer">⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a></div>
@@ -107,83 +139,6 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
 
 <script>
 document.getElementById('tahun').textContent = new Date().getFullYear();
-
-// Fungsi untuk mengambil berita dari Google News RSS via proxy yang lebih stabil
-async function loadBerita(targetId, isEvent) {
-    const container = document.getElementById(targetId);
-    
-    // Query untuk Nganjuk
-    const query = isEvent ? "event Nganjuk" : "Nganjuk";
-    const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=id&gl=ID&ceid=ID:id`;
-    
-    // Gunakan proxy corsproxy.io (lebih stabil dari allorigins)
-    const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(rssUrl)}`;
-
-    try {
-        const response = await fetch(proxyUrl);
-        if (!response.ok) throw new Error("Gagal koneksi");
-        
-        const xmlText = await response.text();
-        const parser = new DOMParser();
-        const xmlDoc = parser.parseFromString(xmlText, "text/xml");
-        const items = xmlDoc.querySelectorAll("item");
-        
-        if (items.length === 0) throw new Error("Tidak ada berita");
-
-        let html = "";
-        let count = 0;
-
-        for (let i = 0; i < items.length && count < 5; i++) {
-            const item = items[i];
-            const title = item.querySelector("title")?.textContent || "";
-            const link = item.querySelector("link")?.textContent || "#";
-            const pubDate = item.querySelector("pubDate")?.textContent || "";
-            
-            // Ambil gambar dari tag <media:content> atau <enclosure> jika ada
-            let imgUrl = "";
-            const media = item.getElementsByTagName("media:content")[0] || item.getElementsByTagName("enclosure")[0];
-            if (media) {
-                imgUrl = media.getAttribute("url") || "";
-            }
-
-            // Jika tidak ada gambar, pakai gambar dari Unsplash (tema berita)
-            if (!imgUrl) {
-                imgUrl = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80";
-            }
-
-            let date = "";
-            if (pubDate) {
-                date = new Date(pubDate).toLocaleDateString("id-ID", {day:"numeric", month:"short", year:"numeric"});
-            }
-
-            if (count === 0) {
-                html += `
-                <a href="${link}" target="_blank" rel="noopener" class="sorotan">
-                    <img src="${imgUrl}" alt="Berita" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
-                    <div class="teks"><span>${date}</span><h4>${title}</h4></div>
-                </a>
-                <div>`;
-            } else {
-                html += `
-                <a href="${link}" target="_blank" rel="noopener" class="list-berita">
-                    <img src="${imgUrl}" alt="Foto" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&q=80'">
-                    <div><span>${isEvent ? '🎪 EVENT' : '📰 KABAR'} • ${date}</span><h4>${title}</h4></div>
-                </a>`;
-            }
-            count++;
-        }
-        html += `</div>`;
-        container.innerHTML = html;
-
-    } catch (error) {
-        console.error(error);
-        container.innerHTML = `<p style="text-align:center;padding:20px;color:#777;font-size:0.8rem;">Gagal memuat berita. Coba refresh halaman.</p>`;
-    }
-}
-
-// Jalankan
-loadBerita('kabar-list', false);
-loadBerita('event-list', true);
 </script>
 </body>
 </html>
