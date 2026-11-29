@@ -35,7 +35,6 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 .sticky-ad a{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:12px;border-radius:10px;font-size:.9rem;font-weight:700}
 .sticky-close{position:absolute;top:-10px;right:10px;width:24px;height:24px;background:#000;color:#fff;border-radius:50%;font-size:14px;line-height:24px;cursor:pointer;border:none}
 @media(min-width:641px){.sticky-ad{max-width:640px;margin:0 auto;border-radius:12px 12px 0 0}}
-/* PENGANTARA - MUNCUL SAAT KLIK MENU, BUKAN REDIRECT PAKSA */
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;display:none;align-items:center;justify-content:center;padding:16px}
 .overlay.show{display:flex}
 .pengantara{background:#fff;width:100%;max-width:400px;border-radius:16px;padding:20px;text-align:center}
@@ -98,7 +97,6 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">🎬 Tonton Film Terbaru - Klik Di Sini →</a>
 </div>
 
-<!-- BOX PENGANTARA -->
 <div class="overlay" id="overlayPengantara">
 <div class="pengantara">
 <h3 id="judulPengantara">Lanjut ke Bansos</h3>
@@ -116,10 +114,7 @@ var linkIklan = [
   "https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3"
 ];
 var giliran = 0;
-var targetTujuan = "bansos.html";
-
 function bukaPengantara(target, nama){
-  targetTujuan = target;
   var link = linkIklan[giliran % linkIklan.length];
   giliran++;
   document.getElementById('judulPengantara').textContent = "Lanjut ke " + nama;
