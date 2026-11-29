@@ -31,6 +31,14 @@ header h1{font-size:1.25rem;letter-spacing:1px}header p{font-size:.75rem;opacity
 .menu-item b{font-size:0.7rem;line-height:1.2;font-weight:600;color:#333}
 .ic-green{background:#e8f5ee;color:#0a7a42}.ic-orange{background:#fff3e0;color:#e65100}.ic-blue{background:#e3f2fd;color:#1565c0}.ic-purple{background:#f3e5f5;color:#6a1b9a}.ic-red{background:#ffebee;color:#c62828}
 
+/* STYLE UNTUK IKLAN (BANNER) */
+.ads-container{max-width:var(--max); margin:0 auto 16px; padding:0 16px;}
+.ad-banner{display:flex; align-items:center; justify-content:center; gap:10px; background:linear-gradient(135deg, #ff8c00, #ff3b30); color:#fff; padding:16px; border-radius:12px; text-decoration:none; box-shadow:0 4px 12px rgba(255,140,0,0.3);}
+.ad-banner.blue{background:linear-gradient(135deg, #1a73e8, #0d47a1); box-shadow:0 4px 12px rgba(26,115,232,0.3);}
+.ad-text{font-size:1rem; font-weight:bold; letter-spacing:0.5px; text-align:center; margin:0;}
+.ad-subtext{font-size:0.75rem; opacity:0.9; margin:4px 0 0; text-align:center;}
+.ad-label{text-align:center; font-size:0.6rem; color:#aaa; margin-top:4px;}
+
 .box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,0.04)}
 .box-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .box-header h3{font-size:1rem;color:var(--green)}
@@ -72,7 +80,19 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
   </div>
 </section>
 
-<div class="section-wrap">
+<!-- IKLAN ATAS (Bicolink) -->
+<div class="ads-container">
+  <a href="https://bicolink.com/EZB2dd6" target="_blank" rel="noopener" class="ad-banner">
+    <div>
+      <p class="ad-text">✨ Promo Spesial Hari Ini ✨</p>
+      <p class="ad-subtext">Klik di sini untuk melihat penawaran menarik!</p>
+    </div>
+  </a>
+  <div class="ad-label">Iklan Sponsor</div>
+</div>
+
+<!-- MENU FITUR -->
+<div class="section-wrap" style="margin-top: 0;">
   <div class="box-menu">
     <h3>Layanan & Informasi</h3>
     <div class="menu-grid">
@@ -86,15 +106,6 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
       <a href="event.html" class="menu-item"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
     </div>
   </div>
-</div>
-
-<!-- IKLAN ATAS (Bicolink) -->
-<div style="max-width:var(--max); margin:0 auto 16px; padding:0 16px;">
-  <a href="https://bicolink.com/EZB2dd6" target="_blank" rel="noopener" style="display:block; background:linear-gradient(135deg, #ff8c00, #ff3b30); color:#fff; text-align:center; padding:20px 16px; border-radius:12px; text-decoration:none; box-shadow:0 4px 12px rgba(255,140,0,0.3);">
-    <h4 style="margin:0; font-size:1.1rem; letter-spacing:0.5px;">✨ Promo Spesial Hari Ini ✨</h4>
-    <p style="margin:6px 0 0; font-size:0.85rem; opacity:0.9;">Klik di sini untuk melihat penawaran menarik!</p>
-  </a>
-  <div style="text-align:center; font-size:0.6rem; color:#aaa; margin-top:4px;">Iklan</div>
 </div>
 
 <div style="max-width:var(--max);margin:0 auto;padding:0 16px;">
@@ -144,7 +155,7 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
     </div>
   </div>
 
-  <!-- EVENT MENDATANG (DATA DARI USER) -->
+  <!-- EVENT MENDATANG -->
   <div class="box-white">
     <div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
     <div>
@@ -181,15 +192,14 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
   </div>
 
   <!-- IKLAN BAWAH (Asiafilm) -->
-  <div style="margin:16px 0;">
-    <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="noopener" style="display:flex; align-items:center; background:#1a73e8; color:#fff; border-radius:12px; padding:16px; text-decoration:none; box-shadow:0 4px 12px rgba(26,115,232,0.3);">
-      <div style="font-size:2rem; margin-right:16px;">🎬</div>
+  <div class="ads-container">
+    <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="noopener" class="ad-banner blue">
       <div>
-        <h4 style="margin:0 0 4px; font-size:1rem;">Tonton Film Terbaru</h4>
-        <p style="margin:0; font-size:0.75rem; opacity:0.9;">Akses ribuan film dan serial favorit Anda sekarang.</p>
+        <p class="ad-text">🎬 Tonton Film Terbaru</p>
+        <p class="ad-subtext">Akses ribuan film dan serial favorit Anda sekarang.</p>
       </div>
     </a>
-    <div style="text-align:center; font-size:0.6rem; color:#aaa; margin-top:4px;">Iklan</div>
+    <div class="ad-label">Iklan Sponsor</div>
   </div>
 
   <div class="disclaimer">⚠️ <b>Disclaimer:</b> Situs ini adalah portal informasi independen, bukan situs resmi pemerintah. Selalu verifikasi info bansos ke <a href="https://cekbansos.kemensos.go.id" target="_blank" rel="noopener">cekbansos.kemensos.go.id</a></div>
@@ -201,4 +211,4 @@ footer strong{display:block;margin-bottom:6px;font-size:1rem;letter-spacing:1px}
 document.getElementById('tahun').textContent = new Date().getFullYear();
 </script>
 </body>
-  </html>
+        </html>
