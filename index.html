@@ -44,105 +44,83 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 .btn-ad{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
 .btn-go{display:block;background:#0a7a42;color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
 .btn-back{display:block;background:#eee;color:#333;padding:12px;border-radius:10px;font-weight:600;border:none;width:100%;cursor:pointer}
+
+/* Berita otomatis */
+.krakk-news-card{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center;text-decoration:none;color:inherit}
+.krakk-news-card img{width:70px;height:70px;object-fit:cover;border-radius:8px;flex-shrink:0;background:#eee}
+.krakk-news-info{min-width:0}
+.krakk-news-title{font-size:.85rem;line-height:1.4;color:#333;font-weight:700}
+.krakk-news-summary{font-size:.72rem;color:#666;margin-top:4px;line-height:1.4}
+.krakk-news-meta{font-size:.65rem;color:#0a7a42;font-weight:bold;margin-bottom:4px}
+.krakk-news-empty{padding:15px 0;color:#777;font-size:13px}
 </style>
 </head>
-  
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  // Tombol Lihat Semua menuju halaman berita KRAKK.
-  var lihatSemua = document.querySelector(
-    ".box-white .box-header .btn-lihat"
-  );
-
-  if (lihatSemua) {
-    lihatSemua.href = "berita.html";
-    lihatSemua.removeAttribute("target");
-  }
-
-  // Tombol Lihat Berita Lainnya menuju halaman berita KRAKK.
-  var tombolLainnya = document.querySelector(".btn-more");
-
-  if (tombolLainnya) {
-    var tautan = document.createElement("a");
-    tautan.href = "berita.html";
-    tautan.className = "btn-more";
-    tautan.textContent = "↓ Lihat Berita Lainnya";
-    tautan.style.display = "block";
-    tautan.style.textAlign = "center";
-    tautan.style.textDecoration = "none";
-
-    tombolLainnya.replaceWith(tautan);
-  }
-});
-</script>
 <body>
 <header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
 <section class="hero"><h2>Selamat Datang di Nganjuk</h2><p>Cek bansos, cari loker, jelajahi kuliner &amp; wisata.</p><div class="search-box"><span>🔍</span><input placeholder="Cari informasi..."></div></section>
+
 <div class="wrap">
-<div class="ads-container"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
-<div class="box-menu"><h3>Layanan &amp; Informasi</h3><div class="menu-grid">
-<a class="menu-item" data-target="bansos.html" data-nama="Bansos"><div class="icon-box ic-red">🎁</div><b>Bansos</b></a>
-<a class="menu-item" data-target="loker.html" data-nama="Loker"><div class="icon-box ic-blue">💼</div><b>Loker</b></a>
-<a class="menu-item" data-target="tempat-makan.html" data-nama="Kuliner"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
-<a class="menu-item" data-target="wisata.html" data-nama="Wisata"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
-<a class="menu-item" data-target="nomor-penting.html" data-nama="Nomor Darurat"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
-<a class="menu-item" data-target="jadwal.html" data-nama="Jadwal"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
-<a class="menu-item" data-target="sembako.html" data-nama="Sembako"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
-<a class="menu-item" data-target="event.html" data-nama="Event"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
-</div></div>
+  <div class="ads-container"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
 
-<div class="box-white"><div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="https://radarnganjuk.jawapos.com/" target="_blank" class="btn-lihat">Lihat Semua</a></div>
-<a href="https://www.detik.com/jatim/berita/d-8773844/nik-mbak-yainem-nganjuk-aktif-terima-bansos-penerimanya-misterius" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=200&amp;q=70" loading="lazy"><div><span>🔥 VIRAL • DETIK</span><h4>NIK Mbak Yainem Nganjuk Aktif Terima Bansos, Penerimanya Misterius</h4></div></a>
-<div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
-<a href="https://www.detik.com/jatim/foto/d-8764620/menhir-1-6-meter-ditemukan-di-nganjuk-terpanjang-yang-pernah-ada" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1599707367072-cd6ada2bc3b1?w=200&amp;q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>Menhir 1,6 Meter Ditemukan di Nganjuk, Terpanjang yang Pernah Ada</h4></div></a>
-<div class="ad-infeed"><a href="https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
-<a href="https://radarnganjuk.jawapos.com/berita/2611260006/ribuan-tiket-ka-nataru-di-nganjuk-dipesan-kai-tambah-jadwal-ka-brawijaya" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=200&amp;q=70" loading="lazy"><div><span>RADAR • 26 Nov</span><h4>Ribuan Tiket KA Nataru di Nganjuk Dipesan, KAI Tambah Jadwal KA Brawijaya</h4></div></a>
-<a href="https://www.detik.com/jatim/berita/d-8771803/jejak-perjuangan-kemerdekaan-di-gedung-juang-45-nganjuk-yang-jadi-odcb" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=200&amp;q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>Jejak Perjuangan di Gedung Juang 45 Nganjuk yang Jadi ODCB</h4></div></a>
-<div id="berita-lain" style="display:none">
-<a href="https://www.detik.com/jatim/bisnis/d-8767766/kdkmp-nglundo-nganjuk-serap-bawang-merah-petani-harga-di-atas-tengkulak" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&amp;q=70" loading="lazy"><div><span>DETIK • 28 Nov</span><h4>KDKMP Nglundo Serap Bawang Merah Petani Harga di Atas Tengkulak</h4></div></a>
-<a href="https://radarnganjuk.jawapos.com/kesehatan/2611280002/peringati-hkn-ke-62-pdgi-nganjuk-periksa-gigi-1000-santri" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=200&amp;q=70" loading="lazy"><div><span>RADAR • 28 Nov</span><h4>Peringati HKN ke-62, PDGI Nganjuk Periksa Gigi 1000 Santri</h4></div></a>
-<a href="https://radarnganjuk.jawapos.com/berita/2611280001/kecamatan-tanjunganom-kampanyekan-antikorupsi-lewat-video-pohon-tepat-tumbuh-kuat" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=200&amp;q=70" loading="lazy"><div><span>RADAR • 28 Nov</span><h4>Tanjunganom Kampanyekan Antikorupsi Lewat Video Pohon Tepat</h4></div></a>
-<a href="https://radarnganjuk.jawapos.com/politik-pemerintahan/2611260010/bupati-nganjuk-marhaen-djumadi-borong-tiga-penghargaan-di-ajang-accfest-pariwara-antikorupsi" target="_blank" class="list-berita"><img src="https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?w=200&amp;q=70" loading="lazy"><div><span>RADAR • 26 Nov</span><h4>Bupati Nganjuk Borong Tiga Penghargaan di ACCFEST</h4></div></a>
-</div>
-<button class="btn-more" onclick="document.getElementById('berita-lain').style.display='block';this.style.display='none'">↓ Lihat Berita Lainnya</button>
-</div>
+  <div class="box-menu"><h3>Layanan &amp; Informasi</h3><div class="menu-grid">
+    <a class="menu-item" data-target="bansos.html" data-nama="Bansos"><div class="icon-box ic-red">🎁</div><b>Bansos</b></a>
+    <a class="menu-item" data-target="loker.html" data-nama="Loker"><div class="icon-box ic-blue">💼</div><b>Loker</b></a>
+    <a class="menu-item" data-target="tempat-makan.html" data-nama="Kuliner"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
+    <a class="menu-item" data-target="wisata.html" data-nama="Wisata"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
+    <a class="menu-item" data-target="nomor-penting.html" data-nama="Nomor Darurat"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
+    <a class="menu-item" data-target="jadwal.html" data-nama="Jadwal"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
+    <a class="menu-item" data-target="sembako.html" data-nama="Sembako"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
+    <a class="menu-item" data-target="event.html" data-nama="Event"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
+  </div></div>
 
-<div class="box-white"><div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
-<a href="#" class="sorotan"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&amp;q=70" loading="lazy"><div class="teks"><span>Hari Ini • 29 Nov 2026</span><h4>TAGO Festival 2026: Denny Caknan, Mr. Jono &amp; Joni</h4></div></a>
-<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&amp;q=70" loading="lazy"><div><span>🎪 13 Des 2026</span><h4>RUN TOMORO Nganjuk (Fun Run 5K)</h4></div></a>
-<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=200&amp;q=70" loading="lazy"><div><span>🎪 17 Jan 2027</span><h4>SMADARUN Nganjuk 2027 (Lari 5K)</h4></div></a>
-<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200&amp;q=70" loading="lazy"><div><span>🎪 7 Des 2026</span><h4>Make Up Competition (Nganjuk Manturias)</h4></div></a>
-<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200&amp;q=70" loading="lazy"><div><span>🎪 16 Jan 2027</span><h4>BRAINFL46RE 2026 (Olimpiade SMP/MTs)</h4></div></a>
-<a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=200&amp;q=70" loading="lazy"><div><span>🎪 18-19 Mar 2027</span><h4>Festive.Festival 2027 (Konser Rock &amp; Indie)</h4></div></a>
+  <div class="box-white" id="kabar-berita">
+    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="berita.html" class="btn-lihat">Lihat Semua</a></div>
+    <div id="kabar-list"><div class="krakk-news-empty">Memuat berita terbaru...</div></div>
+    <div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
+    <div class="ad-infeed"><a href="https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
+    <a href="berita.html" class="btn-more" style="display:block;text-align:center">↓ Lihat Berita Lainnya</a>
+  </div>
+
+  <div class="box-white"><div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
+    <a href="#" class="sorotan"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&amp;q=70" loading="lazy"><div class="teks"><span>Hari Ini • 29 Nov 2026</span><h4>TAGO Festival 2026: Denny Caknan, Mr. Jono &amp; Joni</h4></div></a>
+    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&amp;q=70" loading="lazy"><div><span>🎪 13 Des 2026</span><h4>RUN TOMORO Nganjuk (Fun Run 5K)</h4></div></a>
+    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=200&amp;q=70" loading="lazy"><div><span>🎪 17 Jan 2027</span><h4>SMADARUN Nganjuk 2027 (Lari 5K)</h4></div></a>
+    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200&amp;q=70" loading="lazy"><div><span>🎪 7 Des 2026</span><h4>Make Up Competition (Nganjuk Manturias)</h4></div></a>
+    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200&amp;q=70" loading="lazy"><div><span>🎪 16 Jan 2027</span><h4>BRAINFL46RE 2026 (Olimpiade SMP/MTs)</h4></div></a>
+    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=200&amp;q=70" loading="lazy"><div><span>🎪 18-19 Mar 2027</span><h4>Festive.Festival 2027 (Konser Rock &amp; Indie)</h4></div></a>
+  </div>
+
+  <div class="ads-container"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
+  <div class="disclaimer">⚠️ Situs ini portal independen, bukan situs resmi pemerintah. Cek bansos di cekbansos.kemensos.go.id</div>
 </div>
 
-<div class="ads-container"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
-<div class="disclaimer">⚠️ Situs ini portal independen, bukan situs resmi pemerintah. Cek bansos di cekbansos.kemensos.go.id</div>
-</div>
 <footer><strong>KRAKK NGANJUK</strong><p>© 2026 — Dibuat oleh warga untuk warga Nganjuk.</p><p style="margin-top:10px"><a href="tentang.html" style="color:#fff">Tentang Kami</a> | <a href="tentang.html" style="color:#fff">Privacy</a> | <a href="tentang.html" style="color:#fff">Kontak</a></p></footer>
 
 <div class="sticky-ad" id="stickyAd">
-<button class="sticky-close" onclick="document.getElementById('stickyAd').style.display='none'">×</button>
-<div class="ad-label">Iklan Sponsor</div>
-<a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">🎬 Tonton Film Terbaru - Klik Di Sini →</a>
+  <button class="sticky-close" onclick="document.getElementById('stickyAd').style.display='none'">×</button>
+  <div class="ad-label">Iklan Sponsor</div>
+  <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">🎬 Tonton Film Terbaru - Klik Di Sini →</a>
 </div>
 
 <script>
+/* Tombol Lihat Semua dan Lihat Berita Lainnya */
+document.addEventListener("DOMContentLoaded", function () {
+  const lihatSemua = document.querySelector("#kabar-berita .btn-lihat");
+  if (lihatSemua) lihatSemua.href = "berita.html";
+});
+
+/* Sistem iklan menu yang sudah digunakan KRAKK */
 (function () {
   "use strict";
-
   var linkIklan = [
     "https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d",
     "https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3"
   ];
-
   var kunciTujuan = "krakk_tujuan_menu";
   var kunciGiliran = "krakk_giliran_iklan";
 
-  // Setelah pengunjung kembali dari iklan, buka menu yang tadi dipilih.
   window.addEventListener("pageshow", function () {
     var tujuan;
-
     try {
       tujuan = sessionStorage.getItem(kunciTujuan);
       if (tujuan) {
@@ -154,103 +132,45 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Saat salah satu dari delapan menu diklik, simpan tujuannya lalu buka iklan.
   document.querySelectorAll(".menu-item[data-target]").forEach(function (menu) {
     menu.addEventListener("click", function (event) {
       event.preventDefault();
-
       var tujuan = menu.getAttribute("data-target");
       if (!tujuan) return;
-
       try {
         sessionStorage.setItem(kunciTujuan, tujuan);
-
         var giliran = Number(sessionStorage.getItem(kunciGiliran) || 0);
         var urlIklan = linkIklan[giliran % linkIklan.length];
-
         sessionStorage.setItem(kunciGiliran, String(giliran + 1));
         window.location.href = urlIklan;
       } catch (error) {
-        // Jika browser menolak penyimpanan, tetap izinkan menu dibuka.
         window.location.href = tujuan;
       }
     });
   });
 })();
-</script>
-  
-<style>
-#kabar-list .krakk-news-card {
-  display: flex;
-  gap: 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid #e5e5e5;
-  text-decoration: none;
-  color: inherit;
-}
-#kabar-list .krakk-news-card img {
-  width: 105px;
-  height: 82px;
-  object-fit: cover;
-  border-radius: 8px;
-  flex-shrink: 0;
-}
-#kabar-list .krakk-news-info {
-  min-width: 0;
-}
-#kabar-list .krakk-news-title {
-  font-weight: 700;
-  font-size: 14px;
-  line-height: 1.4;
-  color: #174b32;
-}
-#kabar-list .krakk-news-summary {
-  font-size: 12px;
-  color: #666;
-  margin-top: 5px;
-  line-height: 1.4;
-}
-#kabar-list .krakk-news-meta {
-  font-size: 10px;
-  color: #888;
-  margin-top: 6px;
-}
-#kabar-list .krakk-news-empty {
-  padding: 15px 0;
-  color: #777;
-  font-size: 13px;
-}
-</style>
 
-<script>
-(async function () {
+/* Memuat berita otomatis dari news.json */
+document.addEventListener("DOMContentLoaded", async function () {
   const container = document.getElementById("kabar-list");
   if (!container) return;
-
-  container.innerHTML =
-    '<div class="krakk-news-empty">Memuat berita terbaru...</div>';
 
   try {
     const response = await fetch("./news.json?t=" + Date.now(), {
       cache: "no-store"
     });
-
-    if (!response.ok) {
-      throw new Error("File berita tidak ditemukan");
-    }
+    if (!response.ok) throw new Error("File news.json tidak ditemukan");
 
     const data = await response.json();
-    const articles = (data.items || []).filter(
-      item => item.title && item.url
-    );
-
-    if (!articles.length) {
-      throw new Error("Belum ada berita tersedia");
-    }
+    const articles = (data.items || []).filter(item => item.title && item.url);
 
     container.innerHTML = "";
+    if (!articles.length) {
+      container.textContent = "Belum ada berita terbaru.";
+      return;
+    }
 
-    articles.slice(0, 8).forEach(item => {
+    articles.slice(0, 8).forEach(function (item) {
       const link = document.createElement("a");
       link.className = "krakk-news-card";
       link.href = item.url;
@@ -262,14 +182,16 @@ document.addEventListener("DOMContentLoaded", function () {
         img.src = item.image;
         img.alt = item.title;
         img.loading = "lazy";
-        img.onerror = function () {
-          this.remove();
-        };
+        img.onerror = function () { this.remove(); };
         link.appendChild(img);
       }
 
       const info = document.createElement("div");
       info.className = "krakk-news-info";
+
+      const meta = document.createElement("div");
+      meta.className = "krakk-news-meta";
+      meta.textContent = (item.category || "Berita") + " • " + (item.source || "Media");
 
       const title = document.createElement("div");
       title.className = "krakk-news-title";
@@ -279,23 +201,15 @@ document.addEventListener("DOMContentLoaded", function () {
       summary.className = "krakk-news-summary";
       summary.textContent = item.summary || "Baca berita selengkapnya.";
 
-      const meta = document.createElement("div");
-      meta.className = "krakk-news-meta";
-      meta.textContent =
-        (item.category || "Berita") + " • " +
-        (item.source || "Media berita");
-
-      info.append(title, summary, meta);
+      info.append(meta, title, summary);
       link.appendChild(info);
       container.appendChild(link);
     });
-
   } catch (error) {
     console.error("KRAKK News:", error);
-    container.innerHTML =
-      '<div class="krakk-news-empty">Berita belum dapat dimuat. Silakan coba lagi nanti.</div>';
+    container.textContent = "Berita belum dapat dimuat. Silakan coba lagi nanti.";
   }
-})();
+});
 </script>
 </body>
 </html>
