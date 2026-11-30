@@ -136,5 +136,93 @@ footer{background:#064e2a;color:white;text-align:center;padding:20px;font-size:.
 <p style="margin-top:10px"><a href="index.html" style="color:white">Beranda</a></p>
 </footer>
 
+<script>
+document.addEventListener("DOMContentLoaded", async function () {
+  const box = document.querySelector(".box");
+  if (!box) return;
+
+  const catatan = box.querySelector(".catatan");
+
+  box.querySelectorAll(":scope > a.berita").forEach(item => {
+    item.remove();
+  });
+
+  const status = document.createElement("p");
+  status.textContent = "Memuat berita terbaru...";
+  status.style.padding = "15px 0";
+
+  if (catatan) {
+    box.insertBefore(status, catatan);
+  } else {
+    box.appendChild(status);
+  }
+
+  try {
+    const response = await fetch("./news.json?t=" + Date.now(), {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("File berita tidak ditemukan");
+    }
+
+    const data = await response.json();
+    const articles = (data.items || []).filter(
+      item => item.title && item.url
+    );
+
+    status.remove();
+
+    if (!articles.length) {
+      status.textContent = "Belum ada berita terbaru.";
+      box.insertBefore(status, catatan || null);
+      return;
+    }
+
+    articles.forEach(item => {
+      const link = document.createElement("a");
+      link.className = "berita";
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      if (item.image) {
+        const img = document.createElement("img");
+        img.src = item.image;
+        img.alt = item.title;
+        img.loading = "lazy";
+        img.onerror = function () {
+          this.remove();
+        };
+        link.appendChild(img);
+      }
+
+      const info = document.createElement("div");
+
+      const source = document.createElement("span");
+      source.textContent =
+        (item.category || "Berita") + " • " +
+        (item.source || "Media");
+
+      const title = document.createElement("h3");
+      title.textContent = item.title;
+
+      const summary = document.createElement("p");
+      summary.textContent =
+        item.summary || "Baca berita selengkapnya ↗";
+
+      info.append(source, title, summary);
+      link.appendChild(info);
+
+      box.insertBefore(link, catatan || null);
+    });
+
+  } catch (error) {
+    console.error("KRAKK News:", error);
+    status.textContent =
+      "Berita belum dapat dimuat. Silakan coba lagi nanti.";
+  }
+});
+</script>
 </body>
 </html>
