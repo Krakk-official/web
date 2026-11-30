@@ -178,5 +178,124 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 })();
 </script>
+  
+<style>
+#kabar-list .krakk-news-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e5e5;
+  text-decoration: none;
+  color: inherit;
+}
+#kabar-list .krakk-news-card img {
+  width: 105px;
+  height: 82px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+#kabar-list .krakk-news-info {
+  min-width: 0;
+}
+#kabar-list .krakk-news-title {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #174b32;
+}
+#kabar-list .krakk-news-summary {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+#kabar-list .krakk-news-meta {
+  font-size: 10px;
+  color: #888;
+  margin-top: 6px;
+}
+#kabar-list .krakk-news-empty {
+  padding: 15px 0;
+  color: #777;
+  font-size: 13px;
+}
+</style>
+
+<script>
+(async function () {
+  const container = document.getElementById("kabar-list");
+  if (!container) return;
+
+  container.innerHTML =
+    '<div class="krakk-news-empty">Memuat berita terbaru...</div>';
+
+  try {
+    const response = await fetch("./news.json?t=" + Date.now(), {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("File berita tidak ditemukan");
+    }
+
+    const data = await response.json();
+    const articles = (data.items || []).filter(
+      item => item.title && item.url
+    );
+
+    if (!articles.length) {
+      throw new Error("Belum ada berita tersedia");
+    }
+
+    container.innerHTML = "";
+
+    articles.slice(0, 8).forEach(item => {
+      const link = document.createElement("a");
+      link.className = "krakk-news-card";
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      if (item.image) {
+        const img = document.createElement("img");
+        img.src = item.image;
+        img.alt = item.title;
+        img.loading = "lazy";
+        img.onerror = function () {
+          this.remove();
+        };
+        link.appendChild(img);
+      }
+
+      const info = document.createElement("div");
+      info.className = "krakk-news-info";
+
+      const title = document.createElement("div");
+      title.className = "krakk-news-title";
+      title.textContent = item.title;
+
+      const summary = document.createElement("div");
+      summary.className = "krakk-news-summary";
+      summary.textContent = item.summary || "Baca berita selengkapnya.";
+
+      const meta = document.createElement("div");
+      meta.className = "krakk-news-meta";
+      meta.textContent =
+        (item.category || "Berita") + " • " +
+        (item.source || "Media berita");
+
+      info.append(title, summary, meta);
+      link.appendChild(info);
+      container.appendChild(link);
+    });
+
+  } catch (error) {
+    console.error("KRAKK News:", error);
+    container.innerHTML =
+      '<div class="krakk-news-empty">Berita belum dapat dimuat. Silakan coba lagi nanti.</div>';
+  }
+})();
+</script>
 </body>
 </html>
