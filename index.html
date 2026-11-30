@@ -46,6 +46,35 @@ footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.7
 .btn-back{display:block;background:#eee;color:#333;padding:12px;border-radius:10px;font-weight:600;border:none;width:100%;cursor:pointer}
 </style>
 </head>
+  
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Tombol Lihat Semua menuju halaman berita KRAKK.
+  var lihatSemua = document.querySelector(
+    ".box-white .box-header .btn-lihat"
+  );
+
+  if (lihatSemua) {
+    lihatSemua.href = "berita.html";
+    lihatSemua.removeAttribute("target");
+  }
+
+  // Tombol Lihat Berita Lainnya menuju halaman berita KRAKK.
+  var tombolLainnya = document.querySelector(".btn-more");
+
+  if (tombolLainnya) {
+    var tautan = document.createElement("a");
+    tautan.href = "berita.html";
+    tautan.className = "btn-more";
+    tautan.textContent = "↓ Lihat Berita Lainnya";
+    tautan.style.display = "block";
+    tautan.style.textAlign = "center";
+    tautan.style.textDecoration = "none";
+
+    tombolLainnya.replaceWith(tautan);
+  }
+});
+</script>
 <body>
 <header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
 <section class="hero"><h2>Selamat Datang di Nganjuk</h2><p>Cek bansos, cari loker, jelajahi kuliner &amp; wisata.</p><div class="search-box"><span>🔍</span><input placeholder="Cari informasi..."></div></section>
