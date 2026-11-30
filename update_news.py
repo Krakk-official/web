@@ -1,3 +1,4 @@
+
 import json
 import re
 import time
@@ -7,155 +8,252 @@ from urllib.parse import urljoin, urlparse
 import requests
 import feedparser
 from bs4 import BeautifulSoup
+from googlenewsdecoder import gnewsdecoder
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; KRAKKNewsBot/1.0)"
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/120.0 Safari/537.36"
+    ),
+    "Accept-Language": "id-ID,id;q=0.9,en;q=0.8",
 }
 
 FEEDS = [
-    ("Nganjuk", "https://news.google.com/rss/search?q=Nganjuk&hl=id&gl=ID&ceid=ID:id"),
-    ("Nganjuk", "https://news.google.com/rss/search?q=site%3Aradarnganjuk.jawapos.com&hl=id&gl=ID&ceid=ID:id"),
-    ("Jawa Timur", "https://news.google.com/rss/search?q=Jawa+Timur&hl=id&gl=ID&ceid=ID:id"),
+    (
+        "Nganjuk",
+        "https://news.google.com/rss/search?q=Nganjuk&hl=id&gl=ID&ceid=ID:id",
+    ),
+    (
+        "Nganjuk",
+        "https://news.google.com/rss/search?q=site%3Aradarnganjuk.jawapos.com&hl=id&gl=ID&ceid=ID:id",
+    ),
+    (
+        "Jawa Timur",
+        "https://news.google.com/rss/search?q=Jawa+Timur&hl=id&gl=ID&ceid=ID:id",
+    ),
 ]
 
 def clean_text(value):
     if not value:
         return ""
-    return re.sub(r"\s+", " ", BeautifulSoup(value, "html.parser").get_text(" ", strip=True))
+    return re.sub(
+        r"\s+",
+        " ",
+        BeautifulSoup(str(value), "html.parser").get_text(" ", strip=True)
+    ).strip()
+
+
+def decode_google_url(url):
+    """Mengubah tautan Google News menjadi tautan artikel penerbit."""
+    if "news.google.com" not in url:
+        return url
+
+    try:
+        result = gnewsdecoder(url, interval=1, timeout=20)
+
+        if result and result.get("success"):
+            real_url = result.get("decoded_url", "")
+            if real_url and "news.google.com" not in real_url:
+                return real_url
+
+    except Exception as error:
+        print("Gagal menerjemahkan tautan Google:", error)
+
+    return None
+
+
+def get_meta(soup, property_name):
+    tag = soup.find("meta", property=property_name)
+    if not tag:
+        tag = soup.find("meta", attrs={"name": property_name})
+
+    if tag and tag.get("content"):
+        return tag["content"].strip()
+
+    return ""
+
 
 def find_image(soup, page_url):
-    for key, attr in [
-        ("property", "og:image"),
-        ("name", "twitter:image"),
-        ("property", "twitter:image"),
-    ]:
-        tag = soup.find("meta", attrs={key: attr})
-        if tag and tag.get("content"):
-            return urljoin(page_url, tag["content"])
+    # Foto utama dari metadata halaman artikel.
+    for name in ("og:image", "twitter:image"):
+        image = get_meta(soup, name)
+        if image:
+            image = urljoin(page_url, image)
+            if image.startswith(("http://", "https://")):
+                return image
 
-    for tag in soup.find_all("script", type="application/ld+json"):
+    # Cadangan: foto dari data terstruktur artikel.
+    for script in soup.find_all(
+        "script", type="application/ld+json"
+    ):
         try:
-            data = json.loads(tag.string or tag.get_text())
+            data = json.loads(script.string or script.get_text())
             stack = data if isinstance(data, list) else [data]
 
             while stack:
                 item = stack.pop()
+
                 if isinstance(item, dict):
                     image = item.get("image")
+
                     if isinstance(image, str):
                         return urljoin(page_url, image)
-                    if isinstance(image, dict) and image.get("url"):
-                        return urljoin(page_url, image["url"])
+
+                    if isinstance(image, dict):
+                        image_url = image.get("url") or image.get("contentUrl")
+                        if image_url:
+                            return urljoin(page_url, image_url)
+
                     if isinstance(image, list):
                         stack.extend(image)
+
                     stack.extend(
                         value for value in item.values()
                         if isinstance(value, (dict, list))
                     )
+
                 elif isinstance(item, list):
                     stack.extend(item)
+
         except Exception:
-            pass
+            continue
 
     return None
+
 
 def get_article_data(url):
     try:
         response = requests.get(
-            url, headers=HEADERS, timeout=15, allow_redirects=True
+            url,
+            headers=HEADERS,
+            timeout=20,
+            allow_redirects=True,
         )
         response.raise_for_status()
 
         page_url = response.url
+        host = urlparse(page_url).netloc.lower()
+
+        # Jangan menyimpan halaman Google sebagai artikel.
+        if "google.com" in host or "google.co" in host:
+            return None
+
         soup = BeautifulSoup(response.text, "html.parser")
 
-        title_tag = soup.find("meta", property="og:title")
-        desc_tag = soup.find("meta", property="og:description")
-
-        title = (
-            title_tag.get("content", "").strip()
-            if title_tag else ""
-        )
-        summary = (
-            desc_tag.get("content", "").strip()
-            if desc_tag else ""
-        )
+        title = get_meta(soup, "og:title")
+        summary = get_meta(soup, "og:description")
 
         if not title and soup.title:
             title = clean_text(soup.title.get_text())
+
+        if not summary:
+            summary = get_meta(soup, "description")
 
         if not summary:
             paragraph = soup.find("p")
             if paragraph:
                 summary = clean_text(paragraph.get_text())
 
+        title = clean_text(title)
+        summary = clean_text(summary)
+
+        # Tolak judul kosong atau judul halaman Google.
+        if not title or title.lower() in ("google news", "google"):
+            return None
+
         image = find_image(soup, page_url)
 
         return {
             "url": page_url,
             "title": title,
-            "summary": summary[:350],
+            "summary": summary[:400],
             "image": image,
-            "source": urlparse(page_url).netloc.replace("www.", ""),
+            "source": host.replace("www.", ""),
         }
+
     except Exception as error:
-        print("Gagal membuka artikel:", url, error)
+        print("Gagal mengambil artikel:", url, error)
         return None
+
 
 def main():
     articles = []
-    seen = set()
+    seen_urls = set()
 
     for category, feed_url in FEEDS:
-        print("Membaca sumber:", category)
+        print("Membaca berita:", category)
+
         feed = feedparser.parse(feed_url)
 
-        for entry in feed.entries[:15]:
-            link = entry.get("link", "")
-            if not link or link in seen:
+        for entry in feed.entries[:20]:
+            google_url = entry.get("link", "")
+            if not google_url:
                 continue
 
-            seen.add(link)
-            article = get_article_data(link)
+            # Terjemahkan tautan Google News lebih dahulu.
+            article_url = decode_google_url(google_url)
+
+            if not article_url:
+                print("Tautan tidak berhasil diterjemahkan.")
+                continue
+
+            if article_url in seen_urls:
+                continue
+
+            seen_urls.add(article_url)
+
+            article = get_article_data(article_url)
 
             if not article:
                 continue
 
-            if not article["title"]:
-                article["title"] = clean_text(entry.get("title", ""))
-
+            # Jika metadata penerbit tidak menyediakan ringkasan,
+            # gunakan ringkasan dari RSS sebagai cadangan.
             if not article["summary"]:
                 article["summary"] = clean_text(
                     entry.get("summary", "")
-                )[:350]
-
-            if not article["title"] or not article["url"]:
-                continue
+                )[:400]
 
             article["category"] = category
             article["published"] = entry.get("published", "")
+
             articles.append(article)
 
-            time.sleep(0.5)
+            print("Berhasil:", article["title"])
+            time.sleep(1)
 
-    # Berita Nganjuk ditampilkan lebih dahulu.
+    # Berita Nganjuk didahulukan.
     articles.sort(
         key=lambda item: (
             item["category"] != "Nganjuk",
-            item["published"]
+            item.get("published", "")
         ),
-        reverse=False
+        reverse=False,
     )
 
     result = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
-        "items": articles[:30]
+        "items": articles[:30],
     }
 
     with open("news.json", "w", encoding="utf-8") as file:
-        json.dump(result, file, ensure_ascii=False, indent=2)
+        json.dump(
+            result,
+            file,
+            ensure_ascii=False,
+            indent=2,
+        )
 
-    print("Selesai. Jumlah berita:", len(result["items"]))
+    print("================================")
+    print("Pembaruan berita selesai.")
+    print("Jumlah artikel:", len(articles))
+    print(
+        "Artikel dengan foto:",
+        sum(1 for item in articles if item.get("image"))
+    )
+    print("================================")
+
 
 if __name__ == "__main__":
     main()
