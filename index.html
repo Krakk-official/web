@@ -2,474 +2,823 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#07110d">
-<title>ALB345 MOVIE — Your Cinema, Your Experience</title>
-<meta name="description" content="ALB345 MOVIE - Portal film Indonesia dan dunia.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b09">
+<meta name="description" content="ALB345 MOVIE - Your Cinema, Your Experience. Portal informasi film dan tontonan dari sumber resmi.">
+<title>ALB345 MOVIE - Your Cinema, Your Experience</title>
 
 <style>
 :root{
- --bg:#070b09;
- --panel:#101814;
- --green:#13c879;
- --muted:#9aa9a0;
- --line:#26372d;
+  --bg:#070b09;
+  --panel:#101814;
+  --panel2:#151f19;
+  --green:#13c879;
+  --green2:#0b9659;
+  --white:#f3f7f4;
+  --muted:#9aa9a0;
+  --line:#24332a;
+  --red:#e34b4b;
+  --gold:#e4bd62;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
- font-family:system-ui,Arial,sans-serif;
- background:var(--bg);color:#f4f8f5;line-height:1.5;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.5;
 }
-a{text-decoration:none;color:inherit}
+a{color:inherit;text-decoration:none}
 button,input{font:inherit}
+button{cursor:pointer}
+.container{width:min(1180px,92%);margin:auto}
+
+/* HEADER */
 header{
- position:sticky;top:0;z-index:20;
- background:rgba(7,11,9,.97);
- border-bottom:1px solid #1b2a21;
+  position:sticky;top:0;z-index:50;
+  background:rgba(7,11,9,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(12px);
 }
 .nav{
- max-width:1180px;margin:auto;padding:14px 20px;
- display:flex;align-items:center;gap:24px;
+  min-height:76px;
+  display:flex;align-items:center;
+  justify-content:space-between;gap:20px;
 }
-.brand{font-size:24px;font-weight:950;letter-spacing:-1px}
-.brand b{color:var(--green)}
-.brand small{
- display:block;font-size:9px;letter-spacing:5px;
- color:#a8b7ad;margin-top:-5px;
+.brand{
+  display:flex;align-items:center;gap:11px;
+  font-weight:900;font-size:23px;letter-spacing:1px;
 }
-nav{display:flex;gap:20px;color:#c4d0c8;font-size:14px}
-nav a:hover{color:var(--green)}
-.search{
- margin-left:auto;background:#121c16;
- border:1px solid var(--line);border-radius:999px;
- padding:8px 13px;min-width:210px;
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(135deg,var(--green),#075c38);
+  display:grid;place-items:center;
+  color:#03180e;font-weight:1000;font-size:22px;
 }
-.search input{
- width:100%;background:transparent;
- border:0;outline:0;color:white;
+.brand span{color:var(--green)}
+.nav-links{display:flex;gap:25px;color:#c5d0c8;font-size:14px}
+.nav-links a:hover{color:var(--green)}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);
+  color:white;padding:8px 12px;border-radius:8px;
 }
-main{max-width:1180px;margin:auto;padding:0 20px 60px}
+
+/* HERO */
 .hero{
- margin:28px 0 30px;min-height:350px;
- border:1px solid #244433;border-radius:24px;
- overflow:hidden;
- background:
- radial-gradient(circle at 80% 25%,#145d3c 0,#102c20 25%,transparent 54%),
- linear-gradient(115deg,#101a14,#07100c 65%);
- display:flex;align-items:center;
+  min-height:370px;
+  display:flex;align-items:center;
+  background:
+    linear-gradient(90deg,rgba(3,10,6,.98),rgba(3,10,6,.78),rgba(3,10,6,.25)),
+    radial-gradient(circle at 80% 40%,#145c3c 0,#102a1d 32%,#07100b 75%);
+  border-bottom:1px solid var(--line);
 }
-.hero-content{padding:45px;max-width:670px}
-.eyebrow{
- color:var(--green);font-size:12px;
- font-weight:800;letter-spacing:3px;
+.hero-content{max-width:680px;padding:65px 0}
+.hero-label{
+  display:inline-block;color:var(--green);
+  font-size:12px;font-weight:800;letter-spacing:2px;
+  margin-bottom:16px;
 }
 .hero h1{
- font-size:clamp(36px,6vw,62px);
- line-height:1.05;margin:14px 0;letter-spacing:-2px;
+  font-size:clamp(34px,6vw,58px);
+  line-height:1.08;margin-bottom:16px;
+  letter-spacing:-1.5px;
 }
 .hero h1 span{color:var(--green)}
-.hero p{color:#b7c5bc;max-width:490px}
+.hero p{color:#c1cec5;max-width:570px;font-size:16px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 .btn{
- display:inline-block;padding:11px 19px;
- border-radius:999px;font-weight:750;
- font-size:14px;cursor:pointer;border:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:12px 19px;border-radius:8px;font-weight:800;
+  border:1px solid transparent;transition:.2s;
 }
-.btn-primary{background:var(--green);color:#031109}
-.btn-ghost{background:#142119;color:white;border:1px solid var(--line)}
-.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn-primary{background:var(--green);color:#04150c}
+.btn-primary:hover{background:#42e69a;transform:translateY(-2px)}
+.btn-outline{border-color:#52665a;color:white;background:#101814}
+.btn-outline:hover{border-color:var(--green);color:var(--green)}
+
+/* GENERAL */
+.section{padding:38px 0}
+.section-head{
+  display:flex;align-items:end;justify-content:space-between;
+  gap:15px;margin-bottom:20px;
+}
+.section-head h2{font-size:25px}
+.section-head p{color:var(--muted);font-size:13px;margin-top:4px}
+.green-line{color:var(--green)}
 .notice{
- margin:0 0 30px;padding:14px 17px;
- border:1px solid #31543e;border-radius:14px;
- background:#0d1912;color:#c7d7cd;font-size:13px;
+  padding:14px 16px;background:#14251b;
+  border:1px solid #28543a;border-radius:10px;
+  color:#c8dfd0;font-size:13px;margin-bottom:22px;
 }
 .notice strong{color:var(--green)}
-.section-head{margin:32px 0 17px}
-.section-head h2{font-size:23px}
-.section-head p{font-size:13px;color:var(--muted)}
-.pills{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
-.pill{
- border:1px solid var(--line);border-radius:999px;
- padding:7px 14px;background:#101814;
- color:#c4d0c8;font-size:13px;cursor:pointer;
+.ad-slot{
+  min-height:90px;border:1px dashed #405347;
+  border-radius:10px;background:#0b110d;
+  display:flex;flex-direction:column;align-items:center;
+  justify-content:center;text-align:center;
+  color:#78877d;margin:22px 0;padding:12px;
 }
-.pill.active,.pill:hover{
- background:var(--green);border-color:var(--green);color:#04120a;
+.ad-slot strong{font-size:10px;letter-spacing:2px;color:#829287}
+.ad-slot span{font-size:12px;margin-top:4px}
+.ad-slot a{color:var(--green);font-size:12px;margin-top:5px}
+
+/* SEARCH AND FILTER */
+.search-wrap{margin-bottom:17px}
+.search{
+  width:100%;padding:15px 17px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:9px;color:white;outline:none;
 }
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.card{
- background:var(--panel);border:1px solid #1d2c23;
- border-radius:16px;overflow:hidden;transition:.2s;
+.search:focus{border-color:var(--green)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:23px}
+.filter{
+  border:1px solid var(--line);background:var(--panel);
+  color:#c2cec5;padding:8px 14px;border-radius:30px;
+  font-size:13px;transition:.2s;
 }
-.card:hover{transform:translateY(-4px);border-color:#26764c}
+.filter:hover,.filter.active{
+  background:var(--green);color:#04150c;border-color:var(--green);
+  font-weight:800;
+}
+
+/* MOVIE GRID */
+.movie-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:19px;
+}
+.movie-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:11px;overflow:hidden;transition:.25s;
+  min-width:0;
+}
+.movie-card:hover{
+  transform:translateY(-5px);border-color:#168b57;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
 .poster{
- aspect-ratio:2/3;position:relative;
- overflow:hidden;background:#101814;
+  aspect-ratio:2/3;position:relative;overflow:hidden;
+  background:linear-gradient(145deg,#173b29,#101713 55%,#263a2c);
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:15px;
 }
-.poster img{width:100%;height:100%;object-fit:cover;display:block}
-.tag{
- position:absolute;top:12px;left:12px;
- background:var(--green);color:#04130b;
- font-size:10px;font-weight:850;padding:4px 8px;border-radius:5px;
+.poster::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 30%,rgba(19,200,121,.22),transparent 60%);
 }
-.card-info{padding:14px}
-.card-info h3{font-size:16px;margin-bottom:5px}
-.card-info p{font-size:12px;color:var(--muted);margin-top:3px}
-.card-info button{
- margin-top:13px;width:100%;padding:10px;
- background:#17251c;color:#dff9e9;
- border:1px solid #2b4936;border-radius:9px;
- font-weight:750;cursor:pointer;
+.poster-title{
+  position:relative;font-size:23px;font-weight:900;
+  line-height:1.15;text-shadow:0 3px 12px #000;
+  overflow-wrap:anywhere;
 }
-.card-info button:hover{background:var(--green);color:#04120a}
+.poster-small{
+  position:absolute;bottom:15px;left:10px;right:10px;
+  color:#b5d6c2;font-size:10px;letter-spacing:2px;
+}
+.badge{
+  position:absolute;top:10px;left:10px;z-index:2;
+  border-radius:5px;padding:5px 8px;
+  font-size:10px;font-weight:900;text-transform:uppercase;
+}
+.badge-full{background:var(--green);color:#04150c}
+.badge-trailer{background:#d7a943;color:#211600}
+.badge-check{background:#555e59;color:white}
+.movie-info{padding:13px}
+.movie-info h3{font-size:15px;line-height:1.3;margin-bottom:6px}
+.movie-meta{font-size:11px;color:var(--muted);margin-bottom:10px}
+.movie-desc{
+  color:#aebbb2;font-size:12px;min-height:35px;
+  margin-bottom:12px;
+}
+.card-btn{
+  display:block;width:100%;padding:10px;
+  text-align:center;border:0;border-radius:7px;
+  background:#173b29;color:#c9f4dc;font-weight:800;
+  font-size:12px;
+}
+.card-btn:hover{background:var(--green);color:#04150c}
+.card-btn:disabled{opacity:.5;cursor:not-allowed}
 .empty{
- grid-column:1/-1;padding:30px 20px;text-align:center;
- border:1px dashed #34513e;border-radius:16px;color:#b6c5bb;
+  display:none;text-align:center;padding:35px;
+  color:var(--muted);grid-column:1/-1;
 }
-.empty strong{display:block;color:white;font-size:18px;margin-bottom:6px}
-.about{margin-top:45px;max-width:720px;color:#aebdb3;font-size:14px}
-footer{
- border-top:1px solid #1b2a21;padding:25px 20px;
- color:var(--muted);font-size:12px;text-align:center;
+
+/* ABOUT */
+.about-box{
+  background:linear-gradient(135deg,#10251a,#0d1510);
+  border:1px solid var(--line);border-radius:13px;padding:27px;
 }
-footer b{color:var(--green)}
+.about-box h2{margin-bottom:10px}
+.about-box p{color:#bdc9c0;font-size:14px;max-width:850px}
+.about-points{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:13px;margin-top:20px;
+}
+.about-point{
+  padding:15px;background:#101b14;border:1px solid var(--line);
+  border-radius:9px;font-size:13px;color:#c3d0c7;
+}
+.about-point strong{display:block;color:var(--green);margin-bottom:5px}
+
+/* MODAL PLAYER */
 .modal{
- display:none;position:fixed;inset:0;
- background:rgba(0,0,0,.96);z-index:50;
- align-items:center;justify-content:center;padding:15px;
- overflow-y:auto;
+  display:none;position:fixed;inset:0;z-index:100;
+  background:rgba(0,0,0,.9);padding:20px;
+  align-items:center;justify-content:center;
 }
 .modal.show{display:flex}
-.player-box{
- width:100%;max-width:950px;background:#101814;
- border:1px solid #31543e;border-radius:15px;padding:15px;
+.modal-box{
+  width:min(900px,100%);background:#0c130e;
+  border:1px solid #34483a;border-radius:12px;overflow:hidden;
 }
-.player-top{
- display:flex;justify-content:space-between;
- align-items:center;gap:12px;margin-bottom:12px;
+.modal-head{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 17px;border-bottom:1px solid var(--line);gap:10px;
 }
-.player-top h2{font-size:18px}
+.modal-head h3{font-size:16px}
 .close{
- background:#26372d;color:white;border:0;
- border-radius:8px;padding:8px 13px;cursor:pointer;
+  background:#26342b;border:0;color:white;
+  width:34px;height:34px;border-radius:7px;font-size:21px;
 }
-.video{width:100%;aspect-ratio:16/9;background:#000}
-.video iframe{width:100%;height:100%;border:0}
-.credits{font-size:12px;color:#aebdb3;margin-top:13px}
-.credits a{color:var(--green);text-decoration:underline}
-.source-link{
- display:inline-block;margin-top:12px;
- background:#17251c;padding:9px 13px;
- border-radius:8px;color:var(--green);
- font-size:13px;
+.player-frame{
+  width:100%;aspect-ratio:16/9;background:#000;
 }
-@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}}
+.player-frame iframe{width:100%;height:100%;border:0}
+.player-message{
+  min-height:220px;display:flex;align-items:center;
+  justify-content:center;text-align:center;padding:30px;
+  color:#d1ddd4;flex-direction:column;gap:12px;
+}
+.player-message strong{font-size:19px;color:var(--green)}
+.player-message p{font-size:13px;color:#aab8ae;max-width:550px}
+.modal-foot{padding:13px 17px;color:#9eada3;font-size:12px}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--line);
+  margin-top:25px;padding:28px 0;
+  color:#8c9b91;font-size:12px;text-align:center;
+}
+footer strong{color:var(--green)}
+.footer-links{display:flex;justify-content:center;gap:18px;margin-top:10px}
+.footer-links a:hover{color:var(--green)}
+
+@media(max-width:900px){
+  .movie-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 @media(max-width:650px){
- .nav{padding:12px 15px;gap:12px}
- .brand{font-size:20px}
- nav{display:none}
- .search{min-width:0;width:42px;margin-left:auto}
- .search:focus-within{width:150px}
- .hero{min-height:330px}
- .hero-content{padding:27px 22px}
- .grid{grid-template-columns:repeat(2,1fr);gap:12px}
- .section-head h2{font-size:20px}
- .player-box{padding:10px}
+  .nav{min-height:65px}
+  .brand{font-size:19px}
+  .brand-mark{width:36px;height:36px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;top:65px;left:0;right:0;
+    background:#0b120d;padding:18px 4%;
+    flex-direction:column;border-bottom:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .hero{min-height:330px}
+  .hero-content{padding:48px 0}
+  .hero p{font-size:14px}
+  .section{padding:28px 0}
+  .section-head h2{font-size:21px}
+  .movie-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .movie-info{padding:10px}
+  .movie-info h3{font-size:13px}
+  .movie-desc{font-size:11px}
+  .poster-title{font-size:19px}
+  .about-points{grid-template-columns:1fr}
+  .modal{padding:10px}
 }
 </style>
 </head>
 
 <body>
+
 <header>
- <div class="nav">
-  <a class="brand" href="#"><b>ALB</b>345<small>M O V I E</small></a>
-  <nav>
-   <a href="#beranda">Beranda</a>
-   <a href="#koleksi">Koleksi</a>
-   <a href="#kategori">Kategori</a>
-   <a href="#tentang">Tentang</a>
-  </nav>
-  <label class="search">
-   <input id="searchInput" type="search" placeholder="Cari film...">
-  </label>
- </div>
+  <div class="container nav">
+    <a href="#" class="brand">
+      <div class="brand-mark">A</div>
+      ALB345 <span>MOVIE</span>
+    </a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#">Beranda</a>
+      <a href="#koleksi">Koleksi Film</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#footer">Kontak</a>
+    </nav>
+  </div>
 </header>
 
-<main id="beranda">
- <section class="hero">
-  <div class="hero-content">
-   <div class="eyebrow">YOUR CINEMA, YOUR EXPERIENCE</div>
-   <h1>Temukan cerita.<br><span>Nikmati film.</span></h1>
-   <p>
-    Selamat datang di ALB345 MOVIE.
-    Jelajahi koleksi film Indonesia dan dunia
-    dari berbagai genre.
-   </p>
-   <div class="hero-actions">
-    <a class="btn btn-primary" href="#koleksi">Jelajahi Film →</a>
-    <a class="btn btn-ghost" href="#tentang">Tentang Kami</a>
-   </div>
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-label">WELCOME TO ALB345 MOVIE</div>
+      <h1>Your Cinema,<br><span>Your Experience.</span></h1>
+      <p>
+        Temukan informasi film, jelajahi koleksi tontonan klasik,
+        dan nikmati trailer dari sumber resmi dalam satu tempat.
+      </p>
+      <div class="hero-actions">
+        <a href="#koleksi" class="btn btn-primary">Jelajahi Film</a>
+        <a href="#tentang" class="btn btn-outline">Tentang ALB345</a>
+      </div>
+    </div>
   </div>
- </section>
+</section>
 
- <div class="notice">
-  <strong>ALB345 MOVIE:</strong>
-  Film diputar melalui sumber resmi pemilik atau kanal penerbit.
-  Ketersediaan pemutaran mengikuti pengaturan sumber video.
- </div>
+<main class="container">
 
- <section id="koleksi">
-  <div class="section-head">
-   <h2>Koleksi Film</h2>
-   <p id="movieCount">Jelajahi film Indonesia dan mancanegara</p>
+  <!-- SLOT IKLAN ATAS: GANTI ISINYA JIKA SUDAH MEMILIKI SPONSOR -->
+  <div class="ad-slot">
+    <strong>IKLAN SPONSOR</strong>
+    <span>Tempat promosi untuk mitra ALB345 MOVIE</span>
   </div>
 
-  <div class="pills" id="kategori">
-   <button class="pill active" data-cat="Semua">Semua</button>
-   <button class="pill" data-cat="Indonesia">Indonesia</button>
-   <button class="pill" data-cat="Luar Negeri">Luar Negeri</button>
-   <button class="pill" data-cat="Aksi">Aksi</button>
-   <button class="pill" data-cat="Drama">Drama</button>
-   <button class="pill" data-cat="Perang">Perang</button>
-   <button class="pill" data-cat="Horor">Horor</button>
-   <button class="pill" data-cat="Komedi">Komedi</button>
-   <button class="pill" data-cat="Animasi">Animasi</button>
-   <button class="pill" data-cat="Romantis">Romantis</button>
+  <section class="section" id="koleksi">
+    <div class="section-head">
+      <div>
+        <h2>Koleksi <span class="green-line">Film</span></h2>
+        <p>Jelajahi film dan trailer pilihan.</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Informasi tontonan:</strong>
+      Film yang dapat diputar penuh hanya boleh ditampilkan setelah
+      status hak cipta dan izin penayangannya dipastikan.
+      Film lainnya ditampilkan sebagai informasi atau trailer resmi.
+    </div>
+
+    <div class="search-wrap">
+      <input class="search" id="searchInput" type="search"
+        placeholder="⌕  Cari judul film, genre, atau tahun...">
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="semua">Semua</button>
+      <button class="filter" data-filter="full">Bisa Nonton Full</button>
+      <button class="filter" data-filter="trailer">Trailer Saja</button>
+      <button class="filter" data-filter="horor">Horor</button>
+      <button class="filter" data-filter="drama">Drama</button>
+      <button class="filter" data-filter="komedi">Komedi</button>
+      <button class="filter" data-filter="romantis">Romantis</button>
+      <button class="filter" data-filter="klasik">Film Klasik</button>
+    </div>
+
+    <div class="movie-grid" id="movieGrid"></div>
+  </section>
+
+  <section class="section" id="tentang">
+    <div class="about-box">
+      <h2>Tentang <span class="green-line">ALB345 MOVIE</span></h2>
+      <p>
+        ALB345 MOVIE adalah portal informasi film yang membantu pengunjung
+        menemukan judul film, mengenal karya klasik, dan mengakses trailer
+        maupun tontonan dari sumber yang sah. Kami berkomitmen menghormati
+        hak cipta pembuat film dan pemegang hak tayang.
+      </p>
+      <div class="about-points">
+        <div class="about-point">
+          <strong>Informasi Film</strong>
+          Temukan judul, genre, dan informasi film.
+        </div>
+        <div class="about-point">
+          <strong>Sumber Resmi</strong>
+          Trailer dan tontonan diarahkan ke sumber yang sah.
+        </div>
+        <div class="about-point">
+          <strong>Terus Berkembang</strong>
+          Koleksi ALB345 akan terus dikembangkan.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLOT IKLAN BAWAH: GANTI ISINYA JIKA SUDAH MEMILIKI SPONSOR -->
+  <div class="ad-slot">
+    <strong>IKLAN SPONSOR</strong>
+    <span>Ruang kerja sama promosi ALB345 MOVIE</span>
   </div>
 
-  <div class="grid" id="movieGrid"></div>
- </section>
-
- <section id="tentang" class="about">
-  <div class="section-head">
-   <h2>Cerita Punya Tempatnya</h2>
-   <p>Identitas baru, pengalaman menonton yang nyaman.</p>
-  </div>
-  <p>
-   ALB345 MOVIE adalah portal untuk menjelajahi film Indonesia
-   dan mancanegara. Kami mengutamakan sumber tontonan yang sah,
-   informasi yang jelas, dan akses yang mudah dari ponsel
-   maupun komputer.
-  </p>
- </section>
 </main>
 
-<footer>
- <b>ALB345 MOVIE</b> · Your Cinema, Your Experience
- <br>
- © 2026 ALB345 MOVIE. Hak cipta film tetap milik
- pemegang hak masing-masing.
+<footer id="footer">
+  <div class="container">
+    <strong>ALB345 MOVIE</strong> — Your Cinema, Your Experience.
+    <p style="margin-top:7px">
+      Portal informasi film dan tontonan dari sumber yang sah.
+    </p>
+    <p style="margin-top:7px">
+      ALB345 MOVIE tidak menyediakan atau mengunggah salinan film bajakan.
+    </p>
+    <div class="footer-links">
+      <a href="#koleksi">Koleksi</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#">Beranda</a>
+    </div>
+    <p style="margin-top:17px">© <span id="year"></span> ALB345 MOVIE. All Rights Reserved.</p>
+  </div>
 </footer>
 
-<div class="modal" id="playerModal">
- <div class="player-box">
-  <div class="player-top">
-   <h2 id="playerTitle">Tonton Film</h2>
-   <button class="close" onclick="closePlayer()">✕ Tutup</button>
+<!-- MODAL PEMUTAR -->
+<div class="modal" id="movieModal">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle">Pemutar Film</h3>
+      <button class="close" id="closeModal" aria-label="Tutup">×</button>
+    </div>
+    <div class="player-frame" id="playerFrame"></div>
+    <div class="modal-foot" id="modalFoot">
+      Pastikan sumber tontonan memiliki izin penayangan.
+    </div>
   </div>
-  <div class="video">
-   <iframe id="videoFrame"
-    src=""
-    title="Pemutar film ALB345 MOVIE"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-   </iframe>
-  </div>
-  <div class="credits" id="playerCredits"></div>
-  <a class="source-link" id="sourceLink" href="#" target="_blank" rel="noopener">
-   Buka sumber resmi di YouTube ↗
-  </a>
- </div>
 </div>
 
 <script>
+/*
+  PANDUAN PENTING:
+  1. type "full" hanya untuk film yang sudah dipastikan boleh diputar penuh.
+  2. type "trailer" untuk trailer resmi.
+  3. type "check" untuk sumber yang masih perlu diverifikasi.
+  4. Jangan memasukkan video film penuh dari kanal yang tidak memiliki izin.
+*/
+
 const movies = [
- {
-  title:"Pasukan Berani Mati",
-  year:"1984",
-  duration:"2 jam 5 menit",
-  country:"Indonesia",
-  category:["Indonesia","Aksi","Perang"],
-  description:"Kisah perjuangan pasukan gerilya pada masa revolusi.",
-  video:"MZFBXTJpjw4",
-  credit:"Film klasik Indonesia dari kanal resmi Rapi Films."
- },
- {
-  title:"Si Buta vs Jaka Sembung",
-  year:"1983",
-  duration:"1 jam 27 menit",
-  country:"Indonesia",
-  category:["Indonesia","Aksi"],
-  description:"Pertarungan dua pendekar legendaris dalam kisah laga klasik.",
-  video:"XLoTnpIw7pU",
-  credit:"Film klasik Indonesia dari kanal resmi Rapi Films."
- },
- {
-  title:"Anak-Anak Tak Beribu",
-  year:"1981",
-  duration:"Film panjang",
-  country:"Indonesia",
-  category:["Indonesia","Drama"],
-  description:"Kisah tiga bersaudara yang berjuang menghadapi kehilangan dan kehidupan.",
-  video:"jG1k7yBxZOo",
-  credit:"Film drama klasik versi remaster dari kanal resmi Rapi Films."
- },
- {
-  title:"Sita Sings the Blues",
-  year:"2008",
-  duration:"82 menit",
-  country:"Luar Negeri",
-  category:["Luar Negeri","Animasi","Komedi"],
-  description:"Film animasi musikal yang terinspirasi dari kisah Ramayana.",
-  video:"RzTg7YXuy34",
-  credit:"Film karya Nina Paley. Lisensi dan informasi distribusi tersedia di situs resmi."
- },
- {
-  title:"Moscow Does Not Believe in Tears",
-  year:"1979",
-  duration:"Film panjang",
-  country:"Luar Negeri",
-  category:["Luar Negeri","Drama","Romantis"],
-  description:"Kisah tiga perempuan muda yang mencari cinta, kebahagiaan, dan kehidupan di Moskow.",
-  video:"NTWA_7-ld_U",
-  credit:"Film dari kanal resmi Mosfilm."
- },
- {
-  title:"Courier",
-  year:"1986",
-  duration:"Film panjang",
-  country:"Luar Negeri",
-  category:["Luar Negeri","Drama","Komedi","Romantis"],
-  description:"Kisah seorang lulusan sekolah yang bekerja sebagai kurir dan menghadapi perubahan hidup.",
-  video:"HZslzk4GEPI",
-  credit:"Film dari kanal resmi Mosfilm."
- },
- {
-  title:"Afonya",
-  year:"1975",
-  duration:"Film panjang",
-  country:"Luar Negeri",
-  category:["Luar Negeri","Komedi","Drama"],
-  description:"Komedi tentang seorang tukang ledeng yang perlu menemukan kembali arah hidupnya.",
-  video:"IszoiMr-nBs",
-  credit:"Film dari kanal resmi Mosfilm."
- },
- {
-  title:"White Tiger",
-  year:"2012",
-  duration:"Film panjang",
-  country:"Luar Negeri",
-  category:["Luar Negeri","Aksi","Perang"],
-  description:"Kisah misterius tentang tank Jerman yang muncul dan menghilang di medan perang.",
-  video:"soRIjIJAUfA",
-  credit:"Film perang fantasi dari kanal resmi Mosfilm."
- }
+
+  /* FILM KLASIK - PERIKSA STATUS HAK TAYANG DI INDONESIA SEBELUM DIPUBLIKASIKAN */
+  {
+    id:1,
+    title:"Night of the Living Dead",
+    genre:"Horor Klasik",
+    year:"1968",
+    duration:"96 menit",
+    type:"check",
+    tags:["horor","klasik"],
+    poster:"night",
+    description:"Film horor klasik karya George A. Romero.",
+    embed:"https://archive.org/embed/night_of_the_living_dead",
+    source:"Internet Archive",
+    note:"Periksa status hak cipta dan ketentuan item Internet Archive sebelum mengaktifkan pemutaran."
+  },
+  {
+    id:2,
+    title:"Charade",
+    genre:"Thriller Romantis",
+    year:"1963",
+    duration:"113 menit",
+    type:"check",
+    tags:["romantis","klasik"],
+    poster:"charade",
+    embed:"https://archive.org/embed/Charade_1963",
+    source:"Internet Archive",
+    description:"Film misteri klasik dengan unsur romantis.",
+    note:"Periksa status hak cipta dan ketentuan item Internet Archive sebelum mengaktifkan pemutaran."
+  },
+  {
+    id:3,
+    title:"His Girl Friday",
+    genre:"Komedi",
+    year:"1940",
+    duration:"92 menit",
+    type:"check",
+    tags:["komedi","klasik"],
+    poster:"hisgirl",
+    embed:"https://archive.org/embed/his_girl_friday",
+    source:"Internet Archive",
+    description:"Komedi klasik dengan dialog cepat dan cerdas.",
+    note:"Periksa status hak cipta dan ketentuan item Internet Archive sebelum mengaktifkan pemutaran."
+  },
+  {
+    id:4,
+    title:"Nosferatu",
+    genre:"Horor Klasik",
+    year:"1922",
+    duration:"94 menit",
+    type:"check",
+    tags:["horor","klasik"],
+    poster:"nosferatu",
+    embed:"https://archive.org/embed/Nosferatu_1922",
+    source:"Internet Archive",
+    description:"Film horor bisu klasik dari era perfilman awal.",
+    note:"Periksa status hak cipta dan ketentuan item Internet Archive sebelum mengaktifkan pemutaran."
+  },
+
+  /* FILM INDONESIA - TRAILER RESMI BELUM DIPASANG */
+  {
+    id:5,title:"3726 MDPL",genre:"Romantis",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["romantis"],poster:"3726",
+    description:"Film Indonesia. Jadwal rilis tercatat 3 Desember 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:6,title:"Hajatan Setan",genre:"Horor",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["horor"],poster:"hajatan",
+    description:"Film horor Indonesia. Jadwal rilis 3 Desember 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:7,title:"Ratu Petaka",genre:"Horor",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["horor"],poster:"ratu",
+    description:"Film horor Indonesia. Jadwal rilis 3 Desember 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:8,title:"Pulang Kampung",genre:"Drama Musikal",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["drama"],poster:"pulang",
+    description:"Film drama musikal Indonesia.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:9,title:"Sumpah Darah",genre:"Drama",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["drama","horor"],poster:"sumpah",
+    description:"Film Indonesia yang dirilis November 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:10,title:"Seporsi Mie Ayam Sebelum Mati",genre:"Drama",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["drama"],poster:"mieayam",
+    description:"Film drama Indonesia.",
+    trailerId:"",officialUrl:"",
+    note:"Cari ketersediaan melalui layanan resmi."
+  },
+  {
+    id:11,title:"Desember Jani",genre:"Drama",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["drama"],poster:"jani",
+    description:"Film Indonesia. Jadwal rilis 10 Desember 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+  {
+    id:12,title:"5cm: Revolusi Hati",genre:"Drama",year:"2026",
+    duration:"Segera diperbarui",type:"trailer",
+    tags:["drama","romantis"],poster:"5cm",
+    description:"Film Indonesia. Jadwal rilis 24 Desember 2026.",
+    trailerId:"",officialUrl:"",
+    note:"Trailer resmi belum dipasang."
+  },
+
+  /* DELAPAN KOLEKSI DARI KODE LAMA - SUMBER PERLU DIVERIFIKASI */
+  {
+    id:13,title:"Pasukan Berani Mati",genre:"Aksi",year:"1984",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["aksi","klasik"],poster:"pasukan",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"MZFBXTJpjw4"
+  },
+  {
+    id:14,title:"Si Buta vs Jaka Sembung",genre:"Aksi",year:"1983",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["aksi","klasik"],poster:"sibuta",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"XLoTnpIw7pU"
+  },
+  {
+    id:15,title:"Anak-Anak Tak Beribu",genre:"Drama",year:"1981",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["drama","klasik"],poster:"anak",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"jG1k7yBxZOo"
+  },
+  {
+    id:16,title:"Sita Sings the Blues",genre:"Animasi",year:"2008",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["klasik"],poster:"sita",
+    description:"Koleksi lama ALB345. Periksa lisensi versi yang digunakan.",
+    oldVideo:"RzTg7YXuy34"
+  },
+  {
+    id:17,title:"Moscow Does Not Believe in Tears",genre:"Drama",year:"1979",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["drama","klasik"],poster:"moscow",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"NTWA_7-ld_U"
+  },
+  {
+    id:18,title:"Courier",genre:"Drama",year:"1986",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["drama","klasik"],poster:"courier",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"HZslzk4GEPI"
+  },
+  {
+    id:19,title:"Afonya",genre:"Komedi",year:"1975",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["komedi","klasik"],poster:"afonya",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"IszoiMr-nBs"
+  },
+  {
+    id:20,title:"White Tiger",genre:"Drama",year:"2012",
+    duration:"Belum diverifikasi",type:"check",
+    tags:["drama"],poster:"whitetiger",
+    description:"Koleksi lama ALB345. Sumber video perlu diperiksa.",
+    oldVideo:"soRIjIJAUfA"
+  }
 ];
 
 const grid=document.getElementById("movieGrid");
 const searchInput=document.getElementById("searchInput");
-let activeCategory="Semua";
+const filterButtons=document.querySelectorAll(".filter");
+const modal=document.getElementById("movieModal");
+const playerFrame=document.getElementById("playerFrame");
+const modalTitle=document.getElementById("modalTitle");
+const modalFoot=document.getElementById("modalFoot");
+
+let activeFilter="semua";
+
+function badgeFor(movie){
+  if(movie.type==="full") return '<span class="badge badge-full">Bisa Nonton Full</span>';
+  if(movie.type==="trailer") return '<span class="badge badge-trailer">Trailer Saja</span>';
+  return '<span class="badge badge-check">Perlu Verifikasi</span>';
+}
+
+function buttonFor(movie){
+  if(movie.type==="full") return "▶ Putar Film";
+  if(movie.type==="trailer") return "▶ Lihat Trailer";
+  return "Lihat Informasi";
+}
 
 function renderMovies(){
- const q=searchInput.value.toLowerCase().trim();
+  const q=searchInput.value.toLowerCase().trim();
 
- const filtered=movies.filter(movie=>{
-  const text=[
-   movie.title,
-   movie.year,
-   movie.country,
-   movie.description,
-   movie.category.join(" ")
-  ].join(" ").toLowerCase();
+  const filtered=movies.filter(movie=>{
+    const searchable=[
+      movie.title,movie.genre,movie.year,
+      ...(movie.tags||[])
+    ].join(" ").toLowerCase();
 
-  const matchesSearch=text.includes(q);
-  const matchesCategory=
-   activeCategory==="Semua" ||
-   movie.category.includes(activeCategory);
+    const matchesSearch=searchable.includes(q);
+    let matchesFilter=true;
 
-  return matchesSearch && matchesCategory;
- });
+    if(activeFilter==="full") matchesFilter=movie.type==="full";
+    else if(activeFilter==="trailer") matchesFilter=movie.type==="trailer";
+    else if(activeFilter==="semua") matchesFilter=true;
+    else matchesFilter=(movie.tags||[]).includes(activeFilter);
 
- document.getElementById("movieCount").textContent=
-  filtered.length+" film ditemukan";
-
- if(filtered.length===0){
-  grid.innerHTML=`
-   <div class="empty">
-    <strong>Film belum ditemukan</strong>
-    Coba kata pencarian atau kategori lainnya.
-   </div>`;
-  return;
- }
-
- grid.innerHTML=filtered.map(movie=>{
-  const index=movies.indexOf(movie);
-  return `
-   <article class="card">
-    <div class="poster">
-     <span class="tag">${movie.country.toUpperCase()}</span>
-     <img
-      src="https://img.youtube.com/vi/${movie.video}/hqdefault.jpg"
-      alt="Poster ${movie.title}"
-      loading="lazy"
-      onerror="this.src='https://placehold.co/400x600/101814/13c879?text=ALB345+MOVIE'">
-    </div>
-    <div class="card-info">
-     <h3>${movie.title}</h3>
-     <p>${movie.year} · ${movie.duration}</p>
-     <p>${movie.category.filter(c=>c!=="Indonesia"&&c!=="Luar Negeri").join(" · ")}</p>
-     <p>${movie.description}</p>
-     <button onclick="openPlayer(${index})">▶ Tonton Film</button>
-    </div>
-   </article>`;
- }).join("");
-}
-
-function openPlayer(index){
- const movie=movies[index];
- if(!movie)return;
-
- document.getElementById("playerTitle").textContent=movie.title;
- document.getElementById("playerCredits").textContent=movie.credit;
-
- document.getElementById("sourceLink").href=
-  "https://www.youtube.com/watch?v="+movie.video;
-
- document.getElementById("videoFrame").src=
-  "https://www.youtube.com/embed/"+movie.video+"?autoplay=1&rel=0";
-
- document.getElementById("playerModal").classList.add("show");
- document.body.style.overflow="hidden";
-}
-
-function closePlayer(){
- document.getElementById("videoFrame").src="";
- document.getElementById("playerModal").classList.remove("show");
- document.body.style.overflow="";
-}
-
-searchInput.addEventListener("input",renderMovies);
-
-document.querySelectorAll(".pill").forEach(button=>{
- button.addEventListener("click",()=>{
-  document.querySelectorAll(".pill").forEach(item=>{
-   item.classList.remove("active");
+    return matchesSearch && matchesFilter;
   });
-  button.classList.add("active");
-  activeCategory=button.dataset.cat;
-  renderMovies();
- });
-});
 
-document.getElementById("playerModal").addEventListener("click",event=>{
- if(event.target.id==="playerModal")closePlayer();
+  grid.innerHTML="";
+
+  if(filtered.length===0){
+    grid.innerHTML='<div class="empty" style="display:block">Film tidak ditemukan.</div>';
+    return;
+  }
+
+  filtered.forEach(movie=>{
+    const card=document.createElement("article");
+    card.className="movie-card";
+
+    const poster=document.createElement("div");
+    poster.className="poster";
+
+    const posterTitle=document.createElement("div");
+    posterTitle.className="poster-title";
+    posterTitle.textContent=movie.title;
+
+    const posterSmall=document.createElement("div");
+    posterSmall.className="poster-small";
+    posterSmall.textContent="ALB345 MOVIE";
+
+    poster.appendChild(posterTitle);
+    poster.appendChild(posterSmall);
+    poster.insertAdjacentHTML("afterbegin",badgeFor(movie));
+
+    const info=document.createElement("div");
+    info.className="movie-info";
+
+    const title=document.createElement("h3");
+    title.textContent=movie.title;
+
+    const meta=document.createElement("div");
+    meta.className="movie-meta";
+    meta.textContent=movie.genre+" • "+movie.year+" • "+movie.duration;
+
+    const desc=document.createElement("div");
+    desc.className="movie-desc";
+    desc.textContent=movie.description||"Informasi film.";
+
+    const btn=document.createElement("button");
+    btn.className="card-btn";
+    btn.textContent=buttonFor(movie);
+    btn.addEventListener("click",()=>openMovie(movie));
+
+    info.append(title,meta,desc,btn);
+    card.append(poster,info);
+    grid.appendChild(card);
+  });
+}
+
+function openMovie(movie){
+  modal.classList.add("show");
+  modalTitle.textContent=movie.title;
+  playerFrame.innerHTML="";
+
+  if(movie.type==="full" && movie.embed){
+    const iframe=document.createElement("iframe");
+    iframe.src=movie.embed;
+    iframe.allow="autoplay; fullscreen; picture-in-picture";
+    iframe.allowFullscreen=true;
+    iframe.title=movie.title;
+    playerFrame.appendChild(iframe);
+    modalFoot.textContent="Tontonan dari sumber yang telah diverifikasi. Periksa ketentuan sumber.";
+    return;
+  }
+
+  if(movie.type==="trailer" && movie.trailerId){
+    const iframe=document.createElement("iframe");
+    iframe.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(movie.trailerId);
+    iframe.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen=true;
+    iframe.title="Trailer "+movie.title;
+    playerFrame.appendChild(iframe);
+    modalFoot.textContent="Trailer dari YouTube. Pastikan video berasal dari kanal resmi pemegang hak.";
+    return;
+  }
+
+  const message=document.createElement("div");
+  message.className="player-message";
+
+  const heading=document.createElement("strong");
+  const paragraph=document.createElement("p");
+
+  if(movie.type==="check"){
+    heading.textContent="Sumber tontonan perlu diverifikasi";
+    paragraph.textContent=movie.note || "Kami belum mengaktifkan pemutaran untuk judul ini karena izin dan sumber videonya belum dipastikan. Kami ingin menjaga ALB345 MOVIE tetap menghormati hak cipta.";
+  }else{
+    heading.textContent="Trailer belum tersedia";
+    paragraph.textContent=movie.note || "Trailer resmi untuk film ini belum ditambahkan. Silakan kembali lagi nanti.";
+  }
+
+  message.append(heading,paragraph);
+
+  if(movie.officialUrl){
+    const link=document.createElement("a");
+    link.href=movie.officialUrl;
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    link.className="btn btn-primary";
+    link.textContent="Buka Sumber Resmi";
+    message.appendChild(link);
+  }
+
+  playerFrame.appendChild(message);
+  modalFoot.textContent="ALB345 MOVIE hanya menampilkan tontonan dari sumber yang sah.";
+}
+
+function closeMovie(){
+  modal.classList.remove("show");
+  playerFrame.innerHTML="";
+}
+
+document.getElementById("closeModal").addEventListener("click",closeMovie);
+
+modal.addEventListener("click",event=>{
+  if(event.target===modal) closeMovie();
 });
 
 document.addEventListener("keydown",event=>{
- if(event.key==="Escape")closePlayer();
+  if(event.key==="Escape") closeMovie();
 });
+
+searchInput.addEventListener("input",renderMovies);
+
+filterButtons.forEach(button=>{
+  button.addEventListener("click",()=>{
+    filterButtons.forEach(item=>item.classList.remove("active"));
+    button.classList.add("active");
+    activeFilter=button.dataset.filter;
+    renderMovies();
+  });
+});
+
+document.getElementById("menuBtn").addEventListener("click",()=>{
+  document.getElementById("navLinks").classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    document.getElementById("navLinks").classList.remove("open");
+  });
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
 
 renderMovies();
 </script>
+
 </body>
 </html>
