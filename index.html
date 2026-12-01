@@ -18,9 +18,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{
  font-family:system-ui,Arial,sans-serif;
- background:var(--bg);
- color:#f4f8f5;
- line-height:1.5;
+ background:var(--bg);color:#f4f8f5;line-height:1.5;
 }
 a{text-decoration:none;color:inherit}
 button,input{font:inherit}
@@ -54,21 +52,20 @@ main{max-width:1180px;margin:auto;padding:0 20px 60px}
 .hero{
  margin:28px 0 30px;min-height:350px;
  border:1px solid #244433;border-radius:24px;
- overflow:hidden;position:relative;
+ overflow:hidden;
  background:
  radial-gradient(circle at 80% 25%,#145d3c 0,#102c20 25%,transparent 54%),
  linear-gradient(115deg,#101a14,#07100c 65%);
  display:flex;align-items:center;
 }
-.hero-content{padding:45px;max-width:670px;position:relative;z-index:1}
+.hero-content{padding:45px;max-width:670px}
 .eyebrow{
  color:var(--green);font-size:12px;
  font-weight:800;letter-spacing:3px;
 }
 .hero h1{
  font-size:clamp(36px,6vw,62px);
- line-height:1.05;margin:14px 0;
- letter-spacing:-2px;
+ line-height:1.05;margin:14px 0;letter-spacing:-2px;
 }
 .hero h1 span{color:var(--green)}
 .hero p{color:#b7c5bc;max-width:490px}
@@ -78,10 +75,7 @@ main{max-width:1180px;margin:auto;padding:0 20px 60px}
  font-size:14px;cursor:pointer;border:0;
 }
 .btn-primary{background:var(--green);color:#031109}
-.btn-ghost{
- background:#142119;color:white;
- border:1px solid var(--line);
-}
+.btn-ghost{background:#142119;color:white;border:1px solid var(--line)}
 .hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
 .notice{
  margin:0 0 30px;padding:14px 17px;
@@ -109,26 +103,17 @@ main{max-width:1180px;margin:auto;padding:0 20px 60px}
 .card:hover{transform:translateY(-4px);border-color:#26764c}
 .poster{
  aspect-ratio:2/3;position:relative;
- display:flex;align-items:center;justify-content:center;
- overflow:hidden;
- background:linear-gradient(145deg,#254b35,#08120c);
+ overflow:hidden;background:#101814;
 }
-.poster:before{
- content:"";position:absolute;width:75%;height:75%;
- border:1px solid rgba(28,211,127,.3);
- border-radius:50%;
- box-shadow:0 0 45px rgba(19,200,121,.2);
-}
-.poster .symbol{position:relative;font-size:65px;color:#4be49a}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
 .tag{
  position:absolute;top:12px;left:12px;
  background:var(--green);color:#04130b;
- font-size:10px;font-weight:850;padding:4px 8px;
- border-radius:5px;
+ font-size:10px;font-weight:850;padding:4px 8px;border-radius:5px;
 }
 .card-info{padding:14px}
 .card-info h3{font-size:16px;margin-bottom:5px}
-.card-info p{font-size:12px;color:var(--muted)}
+.card-info p{font-size:12px;color:var(--muted);margin-top:3px}
 .card-info button{
  margin-top:13px;width:100%;padding:10px;
  background:#17251c;color:#dff9e9;
@@ -156,8 +141,7 @@ footer b{color:var(--green)}
 .modal.show{display:flex}
 .player-box{
  width:100%;max-width:950px;background:#101814;
- border:1px solid #31543e;border-radius:15px;
- padding:15px;
+ border:1px solid #31543e;border-radius:15px;padding:15px;
 }
 .player-top{
  display:flex;justify-content:space-between;
@@ -168,22 +152,16 @@ footer b{color:var(--green)}
  background:#26372d;color:white;border:0;
  border-radius:8px;padding:8px 13px;cursor:pointer;
 }
-.video{
- width:100%;aspect-ratio:16/9;background:#000;
-}
+.video{width:100%;aspect-ratio:16/9;background:#000}
 .video iframe{width:100%;height:100%;border:0}
 .credits{font-size:12px;color:#aebdb3;margin-top:13px}
 .credits a{color:var(--green);text-decoration:underline}
-@media(max-width:850px){
- .grid{grid-template-columns:repeat(3,1fr)}
- nav{gap:12px}
-}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:650px){
  .nav{padding:12px 15px;gap:12px}
  .brand{font-size:20px}
  nav{display:none}
  .search{min-width:0;width:42px;margin-left:auto}
- .search input{width:100%}
  .hero{min-height:330px}
  .hero-content{padding:27px 22px}
  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -194,7 +172,6 @@ footer b{color:var(--green)}
 </head>
 
 <body>
-
 <header>
  <div class="nav">
   <a class="brand" href="#"><b>ALB</b>345<small>M O V I E</small></a>
@@ -211,7 +188,6 @@ footer b{color:var(--green)}
 </header>
 
 <main id="beranda">
-
  <section class="hero">
   <div class="hero-content">
    <div class="eyebrow">YOUR CINEMA, YOUR EXPERIENCE</div>
@@ -229,7 +205,7 @@ footer b{color:var(--green)}
  </section>
 
  <div class="notice">
-  <strong>Selamat datang!</strong>
+  <strong>Info koleksi:</strong>
   ALB345 MOVIE mengutamakan film yang tersedia
   secara gratis dengan izin penayangan yang jelas.
  </div>
@@ -268,7 +244,6 @@ footer b{color:var(--green)}
    dari ponsel maupun komputer.
   </p>
  </section>
-
 </main>
 
 <footer>
@@ -289,6 +264,7 @@ footer b{color:var(--green)}
     src=""
     title="Pemutar film ALB345 MOVIE"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen>
    </iframe>
   </div>
@@ -304,9 +280,9 @@ const movies = [
   duration:"82 menit",
   category:["Animasi","Komedi"],
   description:"Film animasi musikal berdasarkan kisah Ramayana.",
-  symbol:"✦",
+  poster:"https://img.youtube.com/vi/RzTg7YXuy34/hqdefault.jpg",
   video:"RzTg7YXuy34",
-  credit:'Film karya Nina Paley. Didedikasikan sebagai CC0. <a href="https://www.sitasingstheblues.com/" target="_blank" rel="noopener">Situs resmi dan informasi lisensi</a>.'
+  credit:'Film karya Nina Paley. Informasi lisensi dan sumber resmi: <a href="https://www.sitasingstheblues.com/" target="_blank" rel="noopener">Situs resmi film</a>.'
  }
 ];
 
@@ -333,37 +309,37 @@ function renderMovies(){
   grid.innerHTML=`
    <div class="empty">
     <strong>Film belum ditemukan</strong>
-    Film untuk kategori atau pencarian ini
-    sedang disiapkan.
+    Film untuk kategori atau pencarian ini sedang disiapkan.
    </div>`;
   return;
  }
 
- grid.innerHTML=filtered.map((movie,index)=>`
+ grid.innerHTML=filtered.map(movie=>`
   <article class="card">
    <div class="poster">
     <span class="tag">GRATIS</span>
-    <span class="symbol">${movie.symbol}</span>
+    <img src="${movie.poster}" alt="Poster ${movie.title}"
+     onerror="this.style.display='none'">
    </div>
    <div class="card-info">
     <h3>${movie.title}</h3>
     <p>${movie.year} · ${movie.duration}</p>
     <p>${movie.category.join(" · ")}</p>
     <p>${movie.description}</p>
-    <button onclick="openPlayer(${movies.indexOf(movie)})">
-     ▶ Tonton Film
-    </button>
+    <button onclick="openPlayer()">▶ Tonton Film</button>
    </div>
   </article>
  `).join("");
 }
 
-function openPlayer(index){
- const movie=movies[index];
+function openPlayer(){
+ const movie=movies[0];
  document.getElementById("playerTitle").textContent=movie.title;
  document.getElementById("playerCredits").innerHTML=movie.credit;
+
  document.getElementById("videoFrame").src=
-  "https://www.youtube-nocookie.com/embed/"+movie.video+"?autoplay=1&rel=0";
+  "https://www.youtube.com/embed/"+movie.video+"?autoplay=1&rel=0";
+
  document.getElementById("playerModal").classList.add("show");
  document.body.style.overflow="hidden";
 }
@@ -393,6 +369,5 @@ document.getElementById("playerModal").addEventListener("click",event=>{
 
 renderMovies();
 </script>
-
 </body>
 </html>
