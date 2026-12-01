@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07110d">
 <title>ALB345 MOVIE — Your Cinema, Your Experience</title>
-<meta name="description" content="ALB345 MOVIE - Jelajahi film pilihan dari berbagai genre.">
+<meta name="description" content="ALB345 MOVIE - Portal film Indonesia dan dunia.">
 
 <style>
 :root{
@@ -24,7 +24,7 @@ a{text-decoration:none;color:inherit}
 button,input{font:inherit}
 header{
  position:sticky;top:0;z-index:20;
- background:rgba(7,11,9,.96);
+ background:rgba(7,11,9,.97);
  border-bottom:1px solid #1b2a21;
 }
 .nav{
@@ -134,7 +134,7 @@ footer{
 footer b{color:var(--green)}
 .modal{
  display:none;position:fixed;inset:0;
- background:rgba(0,0,0,.94);z-index:50;
+ background:rgba(0,0,0,.96);z-index:50;
  align-items:center;justify-content:center;padding:15px;
  overflow-y:auto;
 }
@@ -156,12 +156,19 @@ footer b{color:var(--green)}
 .video iframe{width:100%;height:100%;border:0}
 .credits{font-size:12px;color:#aebdb3;margin-top:13px}
 .credits a{color:var(--green);text-decoration:underline}
+.source-link{
+ display:inline-block;margin-top:12px;
+ background:#17251c;padding:9px 13px;
+ border-radius:8px;color:var(--green);
+ font-size:13px;
+}
 @media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:650px){
  .nav{padding:12px 15px;gap:12px}
  .brand{font-size:20px}
  nav{display:none}
  .search{min-width:0;width:42px;margin-left:auto}
+ .search:focus-within{width:150px}
  .hero{min-height:330px}
  .hero-content{padding:27px 22px}
  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -194,8 +201,8 @@ footer b{color:var(--green)}
    <h1>Temukan cerita.<br><span>Nikmati film.</span></h1>
    <p>
     Selamat datang di ALB345 MOVIE.
-    Jelajahi berbagai pilihan film dan nikmati
-    pengalaman menonton dari satu tempat.
+    Jelajahi koleksi film Indonesia dan dunia
+    dari berbagai genre.
    </p>
    <div class="hero-actions">
     <a class="btn btn-primary" href="#koleksi">Jelajahi Film →</a>
@@ -205,27 +212,28 @@ footer b{color:var(--green)}
  </section>
 
  <div class="notice">
-  <strong>Info koleksi:</strong>
-  ALB345 MOVIE mengutamakan film yang tersedia
-  secara gratis dengan izin penayangan yang jelas.
+  <strong>ALB345 MOVIE:</strong>
+  Film diputar melalui sumber resmi pemilik atau kanal penerbit.
+  Ketersediaan pemutaran mengikuti pengaturan sumber video.
  </div>
 
  <section id="koleksi">
   <div class="section-head">
-   <h2>Koleksi Pilihan</h2>
-   <p>Temukan film favoritmu di ALB345 MOVIE</p>
+   <h2>Koleksi Film</h2>
+   <p id="movieCount">Jelajahi film Indonesia dan mancanegara</p>
   </div>
 
   <div class="pills" id="kategori">
    <button class="pill active" data-cat="Semua">Semua</button>
-   <button class="pill" data-cat="Animasi">Animasi</button>
-   <button class="pill" data-cat="Drama">Drama</button>
+   <button class="pill" data-cat="Indonesia">Indonesia</button>
+   <button class="pill" data-cat="Luar Negeri">Luar Negeri</button>
    <button class="pill" data-cat="Aksi">Aksi</button>
+   <button class="pill" data-cat="Drama">Drama</button>
+   <button class="pill" data-cat="Perang">Perang</button>
    <button class="pill" data-cat="Horor">Horor</button>
    <button class="pill" data-cat="Komedi">Komedi</button>
-   <button class="pill" data-cat="Dokumenter">Dokumenter</button>
+   <button class="pill" data-cat="Animasi">Animasi</button>
    <button class="pill" data-cat="Romantis">Romantis</button>
-   <button class="pill" data-cat="Thriller">Thriller</button>
   </div>
 
   <div class="grid" id="movieGrid"></div>
@@ -237,11 +245,10 @@ footer b{color:var(--green)}
    <p>Identitas baru, pengalaman menonton yang nyaman.</p>
   </div>
   <p>
-   ALB345 MOVIE adalah portal film yang dibangun
-   untuk menjelajahi dan menonton film pilihan.
-   Kami mengutamakan sumber tontonan yang sah,
-   informasi yang jelas, dan akses yang mudah
-   dari ponsel maupun komputer.
+   ALB345 MOVIE adalah portal untuk menjelajahi film Indonesia
+   dan mancanegara. Kami mengutamakan sumber tontonan yang sah,
+   informasi yang jelas, dan akses yang mudah dari ponsel
+   maupun komputer.
   </p>
  </section>
 </main>
@@ -269,20 +276,93 @@ footer b{color:var(--green)}
    </iframe>
   </div>
   <div class="credits" id="playerCredits"></div>
+  <a class="source-link" id="sourceLink" href="#" target="_blank" rel="noopener">
+   Buka sumber resmi di YouTube ↗
+  </a>
  </div>
 </div>
 
 <script>
 const movies = [
  {
+  title:"Pasukan Berani Mati",
+  year:"1984",
+  duration:"2 jam 5 menit",
+  country:"Indonesia",
+  category:["Indonesia","Aksi","Perang"],
+  description:"Kisah perjuangan pasukan gerilya pada masa revolusi.",
+  video:"MZFBXTJpjw4",
+  credit:"Film klasik Indonesia dari kanal resmi Rapi Films."
+ },
+ {
+  title:"Si Buta vs Jaka Sembung",
+  year:"1983",
+  duration:"1 jam 27 menit",
+  country:"Indonesia",
+  category:["Indonesia","Aksi"],
+  description:"Pertarungan dua pendekar legendaris dalam kisah laga klasik.",
+  video:"XLoTnpIw7pU",
+  credit:"Film klasik Indonesia dari kanal resmi Rapi Films."
+ },
+ {
+  title:"Anak-Anak Tak Beribu",
+  year:"1981",
+  duration:"Film panjang",
+  country:"Indonesia",
+  category:["Indonesia","Drama"],
+  description:"Kisah tiga bersaudara yang berjuang menghadapi kehilangan dan kehidupan.",
+  video:"jG1k7yBxZOo",
+  credit:"Film drama klasik versi remaster dari kanal resmi Rapi Films."
+ },
+ {
   title:"Sita Sings the Blues",
   year:"2008",
   duration:"82 menit",
-  category:["Animasi","Komedi"],
-  description:"Film animasi musikal berdasarkan kisah Ramayana.",
-  poster:"https://img.youtube.com/vi/RzTg7YXuy34/hqdefault.jpg",
+  country:"Luar Negeri",
+  category:["Luar Negeri","Animasi","Komedi"],
+  description:"Film animasi musikal yang terinspirasi dari kisah Ramayana.",
   video:"RzTg7YXuy34",
-  credit:'Film karya Nina Paley. Informasi lisensi dan sumber resmi: <a href="https://www.sitasingstheblues.com/" target="_blank" rel="noopener">Situs resmi film</a>.'
+  credit:"Film karya Nina Paley. Lisensi dan informasi distribusi tersedia di situs resmi."
+ },
+ {
+  title:"Moscow Does Not Believe in Tears",
+  year:"1979",
+  duration:"Film panjang",
+  country:"Luar Negeri",
+  category:["Luar Negeri","Drama","Romantis"],
+  description:"Kisah tiga perempuan muda yang mencari cinta, kebahagiaan, dan kehidupan di Moskow.",
+  video:"NTWA_7-ld_U",
+  credit:"Film dari kanal resmi Mosfilm."
+ },
+ {
+  title:"Courier",
+  year:"1986",
+  duration:"Film panjang",
+  country:"Luar Negeri",
+  category:["Luar Negeri","Drama","Komedi","Romantis"],
+  description:"Kisah seorang lulusan sekolah yang bekerja sebagai kurir dan menghadapi perubahan hidup.",
+  video:"HZslzk4GEPI",
+  credit:"Film dari kanal resmi Mosfilm."
+ },
+ {
+  title:"Afonya",
+  year:"1975",
+  duration:"Film panjang",
+  country:"Luar Negeri",
+  category:["Luar Negeri","Komedi","Drama"],
+  description:"Komedi tentang seorang tukang ledeng yang perlu menemukan kembali arah hidupnya.",
+  video:"IszoiMr-nBs",
+  credit:"Film dari kanal resmi Mosfilm."
+ },
+ {
+  title:"White Tiger",
+  year:"2012",
+  duration:"Film panjang",
+  country:"Luar Negeri",
+  category:["Luar Negeri","Aksi","Perang"],
+  description:"Kisah misterius tentang tank Jerman yang muncul dan menghilang di medan perang.",
+  video:"soRIjIJAUfA",
+  credit:"Film perang fantasi dari kanal resmi Mosfilm."
  }
 ];
 
@@ -294,10 +374,15 @@ function renderMovies(){
  const q=searchInput.value.toLowerCase().trim();
 
  const filtered=movies.filter(movie=>{
-  const matchesSearch=
-   movie.title.toLowerCase().includes(q) ||
-   movie.category.join(" ").toLowerCase().includes(q);
+  const text=[
+   movie.title,
+   movie.year,
+   movie.country,
+   movie.description,
+   movie.category.join(" ")
+  ].join(" ").toLowerCase();
 
+  const matchesSearch=text.includes(q);
   const matchesCategory=
    activeCategory==="Semua" ||
    movie.category.includes(activeCategory);
@@ -305,37 +390,50 @@ function renderMovies(){
   return matchesSearch && matchesCategory;
  });
 
+ document.getElementById("movieCount").textContent=
+  filtered.length+" film ditemukan";
+
  if(filtered.length===0){
   grid.innerHTML=`
    <div class="empty">
     <strong>Film belum ditemukan</strong>
-    Film untuk kategori atau pencarian ini sedang disiapkan.
+    Coba kata pencarian atau kategori lainnya.
    </div>`;
   return;
  }
 
- grid.innerHTML=filtered.map(movie=>`
-  <article class="card">
-   <div class="poster">
-    <span class="tag">GRATIS</span>
-    <img src="${movie.poster}" alt="Poster ${movie.title}"
-     onerror="this.style.display='none'">
-   </div>
-   <div class="card-info">
-    <h3>${movie.title}</h3>
-    <p>${movie.year} · ${movie.duration}</p>
-    <p>${movie.category.join(" · ")}</p>
-    <p>${movie.description}</p>
-    <button onclick="openPlayer()">▶ Tonton Film</button>
-   </div>
-  </article>
- `).join("");
+ grid.innerHTML=filtered.map(movie=>{
+  const index=movies.indexOf(movie);
+  return `
+   <article class="card">
+    <div class="poster">
+     <span class="tag">${movie.country.toUpperCase()}</span>
+     <img
+      src="https://img.youtube.com/vi/${movie.video}/hqdefault.jpg"
+      alt="Poster ${movie.title}"
+      loading="lazy"
+      onerror="this.src='https://placehold.co/400x600/101814/13c879?text=ALB345+MOVIE'">
+    </div>
+    <div class="card-info">
+     <h3>${movie.title}</h3>
+     <p>${movie.year} · ${movie.duration}</p>
+     <p>${movie.category.filter(c=>c!=="Indonesia"&&c!=="Luar Negeri").join(" · ")}</p>
+     <p>${movie.description}</p>
+     <button onclick="openPlayer(${index})">▶ Tonton Film</button>
+    </div>
+   </article>`;
+ }).join("");
 }
 
-function openPlayer(){
- const movie=movies[0];
+function openPlayer(index){
+ const movie=movies[index];
+ if(!movie)return;
+
  document.getElementById("playerTitle").textContent=movie.title;
- document.getElementById("playerCredits").innerHTML=movie.credit;
+ document.getElementById("playerCredits").textContent=movie.credit;
+
+ document.getElementById("sourceLink").href=
+  "https://www.youtube.com/watch?v="+movie.video;
 
  document.getElementById("videoFrame").src=
   "https://www.youtube.com/embed/"+movie.video+"?autoplay=1&rel=0";
@@ -364,7 +462,11 @@ document.querySelectorAll(".pill").forEach(button=>{
 });
 
 document.getElementById("playerModal").addEventListener("click",event=>{
- if(event.target.id==="playerModal") closePlayer();
+ if(event.target.id==="playerModal")closePlayer();
+});
+
+document.addEventListener("keydown",event=>{
+ if(event.key==="Escape")closePlayer();
 });
 
 renderMovies();
