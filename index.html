@@ -2,214 +2,111 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a7a42">
-<title>KRAKK NGANJUK - Portal Informasi Warga</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07110d">
+<title>ALB345 MOVIE — Temukan Cerita Favoritmu</title>
+<meta name="description" content="ALB345 MOVIE — ruang menonton film pilihan dengan koleksi legal dan gratis.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:system-ui,Arial,sans-serif;background:#f4f7f6;color:#222;line-height:1.6;padding-bottom:80px}
-a{text-decoration:none;color:inherit}
-header{background:#0a7a42;color:#fff;padding:12px;text-align:center}
-header h1{font-size:1.25rem}header p{font-size:.75rem;opacity:.9}
-.hero{background:linear-gradient(135deg,#0a7a42,#064e2a);color:#fff;padding:30px 20px;text-align:center}
-.hero h2{font-size:1.6rem}.hero p{font-size:.85rem;opacity:.95;margin:8px auto 14px;max-width:500px}
-.search-box{background:#fff;border-radius:30px;padding:6px 16px;display:flex;gap:10px;max-width:400px;margin:0 auto}
-.search-box input{border:none;outline:none;flex:1;padding:10px 0}
-.wrap{max-width:640px;margin:0 auto;padding:0 16px}
-.box-menu{background:#fff;border-radius:16px;padding:16px;margin-top:16px}
-.box-menu h3{color:#0a7a42;margin-bottom:12px}
-.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 8px}
-.menu-item{display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer}
-.menu-item .icon-box{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem}
-.menu-item b{font-size:.7rem}
-.ic-green{background:#e8f5ee}.ic-orange{background:#fff3e0}.ic-blue{background:#e3f2fd}.ic-purple{background:#f3e5f5}.ic-red{background:#ffebee}
-.ads-container{margin:16px 0}.ad-banner{display:block;background:linear-gradient(135deg,#ff8c00,#ff3b30);color:#fff;padding:16px;border-radius:12px;text-align:center}.ad-banner.blue{background:linear-gradient(135deg,#1a73e8,#0d47a1)}.ad-label{text-align:center;font-size:.6rem;color:#aaa;margin-top:4px}
-.ad-infeed{margin:12px 0}
-.box-white{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px}
-.box-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.box-header h3{color:#0a7a42}.btn-lihat{font-size:.7rem;color:#0a7a42;border:1px solid #0a7a42;padding:4px 10px;border-radius:20px}
-.sorotan{position:relative;border-radius:12px;overflow:hidden;margin-bottom:12px;display:block;background:#eee}.sorotan img{width:100%;height:190px;object-fit:cover;display:block}.sorotan .teks{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent);color:#fff;padding:28px 14px 14px}.sorotan .teks h4{font-size:1rem;line-height:1.4}
-.list-berita{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center}.list-berita img{width:70px;height:70px;object-fit:cover;border-radius:8px;flex-shrink:0;background:#eee}.list-berita h4{font-size:.85rem;line-height:1.4;color:#333}.list-berita span{font-size:.65rem;color:#0a7a42;font-weight:bold;display:block;margin-bottom:4px}
-.btn-more{width:100%;padding:12px;border:1px solid #0a7a42;color:#0a7a42;background:#fff;border-radius:10px;margin-top:10px;font-weight:bold;cursor:pointer}
-.disclaimer{background:#fff8e1;border-left:4px solid #ff8c00;padding:12px;font-size:.75rem;margin:16px 0;border-radius:8px}
-footer{background:#064e2a;color:#fff;text-align:center;padding:20px;font-size:.75rem}
-.sticky-ad{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#fff;box-shadow:0 -2px 12px rgba(0,0,0,.15);padding:6px 10px 10px;text-align:center}
-.sticky-ad a{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:12px;border-radius:10px;font-size:.9rem;font-weight:700}
-.sticky-close{position:absolute;top:-10px;right:10px;width:24px;height:24px;background:#000;color:#fff;border-radius:50%;font-size:14px;line-height:24px;cursor:pointer;border:none}
-@media(min-width:641px){.sticky-ad{max-width:640px;margin:0 auto;border-radius:12px 12px 0 0}}
-.overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:1000;display:none;align-items:center;justify-content:center;padding:16px}
-.overlay.show{display:flex}
-.pengantara{background:#fff;width:100%;max-width:400px;border-radius:16px;padding:20px;text-align:center}
-.pengantara h3{color:#0a7a42;margin-bottom:6px}
-.pengantara p{font-size:.85rem;color:#555;margin-bottom:14px}
-.btn-ad{display:block;background:linear-gradient(135deg,#1a73e8,#0d47a1);color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
-.btn-go{display:block;background:#0a7a42;color:#fff;padding:14px;border-radius:10px;font-weight:700;margin-bottom:10px}
-.btn-back{display:block;background:#eee;color:#333;padding:12px;border-radius:10px;font-weight:600;border:none;width:100%;cursor:pointer}
-
-/* Berita otomatis */
-.krakk-news-card{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed #eee;align-items:center;text-decoration:none;color:inherit}
-.krakk-news-card img{width:70px;height:70px;object-fit:cover;border-radius:8px;flex-shrink:0;background:#eee}
-.krakk-news-info{min-width:0}
-.krakk-news-title{font-size:.85rem;line-height:1.4;color:#333;font-weight:700}
-.krakk-news-summary{font-size:.72rem;color:#666;margin-top:4px;line-height:1.4}
-.krakk-news-meta{font-size:.65rem;color:#0a7a42;font-weight:bold;margin-bottom:4px}
-.krakk-news-empty{padding:15px 0;color:#777;font-size:13px}
+:root{--bg:#070b09;--panel:#101814;--panel2:#16221b;--green:#13c879;--green2:#087c4b;--text:#f4f8f5;--muted:#9aa9a0;--line:#26372d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,9,.94);backdrop-filter:blur(14px);border-bottom:1px solid #1b2a21}
+.nav{max-width:1180px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:24px}
+.brand{font-size:24px;font-weight:950;letter-spacing:-1.2px;white-space:nowrap}
+.brand b{color:var(--green)}
+.brand small{display:block;font-size:9px;letter-spacing:5px;color:#a8b7ad;margin-top:-5px}
+nav{display:flex;gap:20px;color:#c4d0c8;font-size:14px}
+nav a:hover{color:var(--green)}
+.search{margin-left:auto;display:flex;align-items:center;background:#121c16;border:1px solid var(--line);border-radius:999px;padding:8px 13px;min-width:220px}
+.search span{color:var(--green);margin-right:8px}
+.search input{width:100%;background:transparent;border:0;outline:0;color:white}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:24px}
+main{max-width:1180px;margin:auto;padding:0 20px 60px}
+.hero{margin:28px 0 42px;min-height:370px;border:1px solid #244433;border-radius:24px;overflow:hidden;position:relative;background:radial-gradient(circle at 78% 25%,#145d3c 0,#102c20 25%,transparent 54%),linear-gradient(115deg,#101a14,#07100c 65%);display:flex;align-items:center}
+.hero:after{content:"";position:absolute;right:7%;top:12%;width:270px;height:270px;border:1px solid rgba(35,220,133,.25);border-radius:50%;box-shadow:0 0 0 35px rgba(35,220,133,.035),0 0 0 70px rgba(35,220,133,.025)}
+.hero-content{position:relative;z-index:1;padding:48px;max-width:650px}
+.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.03;margin:13px 0 16px;letter-spacing:-2px}
+.hero h1 span{color:var(--green)}
+.hero p{color:#b7c5bc;max-width:490px}
+.hero-actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:999px;font-weight:750;font-size:14px;border:1px solid var(--line);cursor:pointer}
+.btn-primary{background:var(--green);color:#031109;border-color:var(--green)}
+.btn-ghost{background:#142119;color:white}
+.notice{margin:0 0 34px;padding:14px 17px;border:1px solid #31543e;border-radius:14px;background:#0d1912;color:#c7d7cd;font-size:13px}
+.notice strong{color:var(--green)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 17px}
+.section-head h2{font-size:23px;letter-spacing:-.5px}
+.section-head p{font-size:13px;color:var(--muted)}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:#101814;color:#c4d0c8;font-size:13px;cursor:pointer}
+.pill.active,.pill:hover{background:var(--green);border-color:var(--green);color:#04120a}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.card{background:var(--panel);border:1px solid #1d2c23;border-radius:16px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#26764c}
+.poster{aspect-ratio:2/3;background:linear-gradient(145deg,#1c3427,#0a110d);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.poster:before{content:"";position:absolute;width:72%;height:72%;border:1px solid rgba(28,211,127,.2);border-radius:50%;box-shadow:0 0 45px rgba(19,200,121,.13)}
+.poster .symbol{position:relative;font-size:48px;color:rgba(30,220,135,.8)}
+.poster .tag{position:absolute;top:12px;left:12px;background:#0cbd70;color:#04130b;font-size:10px;font-weight:850;padding:4px 8px;border-radius:5px}
+.card-info{padding:13px}
+.card-info h3{font-size:15px;margin-bottom:4px}
+.card-info p{font-size:12px;color:var(--muted)}
+.card-info button{margin-top:12px;width:100%;background:#17251c;color:#dff9e9;border:1px solid #2b4936;border-radius:9px;padding:8px;font-size:12px;font-weight:700}
+.empty{grid-column:1/-1;padding:35px 20px;text-align:center;border:1px dashed #34513e;border-radius:16px;color:#b6c5bb}
+.empty strong{display:block;color:white;font-size:18px;margin-bottom:6px}
+footer{border-top:1px solid #1b2a21;padding:25px 20px;color:var(--muted);font-size:12px;text-align:center}
+footer b{color:var(--green)}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:50;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-box{max-width:480px;width:100%;background:#111b15;border:1px solid #31543e;border-radius:18px;padding:24px}
+.modal-box h2{margin-bottom:9px}
+.modal-box p{color:#b8c8bd;font-size:14px}
+.modal-box button{margin-top:18px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}nav{gap:12px}}
+@media(max-width:650px){.nav{padding:12px 15px;gap:12px}.brand{font-size:20px}nav{display:none}.menu-btn{display:block}.search{min-width:0;width:42px;padding:8px 11px}.search input{display:none}.search.open{width:100%;flex:1}.search.open input{display:block}.hero{min-height:340px}.hero-content{padding:30px 23px}.hero:after{right:-90px;top:35px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.section-head h2{font-size:20px}}
 </style>
 </head>
 <body>
-<header><h1>KRAKK NGANJUK</h1><p>Portal Informasi Warga Kabupaten Nganjuk</p></header>
-<section class="hero"><h2>Selamat Datang di Nganjuk</h2><p>Cek bansos, cari loker, jelajahi kuliner &amp; wisata.</p><div class="search-box"><span>🔍</span><input placeholder="Cari informasi..."></div></section>
-
-<div class="wrap">
-  <div class="ads-container"><a href="https://bicolink.com/EZB2dd6" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
-
-  <div class="box-menu"><h3>Layanan &amp; Informasi</h3><div class="menu-grid">
-    <a class="menu-item" data-target="bansos.html" data-nama="Bansos"><div class="icon-box ic-red">🎁</div><b>Bansos</b></a>
-    <a class="menu-item" data-target="loker.html" data-nama="Loker"><div class="icon-box ic-blue">💼</div><b>Loker</b></a>
-    <a class="menu-item" data-target="tempat-makan.html" data-nama="Kuliner"><div class="icon-box ic-orange">🍜</div><b>Kuliner</b></a>
-    <a class="menu-item" data-target="wisata.html" data-nama="Wisata"><div class="icon-box ic-green">🌴</div><b>Wisata</b></a>
-    <a class="menu-item" data-target="nomor-penting.html" data-nama="Nomor Darurat"><div class="icon-box ic-red">🚨</div><b>Darurat</b></a>
-    <a class="menu-item" data-target="jadwal.html" data-nama="Jadwal"><div class="icon-box ic-blue">🚌</div><b>Jadwal</b></a>
-    <a class="menu-item" data-target="sembako.html" data-nama="Sembako"><div class="icon-box ic-orange">🛒</div><b>Sembako</b></a>
-    <a class="menu-item" data-target="event.html" data-nama="Event"><div class="icon-box ic-purple">🎪</div><b>Event</b></a>
-  </div></div>
-
-  <div class="box-white" id="kabar-berita">
-    <div class="box-header"><h3>📰 Kabar Nganjuk</h3><a href="berita.html" class="btn-lihat">Lihat Semua</a></div>
-    <div id="kabar-list"><div class="krakk-news-empty">Memuat berita terbaru...</div></div>
-    <div class="ad-infeed"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
-    <div class="ad-infeed"><a href="https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3" target="_blank" rel="sponsored nofollow noopener" class="ad-banner"><b>✨ Promo Spesial Hari Ini ✨</b><br><small>Klik untuk penawaran menarik!</small></a><div class="ad-label">Iklan Sponsor</div></div>
-    <a href="berita.html" class="btn-more" style="display:block;text-align:center">↓ Lihat Berita Lainnya</a>
+<header>
+  <div class="nav">
+    <a class="brand" href="#"><b>ALB</b>345<small>M O V I E</small></a>
+    <nav><a href="#beranda">Beranda</a><a href="#koleksi">Koleksi</a><a href="#kategori">Kategori</a></nav>
+    <label class="search" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari judul film..."></label>
+    <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('searchBox').classList.toggle('open')">☰</button>
   </div>
-
-  <div class="box-white"><div class="box-header"><h3>🎪 Event Mendatang</h3><a href="event.html" class="btn-lihat">Agenda</a></div>
-    <a href="#" class="sorotan"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&amp;q=70" loading="lazy"><div class="teks"><span>Hari Ini • 29 Nov 2026</span><h4>TAGO Festival 2026: Denny Caknan, Mr. Jono &amp; Joni</h4></div></a>
-    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=200&amp;q=70" loading="lazy"><div><span>🎪 13 Des 2026</span><h4>RUN TOMORO Nganjuk (Fun Run 5K)</h4></div></a>
-    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=200&amp;q=70" loading="lazy"><div><span>🎪 17 Jan 2027</span><h4>SMADARUN Nganjuk 2027 (Lari 5K)</h4></div></a>
-    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=200&amp;q=70" loading="lazy"><div><span>🎪 7 Des 2026</span><h4>Make Up Competition (Nganjuk Manturias)</h4></div></a>
-    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200&amp;q=70" loading="lazy"><div><span>🎪 16 Jan 2027</span><h4>BRAINFL46RE 2026 (Olimpiade SMP/MTs)</h4></div></a>
-    <a href="#" class="list-berita"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=200&amp;q=70" loading="lazy"><div><span>🎪 18-19 Mar 2027</span><h4>Festive.Festival 2027 (Konser Rock &amp; Indie)</h4></div></a>
-  </div>
-
-  <div class="ads-container"><a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener" class="ad-banner blue"><b>🎬 Tonton Film Terbaru</b><br><small>Ribuan film dan serial favorit Anda</small></a><div class="ad-label">Iklan Sponsor</div></div>
-  <div class="disclaimer">⚠️ Situs ini portal independen, bukan situs resmi pemerintah. Cek bansos di cekbansos.kemensos.go.id</div>
-</div>
-
-<footer><strong>KRAKK NGANJUK</strong><p>© 2026 — Dibuat oleh warga untuk warga Nganjuk.</p><p style="margin-top:10px"><a href="tentang.html" style="color:#fff">Tentang Kami</a> | <a href="tentang.html" style="color:#fff">Privacy</a> | <a href="tentang.html" style="color:#fff">Kontak</a></p></footer>
-
-<div class="sticky-ad" id="stickyAd">
-  <button class="sticky-close" onclick="document.getElementById('stickyAd').style.display='none'">×</button>
-  <div class="ad-label">Iklan Sponsor</div>
-  <a href="https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d" target="_blank" rel="sponsored nofollow noopener">🎬 Tonton Film Terbaru - Klik Di Sini →</a>
-</div>
-
+</header>
+<main id="beranda">
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Selamat datang di dunia cerita</div>
+      <h1>Temukan cerita.<br><span>Nikmati film.</span></h1>
+      <p>ALB345 MOVIE adalah rumah untuk menjelajahi film pilihan. Temukan tontonan menarik dalam satu tempat dengan pengalaman yang sederhana dan nyaman.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#koleksi">Jelajahi Koleksi&nbsp; →</a><a class="btn btn-ghost" href="#tentang">Tentang ALB345</a></div>
+    </div>
+  </section>
+  <div class="notice"><strong>Info koleksi:</strong> ALB345 MOVIE akan menampilkan film yang memang tersedia untuk ditonton secara legal dan gratis. Katalog akan diisi setelah sumber serta izin pemutarannya dipastikan.</div>
+  <section id="koleksi">
+    <div class="section-head"><div><h2>Koleksi Pilihan</h2><p>Film pilihan ALB345 MOVIE</p></div></div>
+    <div class="pills" id="kategori">
+      <button class="pill active" data-cat="Semua">Semua</button><button class="pill" data-cat="Drama">Drama</button><button class="pill" data-cat="Aksi">Aksi</button><button class="pill" data-cat="Komedi">Komedi</button><button class="pill" data-cat="Dokumenter">Dokumenter</button><button class="pill" data-cat="Animasi">Animasi</button>
+    </div>
+    <div class="grid" id="movieGrid">
+      <div class="empty"><strong>Koleksi film sedang disiapkan</strong>Belum ada film yang ditambahkan. Kami akan mengisi halaman ini dengan film yang memiliki izin penayangan gratis.</div>
+    </div>
+  </section>
+  <section id="tentang" style="margin-top:42px">
+    <div class="section-head"><div><h2>Cerita punya tempatnya</h2><p>Identitas baru, pengalaman menonton yang nyaman.</p></div></div>
+    <p style="max-width:720px;color:#aebdb3;font-size:14px">ALB345 MOVIE dibangun sebagai situs katalog dan tontonan film pilihan. Kami mengutamakan sumber yang sah, informasi yang jelas, dan akses yang mudah dari ponsel maupun komputer.</p>
+  </section>
+</main>
+<footer><b>ALB345 MOVIE</b> · Your Cinema, Your Experience<br><span>© 2026 ALB345 MOVIE. Hak cipta film tetap milik pemegang hak masing-masing.</span></footer>
+<div class="modal" id="infoModal" role="dialog" aria-modal="true"><div class="modal-box"><h2>Film belum tersedia</h2><p>Koleksi film akan ditambahkan setelah sumber dan izin penayangannya dipastikan.</p><button class="btn btn-primary" onclick="document.getElementById('infoModal').classList.remove('show')">Mengerti</button></div></div>
 <script>
-/* Tombol Lihat Semua dan Lihat Berita Lainnya */
-document.addEventListener("DOMContentLoaded", function () {
-  const lihatSemua = document.querySelector("#kabar-berita .btn-lihat");
-  if (lihatSemua) lihatSemua.href = "berita.html";
-});
-
-/* Sistem iklan menu yang sudah digunakan KRAKK */
-(function () {
-  "use strict";
-  var linkIklan = [
-    "https://asiafilm.org/4/b755fd0ebb712735dd53ba79ab54600d",
-    "https://asiafilm.org/4/566383e967ad44b6b404b1a3362e4ce3"
-  ];
-  var kunciTujuan = "krakk_tujuan_menu";
-  var kunciGiliran = "krakk_giliran_iklan";
-
-  window.addEventListener("pageshow", function () {
-    var tujuan;
-    try {
-      tujuan = sessionStorage.getItem(kunciTujuan);
-      if (tujuan) {
-        sessionStorage.removeItem(kunciTujuan);
-        window.location.replace(tujuan);
-      }
-    } catch (error) {
-      console.error("Penyimpanan browser tidak tersedia:", error);
-    }
-  });
-
-  document.querySelectorAll(".menu-item[data-target]").forEach(function (menu) {
-    menu.addEventListener("click", function (event) {
-      event.preventDefault();
-      var tujuan = menu.getAttribute("data-target");
-      if (!tujuan) return;
-      try {
-        sessionStorage.setItem(kunciTujuan, tujuan);
-        var giliran = Number(sessionStorage.getItem(kunciGiliran) || 0);
-        var urlIklan = linkIklan[giliran % linkIklan.length];
-        sessionStorage.setItem(kunciGiliran, String(giliran + 1));
-        window.location.href = urlIklan;
-      } catch (error) {
-        window.location.href = tujuan;
-      }
-    });
-  });
-})();
-
-/* Memuat berita otomatis dari news.json */
-document.addEventListener("DOMContentLoaded", async function () {
-  const container = document.getElementById("kabar-list");
-  if (!container) return;
-
-  try {
-    const response = await fetch("./news.json?t=" + Date.now(), {
-      cache: "no-store"
-    });
-    if (!response.ok) throw new Error("File news.json tidak ditemukan");
-
-    const data = await response.json();
-    const articles = (data.items || []).filter(item => item.title && item.url);
-
-    container.innerHTML = "";
-    if (!articles.length) {
-      container.textContent = "Belum ada berita terbaru.";
-      return;
-    }
-
-    articles.slice(0, 8).forEach(function (item) {
-      const link = document.createElement("a");
-      link.className = "krakk-news-card";
-      link.href = item.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-
-      if (item.image) {
-        const img = document.createElement("img");
-        img.src = item.image;
-        img.alt = item.title;
-        img.loading = "lazy";
-        img.onerror = function () { this.remove(); };
-        link.appendChild(img);
-      }
-
-      const info = document.createElement("div");
-      info.className = "krakk-news-info";
-
-      const meta = document.createElement("div");
-      meta.className = "krakk-news-meta";
-      meta.textContent = (item.category || "Berita") + " • " + (item.source || "Media");
-
-      const title = document.createElement("div");
-      title.className = "krakk-news-title";
-      title.textContent = item.title;
-
-      const summary = document.createElement("div");
-      summary.className = "krakk-news-summary";
-      summary.textContent = item.summary || "Baca berita selengkapnya.";
-
-      info.append(meta, title, summary);
-      link.appendChild(info);
-      container.appendChild(link);
-    });
-  } catch (error) {
-    console.error("KRAKK News:", error);
-    container.textContent = "Berita belum dapat dimuat. Silakan coba lagi nanti.";
-  }
-});
+const searchInput=document.getElementById('searchInput');
+searchInput.addEventListener('input',()=>{const grid=document.getElementById('movieGrid');const q=searchInput.value.trim();if(q){grid.innerHTML='<div class="empty"><strong>Belum ada hasil</strong>Koleksi film sedang disiapkan.</div>';}else{grid.innerHTML='<div class="empty"><strong>Koleksi film sedang disiapkan</strong>Belum ada film yang ditambahkan. Kami akan mengisi halaman ini dengan film yang memiliki izin penayangan gratis.</div>';}});
+document.querySelectorAll('.pill').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.pill').forEach(x=>x.classList.remove('active'));btn.classList.add('active');}));
 </script>
 </body>
 </html>
