@@ -68,14 +68,14 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-alig
 <input class="search" id="search" type="search" placeholder="⌕ Cari judul film, genre, atau tahun...">
 <div class="filters">
 <button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="available">Tersedia</button><button class="filter" data-filter="soon">Segera Hadir</button><button class="filter" data-filter="info">Info Film</button><button class="filter" data-filter="horor">Horor</button><button class="filter" data-filter="drama">Drama</button><button class="filter" data-filter="komedi">Komedi</button><button class="filter" data-filter="romantis">Romantis</button><button class="filter" data-filter="klasik">Klasik</button><button class="filter" data-filter="aksi">Aksi</button><button class="filter" data-filter="long">Durasi ≥ 1 Jam</button><button class="filter" data-filter="trailer">Ada Trailer</button>
-</div><div class="grid" id="grid"></div></section>
+</div><p id="dbStatus" style="margin:0 0 14px;color:#9caaa1;font-size:13px">Memuat katalog ALB345 MOVIE...</p><div class="grid" id="grid"></div></section>
 <section class="section" id="tentang"><div class="about"><h2>Tentang <span class="green-text">ALB345 MOVIE</span></h2><p>ALB345 MOVIE hadir sebagai portal hiburan digital untuk menjelajahi informasi film, koleksi klasik, dan tontonan dari sumber yang tersedia. Hak cipta konten tetap menjadi milik pemegang hak masing-masing.</p></div></section>
 <div class="ad"><b>IKLAN SPONSOR</b><span>Ruang kerja sama promosi ALB345 MOVIE</span></div>
 </main>
 <footer><div class="container"><b>ALB345 MOVIE</b><p>Your Cinema, Your Experience.</p><p>© <span id="year"></span> ALB345 MOVIE</p></div></footer>
 <div class="modal" id="modal"><div class="modal-box"><div class="modal-head"><b id="modalTitle">ALB345 MOVIE</b><button class="close" id="close">×</button></div><div class="player" id="player"></div><div class="foot" id="foot">Video dari sumber yang tersedia.</div></div></div>
 <script>
-const movies=[
+let movies=[
 {title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",duration:96,watchUrl:"https://www.youtube.com/watch?v=ZM-6TQeb0sQ",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",tags:["horor","klasik"],desc:"Film horor klasik karya George A. Romero. Tersedia melalui tautan tontonan pihak ketiga; status domain publik dapat berbeda menurut negara dan versi.",type:"available"},
 {title:"Charade",genre:"Thriller Romantis",year:"1963",duration:115,watchUrl:"https://www.youtube.com/watch?v=6ROvPFaUl80",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Charade_(1963_poster).jpg",tags:["romantis","klasik"],desc:"Film misteri klasik dengan unsur romantis. Tautan mengarah ke sumber tontonan eksternal; status domain publik perlu diperiksa menurut negara dan versi.",type:"available"},
 {title:"His Girl Friday",genre:"Komedi",year:"1940",duration:92,watchUrl:"https://www.youtube.com/watch?v=UzQWJNNg8DU",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/His_Girl_Friday_(1940_poster).jpg",tags:["komedi","klasik"],desc:"Komedi klasik dengan dialog cepat dan cerdas. Tautan mengarah ke sumber tontonan eksternal; status domain publik perlu diperiksa menurut negara dan versi.",type:"available"},
@@ -178,10 +178,61 @@ const movies=[
 {title:"The Circus",genre:"Komedi Bisu",year:"1928",poster:"https://upload.wikimedia.org/wikipedia/commons/0/06/The-circus-charlie-chaplin-1928-everett.jpg",tags:["komedi", "klasik"],desc:"Informasi film klasik dunia. Poster dan sumber tayang resmi sedang kami verifikasi; film belum disediakan untuk diputar di ALB345 MOVIE.",type:"info"}
 ];
 const grid=document.getElementById("grid"),search=document.getElementById("search"),modal=document.getElementById("modal"),player=document.getElementById("player");
+// KONEKSI SUPABASE ALB345 MOVIE
+// Tempel Publishable key dari Supabase pada SUPABASE_PUBLISHABLE_KEY.
+// Jangan pernah memasukkan Secret key atau password database ke file website.
+const SUPABASE_URL = "https://qvbilbkbhoruztqisdoa.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
+async function loadMoviesFromSupabase(){
+ const status=document.getElementById("dbStatus");
+ if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY==="TEMPEL_PUBLISHABLE_KEY_DI_SINI"){
+  if(status) status.textContent="Katalog lokal aktif — kunci Supabase belum dipasang.";
+  return;
+ }
+ try{
+  const response=await fetch(SUPABASE_URL+"/rest/v1/movies?select=slug,title,year,genre,duration_minutes,poster_url,synopsis,trailer_url,watch_url,availability&order=title.asc",{
+   headers:{
+    "apikey":SUPABASE_PUBLISHABLE_KEY,
+    "Authorization":"Bearer "+SUPABASE_PUBLISHABLE_KEY
+   }
+  });
+  if(!response.ok) throw new Error("HTTP "+response.status);
+  const rows=await response.json();
+  if(!Array.isArray(rows)) throw new Error("Format data tidak sesuai");
+  movies=rows.map(row=>{
+   const genre=(row.genre||"Film").toLowerCase();
+   const tags=[];
+   if(/horor|horror/.test(genre)) tags.push("horor");
+   if(/drama/.test(genre)) tags.push("drama");
+   if(/komedi|comedy/.test(genre)) tags.push("komedi");
+   if(/romantis|romance/.test(genre)) tags.push("romantis");
+   if(/klasik|classic/.test(genre)) tags.push("klasik");
+   if(/aksi|action/.test(genre)) tags.push("aksi");
+   return {
+    title:row.title||"Tanpa Judul",
+    genre:row.genre||"Film",
+    year:row.year||"",
+    duration:row.duration_minutes||0,
+    poster:row.poster_url||"",
+    desc:row.synopsis||"Informasi film sedang dilengkapi.",
+    watchUrl:row.watch_url||"",
+    trailer:row.trailer_url||"",
+    tags,
+    type:["available","soon","info"].includes(row.availability)?row.availability:"info"
+   };
+  });
+  render();
+  if(status) status.textContent="Terhubung ke database online · "+movies.length+" film.";
+ }catch(error){
+  console.error("Supabase connection:",error);
+  if(status) status.textContent="Database belum dapat dihubungi. Katalog lokal tetap ditampilkan.";
+ }
+}
+
 let filter="all";
 function render(){
  const q=search.value.toLowerCase().trim();
- const items=movies.filter(m=>(m.title+" "+m.genre+" "+m.year+" "+(m.duration||"")+" "+m.tags.join(" ")).toLowerCase().includes(q)&&(filter==="all"||(filter==="available"&&m.type==="available")||(filter==="soon"&&m.type==="soon")||(filter==="info"&&m.type==="info")||(filter==="long"&&(m.duration||0)>=60)||(filter==="trailer"&&!!m.trailer)||m.tags.includes(filter)));
+ const items=movies.filter(m=>(m.title+" "+m.genre+" "+m.year+" "+(m.duration||"")+" "+m.tags.join(" ")).toLowerCase().includes(q)&&(filter==="all"||(filter==="available"&&m.type==="available")||(filter==="soon"&&m.type==="soon")||(filter==="info"&&m.type==="info")||(filter==="long"&&(m.duration||0)>=60)||(filter==="trailer"&&!!m.trailer)||(m.tags||[]).includes(filter)));
  grid.innerHTML="";
  if(!items.length){grid.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:30px;color:#9caaa1">Film tidak ditemukan.</div>';return}
  items.forEach(m=>{
@@ -220,7 +271,7 @@ function closeModal(){modal.classList.remove("show");player.innerHTML=""}
 document.getElementById("close").onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
 search.oninput=render;document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");filter=b.dataset.filter;render()});
 document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks").classList.toggle("open");document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=()=>document.getElementById("navLinks").classList.remove("open"));
-document.getElementById("year").textContent=new Date().getFullYear();render();
+document.getElementById("year").textContent=new Date().getFullYear();render();loadMoviesFromSupabase();
 </script>
 </body>
-</html>
+ </html>
