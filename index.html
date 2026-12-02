@@ -214,5 +214,25 @@ search.oninput=render;document.querySelectorAll(".filter").forEach(b=>b.onclick=
 document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks").classList.toggle("open");document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=()=>document.getElementById("navLinks").classList.remove("open"));
 document.getElementById("year").textContent=new Date().getFullYear();render();
 </script>
+ <!-- TEMPEL DARI SINI - BIAR FILM JADI BUANYAK OTOMATIS -->
+<h3 style="padding:12px">✅ Nonton Full Gratis - Auto Nambah Buanyak!</h3>
+<div id="gridAuto" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 20px"></div>
+<script>
+async function loadAuto(){
+  try{
+    const res = await fetch("https://archive.org/advancedsearch.php?q=collection:(feature_films)+AND+mediatype:movies&fl[]=identifier&fl[]=title&rows=100&output=json");
+    const data = await res.json();
+    document.getElementById('gridAuto').innerHTML = data.response.docs.map(d=>`
+      <div onclick="window.open('https://archive.org/details/${d.identifier}','_blank')" style="background:#181818;border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid #222">
+        <img src="https://archive.org/services/img/${d.identifier}" onerror="this.src='https://picsum.photos/300/420?random='+Math.random()" style="width:100%;height:180px;object-fit:cover">
+        <div style="padding:8px"><b style="font-size:13px">${d.title||d.identifier}</b><br><span style="color:#00e676;font-size:11px">✅ BISA NONTON FULL</span></div>
+      </div>`).join('');
+  }catch(e){
+    document.getElementById('gridAuto').innerHTML = "Internet lemot, refresh lagi ya";
+  }
+}
+loadAuto();
+</script>
+<!-- SAMPAI SINI -->
 </body>
-             </html>
+</html>
