@@ -67,7 +67,7 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-alig
 <section class="section" id="koleksi"><div class="section-head"><h2>Koleksi <span class="green-text">Film</span></h2><p>Temukan film dan cerita pilihan untuk kamu.</p></div>
 <input class="search" id="search" type="search" placeholder="⌕ Cari judul film, genre, atau tahun...">
 <div class="filters">
-<button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="available">Tersedia</button><button class="filter" data-filter="soon">Segera Hadir</button><button class="filter" data-filter="horor">Horor</button><button class="filter" data-filter="drama">Drama</button><button class="filter" data-filter="komedi">Komedi</button><button class="filter" data-filter="romantis">Romantis</button><button class="filter" data-filter="klasik">Klasik</button><button class="filter" data-filter="aksi">Aksi</button>
+<button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="available">Tersedia</button><button class="filter" data-filter="soon">Segera Hadir</button><button class="filter" data-filter="info">Info Film</button><button class="filter" data-filter="horor">Horor</button><button class="filter" data-filter="drama">Drama</button><button class="filter" data-filter="komedi">Komedi</button><button class="filter" data-filter="romantis">Romantis</button><button class="filter" data-filter="klasik">Klasik</button><button class="filter" data-filter="aksi">Aksi</button>
 </div><div class="grid" id="grid"></div></section>
 <section class="section" id="tentang"><div class="about"><h2>Tentang <span class="green-text">ALB345 MOVIE</span></h2><p>ALB345 MOVIE hadir sebagai portal hiburan digital untuk menjelajahi informasi film, koleksi klasik, dan tontonan dari sumber yang tersedia. Hak cipta konten tetap menjadi milik pemegang hak masing-masing.</p></div></section>
 <div class="ad"><b>IKLAN SPONSOR</b><span>Ruang kerja sama promosi ALB345 MOVIE</span></div>
@@ -76,32 +76,32 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-alig
 <div class="modal" id="modal"><div class="modal-box"><div class="modal-head"><b id="modalTitle">ALB345 MOVIE</b><button class="close" id="close">×</button></div><div class="player" id="player"></div><div class="foot" id="foot">Video dari sumber yang tersedia.</div></div></div>
 <script>
 const movies=[
-{title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",tags:["horor","klasik"],art:"☠",desc:"Film horor klasik karya George A. Romero.",type:"soon"},
-{title:"Charade",genre:"Thriller Romantis",year:"1963",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Charade_(1963_poster).jpg",tags:["romantis","klasik"],art:"♠",desc:"Film misteri klasik dengan unsur romantis.",type:"soon"},
-{title:"His Girl Friday",genre:"Komedi",year:"1940",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/His_Girl_Friday_(1940_poster).jpg",tags:["komedi","klasik"],art:"✦",desc:"Komedi klasik dengan dialog cepat dan cerdas.",type:"soon"},
-{title:"Nosferatu",genre:"Horor Klasik",year:"1922",tags:["horor","klasik"],art:"☾",desc:"Film horor bisu klasik dari era perfilman awal.",type:"soon"},
-{title:"3726 MDPL",genre:"Romantis",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_417088d12b5c9c3ea72a06266fb99276.jpeg",tags:["romantis"],art:"🏔",desc:"Film Indonesia.",type:"soon"},
-{title:"Hajatan Setan",genre:"Horor",year:"2026",tags:["horor"],art:"🕯",desc:"Film horor Indonesia.",type:"soon"},
-{title:"Ratu Petaka",genre:"Horor",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_4ef25512e7300241e80e14b25a4421a7.jpg",tags:["horor"],art:"👑",desc:"Film horor Indonesia.",type:"soon"},
-{title:"Pulang Kampung",genre:"Drama Musikal",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_96e3bd50d615fe25800e789c82f35c11.jpeg",tags:["drama"],art:"🏡",desc:"Film drama musikal Indonesia.",type:"soon"},
-{title:"Sumpah Darah",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_0a87d6e73d020422440d044c102c922e.png",tags:["drama","horor"],art:"🌑",desc:"Film Indonesia.",type:"soon"},
-{title:"Seporsi Mie Ayam Sebelum Mati",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_37e2b2a28b33e51d420fcce10865e03a.png",tags:["drama"],art:"🍜",desc:"Film drama Indonesia.",type:"soon"},
-{title:"Desember Jani",genre:"Drama",year:"2026",tags:["drama"],art:"❄",desc:"Film drama keluarga Indonesia.",type:"soon"},
-{title:"5cm: Revolusi Hati",genre:"Drama",year:"2026",tags:["drama","romantis"],art:"⛰",desc:"Film Indonesia.",type:"soon"},
-{title:"Pasukan Berani Mati",genre:"Aksi",year:"1984",tags:["aksi","klasik"],video:"MZFBXTJpjw4",art:"✪",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Si Buta vs Jaka Sembung",genre:"Aksi",year:"1983",tags:["aksi","klasik"],video:"XLoTnpIw7pU",art:"⚔",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Anak-Anak Tak Beribu",genre:"Drama",year:"1981",tags:["drama","klasik"],video:"jG1k7yBxZOo",art:"✦",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Sita Sings the Blues",genre:"Animasi",year:"2008",tags:["klasik"],video:"RzTg7YXuy34",art:"♫",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Moscow Does Not Believe in Tears",genre:"Drama",year:"1979",tags:["drama","klasik"],video:"NTWA_7-ld_U",art:"❄",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Courier",genre:"Drama",year:"1986",tags:["drama","klasik"],video:"HZslzk4GEPI",art:"✉",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"Afonya",genre:"Komedi",year:"1975",tags:["komedi","klasik"],video:"IszoiMr-nBs",art:"☀",desc:"Koleksi video dari sumber YouTube.",type:"available"},
-{title:"White Tiger",genre:"Drama",year:"2012",tags:["drama"],video:"soRIjIJAUfA",art:"🐅",desc:"Koleksi video dari sumber YouTube.",type:"available"}
+{title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",tags:["horor","klasik"],desc:"Film horor klasik karya George A. Romero.",type:"soon"},
+{title:"Charade",genre:"Thriller Romantis",year:"1963",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Charade_(1963_poster).jpg",tags:["romantis","klasik"],desc:"Film misteri klasik dengan unsur romantis.",type:"soon"},
+{title:"His Girl Friday",genre:"Komedi",year:"1940",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/His_Girl_Friday_(1940_poster).jpg",tags:["komedi","klasik"],desc:"Komedi klasik dengan dialog cepat dan cerdas.",type:"soon"},
+{title:"Nosferatu",genre:"Horor Klasik",year:"1922",poster:"https://teejuanita.com/1823-large_default/nosferatu-poster.jpg",tags:["horor","klasik"],desc:"Film horor bisu karya F. W. Murnau. Gambar menggunakan reproduksi desain poster historis 1922.",type:"info"},
+{title:"3726 MDPL",genre:"Romantis",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_417088d12b5c9c3ea72a06266fb99276.jpeg",tags:["romantis"],desc:"Film Indonesia. Informasi dan jadwal tayang mengikuti pengumuman resmi.",type:"soon"},
+{title:"Hajatan Setan",genre:"Horor",year:"2026",poster:"https://image.tmdb.org/t/p/original/man6Tq46EuAOBN2eX6tl3b1igv2.jpg",tags:["horor"],desc:"Film horor produksi MBK Productions dan Drias Film Production. Dijadwalkan tayang di bioskop Indonesia 3 Desember 2026.",type:"soon"},
+{title:"Ratu Petaka",genre:"Horor",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_4ef25512e7300241e80e14b25a4421a7.jpg",tags:["horor"],desc:"Film horor Indonesia.",type:"soon"},
+{title:"Pulang Kampung",genre:"Drama Musikal",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_96e3bd50d615fe25800e789c82f35c11.jpeg",tags:["drama"],desc:"Film drama musikal Indonesia.",type:"soon"},
+{title:"Sumpah Darah",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_0a87d6e73d020422440d044c102c922e.png",tags:["drama","horor"],desc:"Film Indonesia.",type:"soon"},
+{title:"Seporsi Mie Ayam Sebelum Mati",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_37e2b2a28b33e51d420fcce10865e03a.png",tags:["drama"],desc:"Film drama Indonesia.",type:"soon"},
+{title:"Desember Jani",genre:"Drama",year:"2026",poster:"https://palarifilms.com/assets/landing/jani/sinopsis/desember-jani-poster.jpeg",tags:["drama"],desc:"Film drama keluarga Indonesia dari Palari Films.",type:"soon"},
+{title:"5cm: Revolusi Hati",genre:"Drama",year:"2026",poster:"https://cdn.narasi.tv/files/2025/12/21/image/eosti8gsj2budjn-1766303944.jpeg",tags:["drama","romantis"],desc:"Film lanjutan 5 cm. Gambar yang ditampilkan adalah teaser poster, bukan poster final.",type:"soon"},
+{title:"Pasukan Berani Mati",genre:"Aksi",year:"1982",tags:["aksi","klasik"],desc:"Film aksi Indonesia. Poster arsip ditemukan, tetapi izin penggunaan gambarnya belum dapat dipastikan; sumber tayang penuh juga belum diverifikasi.",type:"info"},
+{title:"Si Buta Lawan Jaka Sembung",genre:"Aksi",year:"1983",tags:["aksi","klasik"],desc:"Film laga Indonesia. Poster arsip ditemukan, tetapi izin penggunaan gambarnya belum dapat dipastikan; sumber tayang penuh juga belum diverifikasi.",type:"info"},
+{title:"Anak-Anak Tak Beribu",genre:"Drama",year:"1981",tags:["drama","klasik"],desc:"Film Indonesia. Sumber poster dan sumber tayang legal belum dapat dipastikan.",type:"info"},
+{title:"Sita Sings the Blues",genre:"Animasi",year:"2008",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Sita_STB_Poster.jpg",tags:["klasik"],video:"RzTg7YXuy34",desc:"Film animasi karya Nina Paley. Film ini dirilis dengan lisensi CC0; poster di Wikimedia Commons tercatat berlisensi CC BY-SA 3.0.",type:"available"},
+{title:"Moscow Does Not Believe in Tears",genre:"Drama",year:"1980",tags:["drama","klasik"],desc:"Film drama Soviet karya Vladimir Menshov. Video yang pernah tercantum belum dapat dipastikan sebagai sumber yang berizin untuk embed.",type:"info"},
+{title:"Courier",genre:"Drama",year:"1986",tags:["drama","klasik"],desc:"Film drama Soviet karya Karen Shakhnazarov. Sumber poster dan izin embed video belum dapat dipastikan.",type:"info"},
+{title:"Afonya",genre:"Komedi",year:"1975",tags:["komedi","klasik"],desc:"Film komedi Soviet karya Georgiy Daneliya. Sumber poster dan izin embed video belum dapat dipastikan.",type:"info"},
+{title:"White Tiger",genre:"Drama",year:"2012",tags:["drama"],desc:"Film perang Rusia karya Karen Shakhnazarov. Sumber poster dan izin embed video belum dapat dipastikan.",type:"info"}
 ];
 const grid=document.getElementById("grid"),search=document.getElementById("search"),modal=document.getElementById("modal"),player=document.getElementById("player");
 let filter="all";
 function render(){
  const q=search.value.toLowerCase().trim();
- const items=movies.filter(m=>(m.title+" "+m.genre+" "+m.year+" "+m.tags.join(" ")).toLowerCase().includes(q)&&(filter==="all"||(filter==="available"&&m.type==="available")||(filter==="soon"&&m.type==="soon")||m.tags.includes(filter)));
+ const items=movies.filter(m=>(m.title+" "+m.genre+" "+m.year+" "+m.tags.join(" ")).toLowerCase().includes(q)&&(filter==="all"||(filter==="available"&&m.type==="available")||(filter==="soon"&&m.type==="soon")||(filter==="info"&&m.type==="info")||m.tags.includes(filter)));
  grid.innerHTML="";
  if(!items.length){grid.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:30px;color:#9caaa1">Film tidak ditemukan.</div>';return}
  items.forEach(m=>{
@@ -114,19 +114,19 @@ function render(){
    poster.classList.add("has-image");poster.appendChild(img);
   }
   const title=document.createElement("div");title.className="poster-title";title.textContent=m.title;poster.appendChild(title);
-  const kind=document.createElement("span");kind.className="kind";kind.textContent=m.type==="available"?"VIDEO TERSEDIA":"KOLEKSI";poster.appendChild(kind);
+  const kind=document.createElement("span");kind.className="kind";kind.textContent=m.type==="available"?"VIDEO TERSEDIA":(m.type==="info"?"INFO FILM":"SEGERA HADIR");poster.appendChild(kind);
   const info=document.createElement("div");info.className="info";
   const h=document.createElement("h3");h.textContent=m.title;
   const meta=document.createElement("div");meta.className="meta";meta.textContent=m.genre+" • "+m.year;
   const desc=document.createElement("div");desc.className="desc";desc.textContent=m.desc;
-  const btn=document.createElement("button");btn.className="play"+(m.type==="soon"?" soon":"");btn.textContent=m.type==="available"?"▶ Tonton Sekarang":"Segera Hadir";btn.onclick=()=>openMovie(m);
+  const btn=document.createElement("button");btn.className="play"+(m.type!=="available"?" soon":"");btn.textContent=m.type==="available"?"▶ Tonton Sekarang":(m.type==="info"?"Lihat Info Film":"Segera Hadir");btn.onclick=()=>openMovie(m);
   info.append(h,meta,desc,btn);card.append(poster,info);grid.appendChild(card);
  });
 }
 function openMovie(m){
  modal.classList.add("show");document.getElementById("modalTitle").textContent=m.title;player.innerHTML="";
  if(m.video){const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+encodeURIComponent(m.video)+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=m.title;player.appendChild(f);document.getElementById("foot").textContent="Video berasal dari YouTube. Pemutaran bergantung pada ketersediaan dan pengaturan pemilik video."}
- else{const box=document.createElement("div");box.className="msg";box.innerHTML="<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";player.appendChild(box);document.getElementById("foot").textContent="ALB345 MOVIE — Your Cinema, Your Experience."}
+ else{const box=document.createElement("div");box.className="msg";box.innerHTML=m.type==="info"?"<b>Informasi film</b><p>Judul ini sedang kami lengkapi. Kami belum menampilkan pemutar film karena sumber tayang dan izin embed belum dapat diverifikasi. Kami tidak ingin mengarahkan pengunjung ke salinan yang tidak resmi.</p>":"<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";player.appendChild(box);document.getElementById("foot").textContent="ALB345 MOVIE — Your Cinema, Your Experience."}
 }
 function closeModal(){modal.classList.remove("show");player.innerHTML=""}
 document.getElementById("close").onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
@@ -135,4 +135,4 @@ document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks
 document.getElementById("year").textContent=new Date().getFullYear();render();
 </script>
 </body>
-</html>
+ </html>
