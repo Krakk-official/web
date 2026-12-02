@@ -1,68 +1,67 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ALB345 MOVIE</title>
-<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#000;color:#fff;font-family:Arial}header{position:sticky;top:0;background:#000;z-index:10;padding:10px;border-bottom:2px solid #00e676}header img{width:100%;max-height:190px;object-fit:cover;border-radius:12px}.s{display:flex;gap:8px;margin-top:10px}input{flex:1;padding:12px;border-radius:10px;border:1px solid #333;background:#111;color:#fff}button{padding:12px 14px;background:#00e676;border:0;border-radius:10px;font-weight:800;cursor:pointer}h2{padding:16px 12px 8px;font-size:17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 18px}.card{background:#181818;border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid #222}.card img{width:100%;height:190px;object-fit:cover}.card div{padding:8px}.card b{font-size:13px}.g{color:#00e676;font-size:11px}.o{color:#ffab00;font-size:11px}.r{color:#ff1744;font-size:11px}.cat{display:flex;gap:8px;overflow:auto;padding:0 12px}.cat span{background:#181818;padding:8px 14px;border-radius:20px;white-space:nowrap;cursor:pointer;border:1px solid #333}.cat span.on{background:#00e676;color:#000;font-weight:700}#player{position:fixed;inset:0;background:#000;z-index:99;display:none;flex-direction:column}#player iframe{flex:1;width:100%;border:0}.topbar{display:flex;gap:8px;padding:10px;background:#111}.topbar button:first-child{background:#ff1744;color:#fff;flex:1}.topbar button:last-child{background:#00e676;flex:1}.note{padding:8px 12px;color:#aaa;font-size:12px;line-height:1.5}</style></head><body>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#000;color:#fff;font-family:Arial}header{position:sticky;top:0;background:#000;z-index:10;padding:10px;border-bottom:2px solid #00e676}header img{width:100%;max-height:190px;object-fit:cover;border-radius:12px}.s{display:flex;gap:8px;margin-top:10px}input{flex:1;padding:12px;border-radius:10px;border:1px solid #333;background:#111;color:#fff}button{padding:12px 14px;background:#00e676;border:0;border-radius:10px;font-weight:800;cursor:pointer}h2{padding:16px 12px 8px;font-size:17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px 18px}.card{background:#181818;border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid #222}.card img{width:100%;height:220px;object-fit:cover}.card div{padding:8px}.card b{font-size:13px}.g{color:#00e676;font-size:11px}.o{color:#ffab00;font-size:11px}.r{color:#ff1744;font-size:11px}.cat{display:flex;gap:8px;overflow:auto;padding:0 12px}.cat span{background:#181818;padding:8px 14px;border-radius:20px;white-space:nowrap;cursor:pointer;border:1px solid #333}.cat span.on{background:#00e676;color:#000;font-weight:700}#player{position:fixed;inset:0;background:#000;z-index:99;display:none;flex-direction:column}#player iframe{flex:1;width:100%;border:0}.topbar{display:flex;gap:8px;padding:10px;background:#111}.topbar button:first-child{background:#ff1744;color:#fff;flex:1}.topbar button:last-child{background:#00e676;flex:1}.note{padding:8px 12px;color:#aaa;font-size:12px;line-height:1.5}</style></head><body>
 <header><img src="logo jpg.png" alt="ALB345 MOVIE" onerror="this.style.display='none'"><div class="s"><input id="cari" placeholder="Cari film... komang, jumbo, horror"><button onclick="cariFilm()">CARI</button></div><div class="cat" id="cats"></div></header>
 
 <h2>🔥 POPULER & VIRAL SEKARANG</h2>
 <div class="grid" id="viral"></div>
-
 <h2>🇮🇩 Film Indonesia - Terbaru Sampai Terlama</h2>
-<p class="note">TRAILER = film belum bisa full di web, jadi yang diputar trailernya. BISA NONTON FULL = bisa nonton full di web ini.</p>
+<p class="note">Klik film = langsung kebuka trailer resmi di YouTube (di tab baru, jadi gak ada lagi Video Tidak Tersedia). Film Luar = bisa nonton full di web ini.</p>
 <div class="grid" id="indo"></div>
-
-<h2>✅ Film Full Luar 1 Jam+ - Auto Update</h2>
-<p class="note">Otomatis nambah. Kalau layar hitam, pencet BUKA DI SITUS ASLI di pemutar.</p>
+<h2>✅ Film Full Luar 1 Jam+ - Pilihan Bagus Saja</h2>
 <div class="grid" id="gridAuto"></div>
 <p style="text-align:center;padding:14px;color:#888;font-size:12px">ALB345 MOVIE - Your Cinema, Your Experience</p>
-
 <div id="player"><div class="topbar"><button onclick="tutup()">✕ TUTUP</button><button onclick="bukaLuar()">↗ BUKA DI SITUS ASLI</button></div><iframe id="frame" allowfullscreen allow="autoplay; fullscreen"></iframe></div>
-
 <script>
 let curUrl="";
-function yt(q){return "https://www.youtube.com/embed?listType=search&list="+encodeURIComponent(q+" official trailer")}
+function poster(txt){return "https://via.placeholder.com/400x550/00e676/000000?text="+encodeURIComponent(txt)}
+function trailerYT(q){window.open("https://www.youtube.com/results?search_query="+encodeURIComponent(q+" official trailer"),"_blank")}
 function buka(u){curUrl=u;document.getElementById('frame').src=u;document.getElementById('player').style.display='flex';window.scrollTo(0,0)}
 function bukaLuar(){if(curUrl)window.open(curUrl,'_blank')}
 function tutup(){document.getElementById('frame').src='';document.getElementById('player').style.display='none'}
-// VIRAL SEKARANG - paling rame di TikTok / YouTube
 const VIRAL=[
-{t:"Komang (2025) - VIRAL",q:"Komang film 2025 trailer",img:"https://picsum.photos/400/550?random=101",tag:"🔥 VIRAL - TRAILER"},
-{t:"Jumbo (2025) - Animasi No.1 Indonesia",q:"Jumbo film animasi trailer",img:"https://picsum.photos/400/550?random=102",tag:"🔥 VIRAL - TRAILER"},
-{t:"Agak Laen (2024) - Paling Lucu",q:"Agak Laen trailer",img:"https://picsum.photos/400/550?random=103",tag:"🔥 VIRAL - TRAILER"},
-{t:"Sore: Istri Dari Masa Depan (2025)",q:"Sore Istri Dari Masa Depan trailer",img:"https://picsum.photos/400/550?random=104",tag:"🔥 VIRAL - TRAILER"},
-{t:"Pabrik Gula (2025) - Horror Viral",q:"Pabrik Gula film trailer",img:"https://picsum.photos/400/550?random=105",tag:"🔥 VIRAL - TRAILER"},
-{t:"3726 MDPL (2025)",q:"3726 MDPL trailer",img:"https://picsum.photos/400/550?random=106",tag:"🔥 VIRAL - TRAILER"},
+{t:"Komang (2025) - VIRAL",q:"Komang film 2025",p:poster("KOMANG\n2025")},
+{t:"Jumbo (2025) - Animasi No.1",q:"Jumbo film animasi Indonesia",p:poster("JUMBO\n2025")},
+{t:"Agak Laen (2024)",q:"Agak Laen",p:poster("AGAK LAEN")},
+{t:"Sore: Istri Dari Masa Depan (2025)",q:"Sore Istri Dari Masa Depan",p:poster("SORE\n2025")},
+{t:"Pabrik Gula (2025)",q:"Pabrik Gula film",p:poster("PABRIK GULA")},
+{t:"3726 MDPL (2025)",q:"3726 MDPL",p:poster("3726 MDPL")},
 ];
-// INDONESIA BARU -> LAMA
 const INDO=[
-{t:"Sore: Istri Dari Masa Depan (2025)",q:"Sore Istri Dari Masa Depan trailer",img:"https://picsum.photos/400/550?random=24"},
-{t:"Pabrik Gula (2025)",q:"Pabrik Gula film trailer",img:"https://picsum.photos/400/550?random=23"},
-{t:"3726 MDPL (2025)",q:"3726 MDPL trailer",img:"https://picsum.photos/400/550?random=22"},
-{t:"Jumbo (2025)",q:"Jumbo film animasi Indonesia trailer",img:"https://picsum.photos/400/550?random=21"},
-{t:"Komang (2025)",q:"Komang film 2025 trailer",img:"https://picsum.photos/400/550?random=20"},
-{t:"Agak Laen (2024)",q:"Agak Laen trailer",img:"https://picsum.photos/400/550?random=19"},
-{t:"KKN Di Desa Penari (2022)",q:"KKN di Desa Penari trailer",img:"https://picsum.photos/400/550?random=18"},
-{t:"Dilan 1990 (2018)",q:"Dilan 1990 trailer",img:"https://picsum.photos/400/550?random=17"},
-{t:"Pengabdi Setan (2017)",q:"Pengabdi Setan 2017 trailer",img:"https://picsum.photos/400/550?random=16"},
-{t:"Habibie & Ainun (2012)",q:"Habibie Ainun trailer",img:"https://picsum.photos/400/550?random=15"},
-{t:"Laskar Pelangi (2008)",q:"Laskar Pelangi trailer",img:"https://picsum.photos/400/550?random=14"},
-{t:"Ada Apa Dengan Cinta? (2002)",q:"Ada Apa Dengan Cinta 2002 trailer",img:"https://picsum.photos/400/550?random=13"},
-{t:"Catatan Si Boy (1987)",q:"Catatan Si Boy 1987 trailer",img:"https://picsum.photos/400/550?random=12"},
-{t:"Warkop DKI - Pintar-Pintar Bodoh (1980)",q:"Warkop DKI Pintar Pintar Bodoh trailer",img:"https://picsum.photos/400/550?random=11"},
-];
+{t:"Sore: Istri Dari Masa Depan (2025)",q:"Sore Istri Dari Masa Depan"},
+{t:"Pabrik Gula (2025)",q:"Pabrik Gula film"},
+{t:"3726 MDPL (2025)",q:"3726 MDPL"},
+{t:"Jumbo (2025)",q:"Jumbo film animasi Indonesia"},
+{t:"Komang (2025)",q:"Komang film 2025"},
+{t:"Agak Laen (2024)",q:"Agak Laen"},
+{t:"KKN Di Desa Penari (2022)",q:"KKN di Desa Penari"},
+{t:"Dilan 1990 (2018)",q:"Dilan 1990"},
+{t:"Pengabdi Setan (2017)",q:"Pengabdi Setan 2017"},
+{t:"Habibie & Ainun (2012)",q:"Habibie Ainun"},
+{t:"Laskar Pelangi (2008)",q:"Laskar Pelangi"},
+{t:"Ada Apa Dengan Cinta? (2002)",q:"Ada Apa Dengan Cinta 2002"},
+{t:"Catatan Si Boy (1987)",q:"Catatan Si Boy 1987"},
+{t:"Warkop DKI - Pintar-Pintar Bodoh (1980)",q:"Warkop DKI Pintar Pintar Bodoh"},
+].map(x=>({...x,p:poster(x.t)}));
 let ALL=[];
-function renderViral(){document.getElementById('viral').innerHTML=VIRAL.map(f=>`<div class="card" onclick="buka('${yt(f.q)}')"><img src="${f.img}" loading="lazy"><div><b>${f.t}</b><br><span class="r">${f.tag}</span></div></div>`).join('')}
-function renderIndo(list){document.getElementById('indo').innerHTML=list.map(f=>`<div class="card" onclick="buka('${yt(f.q)}')"><img src="${f.img}" loading="lazy"><div><b>${f.t}</b><br><span class="o">▶ TRAILER - KLIK UNTUK NONTON</span></div></div>`).join('')}
+function renderViral(){document.getElementById('viral').innerHTML=VIRAL.map(f=>`<div class="card" onclick="trailerYT('${f.q}')"><img src="${f.p}"><div><b>${f.t}</b><br><span class="r">🔥 KLIK - TRAILER DI YOUTUBE</span></div></div>`).join('')}
+function renderIndo(list){document.getElementById('indo').innerHTML=list.map(f=>`<div class="card" onclick="trailerYT('${f.q}')"><img src="${f.p}"><div><b>${f.t}</b><br><span class="o">▶ KLIK - TRAILER DI YOUTUBE</span></div></div>`).join('')}
 renderViral();renderIndo(INDO);
 const KATS=["Semua","Viral","Horror","Action","Comedy","Drama","Animation","Indonesia"];
 document.getElementById('cats').innerHTML=KATS.map((k,i)=>`<span class="${i==0?'on':''}" onclick="filterKat(this,'${k}')">${k}</span>`).join('');
-function filterKat(el,k){document.querySelectorAll('.cat span').forEach(s=>s.classList.remove('on'));el.classList.add('on');if(k=="Viral")document.getElementById('viral').scrollIntoView({behavior:'smooth'});else if(k=="Indonesia")document.getElementById('indo').scrollIntoView({behavior:'smooth'});else if(k=="Semua")loadAuto("feature_films");else loadAuto(k)}
-async function loadAuto(q="feature_films"){
-let query=q=="feature_films"?"collection:(feature_films) AND mediatype:movies":q+" AND mediatype:movies";
-try{const r=await fetch(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(query)}&fl[]=identifier&fl[]=title&rows=100&output=json`);const d=await r.json();ALL=d.response.docs.filter(x=>x.identifier);
-document.getElementById('gridAuto').innerHTML=ALL.map(x=>`<div class="card" onclick="buka('https://archive.org/embed/${x.identifier}')"><img src="https://archive.org/services/img/${x.identifier}" onerror="this.src='https://picsum.photos/400/550?random='+Math.floor(Math.random()*100)" loading="lazy"><div><b>${(x.title||x.identifier).slice(0,45)}</b><br><span class="g">✅ BISA NONTON FULL 1 JAM+</span><br><span style="font-size:11px;color:#aaa">Kalau hitam, pencet BUKA DI SITUS ASLI</span></div></div>`).join('')}catch(e){document.getElementById('gridAuto').innerHTML='<p style="padding:12px">Internet lemot, refresh lagi ya.</p>'}
+function filterKat(el,k){document.querySelectorAll('.cat span').forEach(s=>s.classList.remove('on'));el.classList.add('on');if(k=="Viral")document.getElementById('viral').scrollIntoView({behavior:'smooth'});else if(k=="Indonesia")document.getElementById('indo').scrollIntoView({behavior:'smooth'});else if(k=="Semua")loadAuto();else loadAuto(k)}
+async function loadAuto(q=""){
+// HANYA film bagus: pakai collection opensource_movies + feature, buang yg judulnya sampah
+let query=q?`${q} AND mediatype:movies AND collection:(opensource_movies OR feature_films)`:`collection:(opensource_movies) AND mediatype:movies`;
+try{const r=await fetch(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(query)}&fl[]=identifier&fl[]=title&rows=60&sort[]=downloads+desc&output=json`);const d=await r.json();
+let bad=["funny or die","landlord","montage","meme","guide","game","fandom","wow","cataclysm","yorkshire","forces tv","opposite","nothing"];
+ALL=d.response.docs.filter(x=>x.identifier && !bad.some(b=>(x.title||"").toLowerCase().includes(b)));
+document.getElementById('gridAuto').innerHTML=ALL.map(x=>`<div class="card" onclick="buka('https://archive.org/embed/${x.identifier}')"><img src="https://archive.org/services/img/${x.identifier}" onerror="this.src='${poster(x.title||'FILM')}'" loading="lazy"><div><b>${(x.title||x.identifier).slice(0,45)}</b><br><span class="g">✅ BISA NONTON FULL 1 JAM+</span></div></div>`).join('')}catch(e){document.getElementById('gridAuto').innerHTML='<p style="padding:12px">Internet lemot, refresh lagi ya.</p>'}
 }
-function cariFilm(){let v=document.getElementById('cari').value.toLowerCase().trim();if(!v)return;let f1=INDO.filter(x=>x.t.toLowerCase().includes(v));renderIndo(f1.length?f1:INDO);let fv=VIRAL.filter(x=>x.t.toLowerCase().includes(v));if(fv.length)document.getElementById('viral').innerHTML=fv.map(f=>`<div class="card" onclick="buka('${yt(f.q)}')"><img src="${f.img}"><div><b>${f.t}</b><br><span class="r">🔥 VIRAL - TRAILER</span></div></div>`).join('');let f2=ALL.filter(x=>(x.title||"").toLowerCase().includes(v));if(f2.length){document.getElementById('gridAuto').innerHTML=f2.map(x=>`<div class="card" onclick="buka('https://archive.org/embed/${x.identifier}')"><img src="https://archive.org/services/img/${x.identifier}"><div><b>${x.title}</b><br><span class="g">✅ BISA NONTON FULL</span></div></div>`).join('')}else{loadAuto(v)}document.getElementById('viral').scrollIntoView({behavior:'smooth'})}
+function cariFilm(){let v=document.getElementById('cari').value.toLowerCase().trim();if(!v)return;let f1=INDO.filter(x=>x.t.toLowerCase().includes(v));renderIndo(f1.length?f1:INDO);document.getElementById('indo').scrollIntoView({behavior:'smooth'});if(v)loadAuto(v)}
 document.getElementById('cari').addEventListener('keydown',e=>{if(e.key==='Enter')cariFilm()});
-loadAuto("feature_films");
-</script></body></html>
+loadAuto();
+</script>
+</body>
+</html>
