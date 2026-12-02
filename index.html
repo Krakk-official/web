@@ -36,11 +36,9 @@ header{position:sticky;top:0;z-index:50;background:#050907f5;border-bottom:1px s
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
 .card{background:linear-gradient(160deg,#13231a,#0a110d);border:1px solid #233b2b;border-radius:11px;overflow:hidden;min-width:0;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#16c878;box-shadow:0 12px 28px #0008}
 .poster{position:relative;aspect-ratio:2/3;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:15px;background:radial-gradient(ellipse at 50% 30%,#17623d,#0c1c12 60%,#050907)}
-.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}.poster.has-image:after{display:none}.poster.has-image .poster-title{display:none}
 .poster:after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(0deg,#020704ee,transparent 72%);pointer-events:none}
 .poster-title{position:relative;z-index:3;font-size:clamp(17px,2vw,22px);font-weight:1000;line-height:1.12;text-shadow:0 3px 12px #000;padding:8px}
-.poster-brand{position:absolute;z-index:3;bottom:12px;left:5px;right:5px;font-size:9px;letter-spacing:3px;color:#d3f4df}
-.art-mark{position:absolute;z-index:2;top:25%;font-size:64px;opacity:.24;filter:drop-shadow(0 4px 12px #000)}
 .kind{position:absolute;z-index:4;top:9px;left:9px;background:#0bc879;color:#00170b;padding:4px 7px;border-radius:4px;font-size:9px;font-weight:900;letter-spacing:.5px}
 .info{padding:12px}.info h3{font-size:14px;line-height:1.25;margin-bottom:5px}.meta{font-size:10px;color:#9eafa3;margin-bottom:8px}.desc{font-size:11px;color:#aebbb2;min-height:32px;margin-bottom:10px}
 .play{display:block;width:100%;padding:9px;border:1px solid #23633e;background:#123522;color:#c8f6da;border-radius:7px;font-weight:900;font-size:11px}.play:hover{background:var(--green);color:#00170b}.play.soon{background:#262216;border-color:#6c5621;color:#f3d58c}
@@ -78,16 +76,16 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-alig
 <div class="modal" id="modal"><div class="modal-box"><div class="modal-head"><b id="modalTitle">ALB345 MOVIE</b><button class="close" id="close">×</button></div><div class="player" id="player"></div><div class="foot" id="foot">Video dari sumber yang tersedia.</div></div></div>
 <script>
 const movies=[
-{title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",tags:["horor","klasik"],art:"☠",desc:"Film horor klasik karya George A. Romero.",type:"soon"},
-{title:"Charade",genre:"Thriller Romantis",year:"1963",tags:["romantis","klasik"],art:"♠",desc:"Film misteri klasik dengan unsur romantis.",type:"soon"},
-{title:"His Girl Friday",genre:"Komedi",year:"1940",tags:["komedi","klasik"],art:"✦",desc:"Komedi klasik dengan dialog cepat dan cerdas.",type:"soon"},
+{title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",tags:["horor","klasik"],art:"☠",desc:"Film horor klasik karya George A. Romero.",type:"soon"},
+{title:"Charade",genre:"Thriller Romantis",year:"1963",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Charade_(1963_poster).jpg",tags:["romantis","klasik"],art:"♠",desc:"Film misteri klasik dengan unsur romantis.",type:"soon"},
+{title:"His Girl Friday",genre:"Komedi",year:"1940",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/His_Girl_Friday_(1940_poster).jpg",tags:["komedi","klasik"],art:"✦",desc:"Komedi klasik dengan dialog cepat dan cerdas.",type:"soon"},
 {title:"Nosferatu",genre:"Horor Klasik",year:"1922",tags:["horor","klasik"],art:"☾",desc:"Film horor bisu klasik dari era perfilman awal.",type:"soon"},
-{title:"3726 MDPL",genre:"Romantis",year:"2026",tags:["romantis"],art:"🏔",desc:"Film Indonesia.",type:"soon"},
+{title:"3726 MDPL",genre:"Romantis",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_417088d12b5c9c3ea72a06266fb99276.jpeg",tags:["romantis"],art:"🏔",desc:"Film Indonesia.",type:"soon"},
 {title:"Hajatan Setan",genre:"Horor",year:"2026",tags:["horor"],art:"🕯",desc:"Film horor Indonesia.",type:"soon"},
-{title:"Ratu Petaka",genre:"Horor",year:"2026",tags:["horor"],art:"👑",desc:"Film horor Indonesia.",type:"soon"},
-{title:"Pulang Kampung",genre:"Drama Musikal",year:"2026",tags:["drama"],art:"🏡",desc:"Film drama musikal Indonesia.",type:"soon"},
-{title:"Sumpah Darah",genre:"Drama",year:"2026",tags:["drama","horor"],art:"🌑",desc:"Film Indonesia.",type:"soon"},
-{title:"Seporsi Mie Ayam Sebelum Mati",genre:"Drama",year:"2026",tags:["drama"],art:"🍜",desc:"Film drama Indonesia.",type:"soon"},
+{title:"Ratu Petaka",genre:"Horor",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_4ef25512e7300241e80e14b25a4421a7.jpg",tags:["horor"],art:"👑",desc:"Film horor Indonesia.",type:"soon"},
+{title:"Pulang Kampung",genre:"Drama Musikal",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_96e3bd50d615fe25800e789c82f35c11.jpeg",tags:["drama"],art:"🏡",desc:"Film drama musikal Indonesia.",type:"soon"},
+{title:"Sumpah Darah",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_0a87d6e73d020422440d044c102c922e.png",tags:["drama","horor"],art:"🌑",desc:"Film Indonesia.",type:"soon"},
+{title:"Seporsi Mie Ayam Sebelum Mati",genre:"Drama",year:"2026",poster:"https://lsf.go.id/storage/app/resources/resize/300_450_0_0_crop/img_37e2b2a28b33e51d420fcce10865e03a.png",tags:["drama"],art:"🍜",desc:"Film drama Indonesia.",type:"soon"},
 {title:"Desember Jani",genre:"Drama",year:"2026",tags:["drama"],art:"❄",desc:"Film drama keluarga Indonesia.",type:"soon"},
 {title:"5cm: Revolusi Hati",genre:"Drama",year:"2026",tags:["drama","romantis"],art:"⛰",desc:"Film Indonesia.",type:"soon"},
 {title:"Pasukan Berani Mati",genre:"Aksi",year:"1984",tags:["aksi","klasik"],video:"MZFBXTJpjw4",art:"✪",desc:"Koleksi video dari sumber YouTube.",type:"available"},
@@ -109,10 +107,13 @@ function render(){
  items.forEach(m=>{
   const card=document.createElement("article");card.className="card";
   const poster=document.createElement("div");poster.className="poster";
-  if(m.video){const img=document.createElement("img");img.src="https://img.youtube.com/vi/"+m.video+"/hqdefault.jpg";img.alt="Thumbnail "+m.title;img.loading="lazy";img.onerror=()=>img.remove();poster.appendChild(img)}
-  const mark=document.createElement("div");mark.className="art-mark";mark.textContent=m.art;poster.appendChild(mark);
+  const imageSource=m.poster||(m.video?"https://img.youtube.com/vi/"+m.video+"/hqdefault.jpg":"");
+  if(imageSource){
+   const img=document.createElement("img");img.src=imageSource;img.alt="Poster "+m.title;img.loading="lazy";
+   img.onerror=()=>{img.remove();poster.classList.remove("has-image")};
+   poster.classList.add("has-image");poster.appendChild(img);
+  }
   const title=document.createElement("div");title.className="poster-title";title.textContent=m.title;poster.appendChild(title);
-  const brand=document.createElement("div");brand.className="poster-brand";brand.textContent="ALB345 MOVIE • ARTWORK";poster.appendChild(brand);
   const kind=document.createElement("span");kind.className="kind";kind.textContent=m.type==="available"?"VIDEO TERSEDIA":"KOLEKSI";poster.appendChild(kind);
   const info=document.createElement("div");info.className="info";
   const h=document.createElement("h3");h.textContent=m.title;
@@ -134,4 +135,4 @@ document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks
 document.getElementById("year").textContent=new Date().getFullYear();render();
 </script>
 </body>
-              </html>
+</html>
