@@ -182,7 +182,7 @@ const grid=document.getElementById("grid"),search=document.getElementById("searc
 // Tempel Publishable key dari Supabase pada SUPABASE_PUBLISHABLE_KEY.
 // Jangan pernah memasukkan Secret key atau password database ke file website.
 const SUPABASE_URL = "https://qvbilbkbhoruztqisdoa.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_secret_5_pfafqopOVBoXAfz6Gt2Q_LpQwAdsP";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
 async function loadMoviesFromSupabase(){
  const status=document.getElementById("dbStatus");
  if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY==="TEMPEL_PUBLISHABLE_KEY_DI_SINI"){
@@ -274,4 +274,4 @@ document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks
 document.getElementById("year").textContent=new Date().getFullYear();render();loadMoviesFromSupabase();
 </script>
 </body>
-</html>
+ </html>
