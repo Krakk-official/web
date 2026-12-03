@@ -47,6 +47,27 @@ header{position:sticky;top:0;z-index:50;background:#050907f5;border-bottom:1px s
 footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-align:center;color:#8d9d92;font-size:12px}footer b{color:var(--green)}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.nav{min-height:67px}.logo{width:min(245px,65vw);height:60px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:18px 4%;background:#07100a;flex-direction:column;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:460px}.hero-content{padding:50px 0}.hero h1{font-size:44px}.hero p{font-size:14px}.features{gap:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.info{padding:9px}.info h3{font-size:12px}.poster-title{font-size:17px}.section{padding:27px 0}}
+
+.admin-entry{display:inline-block;margin-top:12px;color:#8fa398;font-size:11px;text-decoration:underline}
+.admin-panel{display:none;padding:22px;margin:18px 0 28px;border:1px solid #31543c;border-radius:12px;background:#0b150f}
+.admin-panel.show{display:block}.admin-panel h2{font-size:22px;margin-bottom:8px}
+.admin-note{color:#aebbb2;font-size:12px;margin:0 0 16px}
+.admin-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.admin-form label{display:flex;flex-direction:column;gap:6px;color:#cbd8ce;font-size:12px}
+.admin-form input,.admin-form textarea,.admin-form select{width:100%;padding:11px;border:1px solid #294333;border-radius:7px;background:#07100a;color:#fff;min-width:0}
+.admin-form textarea{min-height:90px;resize:vertical}.admin-form .wide{grid-column:1/-1}
+.admin-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.admin-btn{border:1px solid #286a45;background:#123522;color:#d8f7e5;padding:10px 14px;border-radius:7px;font-weight:800}
+.admin-btn.primary{background:var(--green);color:#03170c;border-color:var(--green)}
+.admin-btn.danger{border-color:#753737;background:#321616;color:#ffdada}
+.admin-status{font-size:12px;color:#a8cbb5;margin-top:12px;min-height:18px}
+.admin-list{margin-top:18px;display:grid;gap:8px}
+.admin-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px;border:1px solid #263b2d;border-radius:8px;background:#09120c}
+.admin-row small{display:block;color:#9caaa1;font-size:11px}.admin-row-actions{display:flex;gap:6px;flex-shrink:0}
+.admin-row-actions button{padding:7px 9px;font-size:11px}
+@media(max-width:600px){.admin-form{grid-template-columns:1fr}.admin-form .wide{grid-column:auto}.admin-row{align-items:flex-start;flex-direction:column}.admin-row-actions{width:100%}}
+
+
 </style>
 </head>
 <body>
@@ -69,11 +90,40 @@ footer{margin-top:25px;border-top:1px solid var(--line);padding:28px 0;text-alig
 <div class="filters">
 <button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="available">Tersedia</button><button class="filter" data-filter="soon">Segera Hadir</button><button class="filter" data-filter="info">Info Film</button><button class="filter" data-filter="horor">Horor</button><button class="filter" data-filter="drama">Drama</button><button class="filter" data-filter="komedi">Komedi</button><button class="filter" data-filter="romantis">Romantis</button><button class="filter" data-filter="klasik">Klasik</button><button class="filter" data-filter="aksi">Aksi</button><button class="filter" data-filter="long">Durasi ≥ 1 Jam</button><button class="filter" data-filter="trailer">Ada Trailer</button>
 </div><p id="dbStatus" style="margin:0 0 14px;color:#9caaa1;font-size:13px">Memuat katalog ALB345 MOVIE...</p><div class="grid" id="grid"></div></section>
+<section class="admin-panel" id="adminPanel">
+<h2>Panel Admin <span class="green-text">ALB345 MOVIE</span></h2>
+<p class="admin-note">Masuk dengan akun admin Supabase. Hanya akun yang terdaftar sebagai admin yang dapat mengelola katalog.</p>
+<div id="adminLoginBox"><form id="adminLoginForm" class="admin-form">
+<label>Email admin<input id="adminEmail" type="email" autocomplete="username" required placeholder="Email akun admin"></label>
+<label>Password<input id="adminPassword" type="password" autocomplete="current-password" required placeholder="Password akun admin"></label>
+<div class="wide admin-actions"><button class="admin-btn primary" type="submit">Masuk Admin</button></div>
+</form></div>
+<div id="adminWorkspace" hidden>
+<div class="admin-actions"><button class="admin-btn" id="adminSignOut" type="button">Keluar</button><button class="admin-btn" id="adminRefresh" type="button">Muat Ulang Daftar Film</button></div>
+<form id="movieAdminForm" class="admin-form" style="margin-top:16px">
+<label>Judul film<input id="admTitle" required maxlength="180"></label>
+<label>Tahun<input id="admYear" type="number" min="1888" max="2100" required></label>
+<label>Genre<input id="admGenre" required placeholder="Action, Drama"></label>
+<label>Durasi (menit)<input id="admDuration" type="number" min="0" max="1000" placeholder="Contoh: 120"></label>
+<label class="wide">Poster (URL gambar)<input id="admPosterUrl" type="url" placeholder="https://..."></label>
+<label class="wide">Atau unggah poster<input id="admPosterFile" type="file" accept="image/*"></label>
+<label class="wide">Sinopsis<textarea id="admSynopsis" placeholder="Ringkasan film..."></textarea></label>
+<label>Link trailer YouTube (opsional)<input id="admTrailer" type="text" placeholder="ID atau URL video YouTube"></label>
+<label>Link embed DoodStream (opsional)<input id="admWatch" type="url" placeholder="https://playmogo.com/e/ID"></label>
+<label>Status film<select id="admAvailability"><option value="available">Video tersedia</option><option value="soon">Segera hadir</option><option value="info">Info film saja</option></select></label>
+<div class="wide admin-actions"><button class="admin-btn primary" id="admSave" type="submit">Simpan Film</button><button class="admin-btn" id="admCancel" type="button">Batal / Film Baru</button></div>
+</form><div class="admin-status" id="adminStatus" role="status"></div>
+<h3 style="margin-top:20px">Daftar Film</h3><div class="admin-list" id="adminMovieList"></div>
+</div><div class="admin-status" id="adminLoginStatus" role="status"></div>
+</section>
+
+
 <section class="section" id="tentang"><div class="about"><h2>Tentang <span class="green-text">ALB345 MOVIE</span></h2><p>ALB345 MOVIE hadir sebagai portal hiburan digital untuk menjelajahi informasi film, koleksi klasik, dan tontonan dari sumber yang tersedia. Hak cipta konten tetap menjadi milik pemegang hak masing-masing.</p></div></section>
 <div class="ad"><b>IKLAN SPONSOR</b><span>Ruang kerja sama promosi ALB345 MOVIE</span></div>
 </main>
-<footer><div class="container"><b>ALB345 MOVIE</b><p>Your Cinema, Your Experience.</p><p>© <span id="year"></span> ALB345 MOVIE</p></div></footer>
+<footer><div class="container"><b>ALB345 MOVIE</b><p>Your Cinema, Your Experience.</p><p>© <span id="year"></span> ALB345 MOVIE</p><a class="admin-entry" href="#adminPanel" id="adminToggle">Admin</a></div></footer>
 <div class="modal" id="modal"><div class="modal-box"><div class="modal-head"><b id="modalTitle">ALB345 MOVIE</b><button class="close" id="close">×</button></div><div class="player" id="player"></div><div class="foot" id="foot">Video dari sumber yang tersedia.</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 let movies=[
 {title:"Night of the Living Dead",genre:"Horor Klasik",year:"1968",duration:96,watchUrl:"https://www.youtube.com/watch?v=ZM-6TQeb0sQ",poster:"https://commons.wikimedia.org/wiki/Special:FilePath/Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",tags:["horor","klasik"],desc:"Film horor klasik karya George A. Romero. Tersedia melalui tautan tontonan pihak ketiga; status domain publik dapat berbeda menurut negara dan versi.",type:"available"},
@@ -179,54 +229,28 @@ let movies=[
 ];
 const grid=document.getElementById("grid"),search=document.getElementById("search"),modal=document.getElementById("modal"),player=document.getElementById("player");
 // KONEKSI SUPABASE ALB345 MOVIE
-// Tempel Publishable key dari Supabase pada SUPABASE_PUBLISHABLE_KEY.
-// Jangan pernah memasukkan Secret key atau password database ke file website.
+// Publishable key aman digunakan di browser; jangan masukkan Secret Key ke file publik.
 const SUPABASE_URL = "https://qvbilbkbhoruztqisdoa.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
+const supabaseClient = window.supabase && SUPABASE_PUBLISHABLE_KEY.startsWith("sb_publishable_")
+ ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY) : null;
 async function loadMoviesFromSupabase(){
  const status=document.getElementById("dbStatus");
- if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY==="TEMPEL_PUBLISHABLE_KEY_DI_SINI"){
-  if(status) status.textContent="Katalog lokal aktif — kunci Supabase belum dipasang.";
-  return;
- }
+ if(!supabaseClient){if(status)status.textContent="Katalog lokal aktif — koneksi Supabase belum tersedia.";return;}
  try{
-  const response=await fetch(SUPABASE_URL+"/rest/v1/movies?select=slug,title,year,genre,duration_minutes,poster_url,synopsis,trailer_url,watch_url,availability&order=title.asc",{
-   headers:{
-    "apikey":SUPABASE_PUBLISHABLE_KEY,
-    "Authorization":"Bearer "+SUPABASE_PUBLISHABLE_KEY
-   }
+  const {data:rows,error}=await supabaseClient.from("movies").select("slug,title,year,genre,duration_minutes,poster_url,synopsis,trailer_url,watch_url,availability").order("title");
+  if(error)throw error;
+  movies=(rows||[]).map(row=>{
+   const genre=(row.genre||"Film").toLowerCase(),tags=[];
+   if(/horor|horror/.test(genre))tags.push("horor");if(/drama/.test(genre))tags.push("drama");
+   if(/komedi|comedy/.test(genre))tags.push("komedi");if(/romantis|romance/.test(genre))tags.push("romantis");
+   if(/klasik|classic/.test(genre))tags.push("klasik");if(/aksi|action/.test(genre))tags.push("aksi");
+   return {slug:row.slug,title:row.title||"Tanpa Judul",genre:row.genre||"Film",year:row.year||"",duration:row.duration_minutes||0,
+    poster:row.poster_url||"",desc:row.synopsis||"Informasi film sedang dilengkapi.",watchUrl:row.watch_url||"",trailer:row.trailer_url||"",tags,
+    type:["available","soon","info"].includes(row.availability)?row.availability:"info"};
   });
-  if(!response.ok) throw new Error("HTTP "+response.status);
-  const rows=await response.json();
-  if(!Array.isArray(rows)) throw new Error("Format data tidak sesuai");
-  movies=rows.map(row=>{
-   const genre=(row.genre||"Film").toLowerCase();
-   const tags=[];
-   if(/horor|horror/.test(genre)) tags.push("horor");
-   if(/drama/.test(genre)) tags.push("drama");
-   if(/komedi|comedy/.test(genre)) tags.push("komedi");
-   if(/romantis|romance/.test(genre)) tags.push("romantis");
-   if(/klasik|classic/.test(genre)) tags.push("klasik");
-   if(/aksi|action/.test(genre)) tags.push("aksi");
-   return {
-    title:row.title||"Tanpa Judul",
-    genre:row.genre||"Film",
-    year:row.year||"",
-    duration:row.duration_minutes||0,
-    poster:row.poster_url||"",
-    desc:row.synopsis||"Informasi film sedang dilengkapi.",
-    watchUrl:row.watch_url||"",
-    trailer:row.trailer_url||"",
-    tags,
-    type:["available","soon","info"].includes(row.availability)?row.availability:"info"
-   };
-  });
-  render();
-  if(status) status.textContent="Terhubung ke database online · "+movies.length+" film.";
- }catch(error){
-  console.error("Supabase connection:",error);
-  if(status) status.textContent="Database belum dapat dihubungi. Katalog lokal tetap ditampilkan.";
- }
+  render();if(status)status.textContent="Terhubung ke database online · "+movies.length+" film.";
+ }catch(error){console.error("Supabase connection:",error);if(status)status.textContent="Database belum dapat dihubungi. Katalog lokal tetap ditampilkan.";}
 }
 
 let filter="all";
@@ -258,19 +282,112 @@ function render(){
   const h=document.createElement("h3");h.textContent=m.title;
   const meta=document.createElement("div");meta.className="meta";meta.textContent=m.genre+" • "+m.year+(m.duration?" • "+Math.floor(m.duration/60)+"j "+(m.duration%60?m.duration%60+"m":""):"");
   const desc=document.createElement("div");desc.className="desc";desc.textContent=m.desc;
-  let btn;if(m.watchUrl){btn=document.createElement("a");btn.href=m.watchUrl;btn.target="_blank";btn.rel="noopener noreferrer";btn.className="play external";btn.textContent="▶ Tonton di Sumber Lain ↗";}else{btn=document.createElement("button");btn.className="play"+(m.trailer?" trailer":(m.type!=="available"?" soon":""));btn.textContent=m.trailer?"▶ Tonton Trailer":(m.type==="available"?"▶ Tonton Sekarang":(m.type==="info"?"Lihat Info Film":"Segera Hadir"));btn.onclick=()=>openMovie(m);}
+  let btn;if(m.watchUrl && isDoodstreamEmbed(m.watchUrl)){btn=document.createElement("button");btn.className="play";btn.textContent="▶ Tonton Film";btn.onclick=()=>openMovie(m);}else if(m.watchUrl){btn=document.createElement("a");btn.href=m.watchUrl;btn.target="_blank";btn.rel="noopener noreferrer";btn.className="play external";btn.textContent="▶ Tonton di Sumber Lain ↗";}else{btn=document.createElement("button");btn.className="play"+(m.trailer?" trailer":(m.type!=="available"?" soon":""));btn.textContent=m.trailer?"▶ Tonton Trailer":(m.type==="available"?"▶ Tonton Sekarang":(m.type==="info"?"Lihat Info Film":"Segera Hadir"));btn.onclick=()=>openMovie(m);}
   info.append(h,meta,desc,btn);card.append(poster,info);grid.appendChild(card);
  });
 }
+function isDoodstreamEmbed(url){
+ try{const u=new URL(url);return ["playmogo.com","www.playmogo.com","doodstream.com","www.doodstream.com","dood.ws","dood.to","dood.pm"].includes(u.hostname.toLowerCase()) && u.pathname.startsWith("/e/") && u.pathname.length>3;}catch(e){return false;}
+}
 function openMovie(m){
  modal.classList.add("show");document.getElementById("modalTitle").textContent=m.title;player.innerHTML="";
- if(m.video||m.trailer){const videoId=m.video||m.trailer;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(videoId)+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(m.trailer?"Trailer ":"Film ")+m.title;player.appendChild(f);const foot=document.getElementById("foot");foot.textContent=m.trailer?"Trailer dari kanal promosi YouTube. Film penuh belum tersedia di ALB345 MOVIE. ":"Video dari YouTube. Jika pemutar tidak tersedia, buka sumber aslinya: ";const fallback=document.createElement("a");fallback.href="https://www.youtube.com/watch?v="+encodeURIComponent(videoId);fallback.target="_blank";fallback.rel="noopener noreferrer";fallback.textContent="Buka di YouTube ↗";fallback.style.color="#13dc83";fallback.style.fontWeight="700";foot.appendChild(fallback)}
- else{const box=document.createElement("div");box.className="msg";box.innerHTML=m.type==="info"?"<b>Informasi film</b><p>Judul ini sedang kami lengkapi. Kami belum menampilkan pemutar film karena sumber tayang dan izin embed belum dapat diverifikasi. Kami tidak ingin mengarahkan pengunjung ke salinan yang tidak resmi.</p>":"<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";player.appendChild(box);document.getElementById("foot").textContent="ALB345 MOVIE — Your Cinema, Your Experience."}
+ const foot=document.getElementById("foot");foot.textContent="";
+ let embedUrl="";
+ if(m.watchUrl&&isDoodstreamEmbed(m.watchUrl))embedUrl=m.watchUrl;
+ else if(m.video||m.trailer)embedUrl="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(m.video||m.trailer)+"?autoplay=1&rel=0";
+ if(embedUrl){
+  const f=document.createElement("iframe");f.src=embedUrl;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(m.trailer?"Trailer ":"Film ")+m.title;player.appendChild(f);
+  foot.appendChild(document.createTextNode(m.trailer?"Trailer dari kanal promosi. Film penuh belum tentu tersedia. ":"Jika pemutar tidak tersedia, buka sumber video: "));
+  const fallback=document.createElement("a");fallback.href=m.watchUrl||("https://www.youtube.com/watch?v="+encodeURIComponent(m.video||m.trailer));fallback.target="_blank";fallback.rel="noopener noreferrer";fallback.textContent="Buka sumber video ↗";fallback.style.color="#13dc83";fallback.style.fontWeight="700";foot.appendChild(fallback);
+ }else{
+  const box=document.createElement("div");box.className="msg";
+  box.innerHTML=m.type==="info"?"<b>Informasi film</b><p>Judul ini sedang kami lengkapi. Kami belum menampilkan pemutar film karena sumber tayang dan izin embed belum dapat diverifikasi.</p>":"<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";
+  player.appendChild(box);foot.textContent="ALB345 MOVIE — Your Cinema, Your Experience.";
+ }
 }
 function closeModal(){modal.classList.remove("show");player.innerHTML=""}
 document.getElementById("close").onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
 search.oninput=render;document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");filter=b.dataset.filter;render()});
 document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks").classList.toggle("open");document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=()=>document.getElementById("navLinks").classList.remove("open"));
+// Panel admin: login Supabase Auth, lalu verifikasi fungsi admin di database.
+const adminPanel=document.getElementById("adminPanel"),adminLoginBox=document.getElementById("adminLoginBox"),adminWorkspace=document.getElementById("adminWorkspace");
+const adminLoginStatus=document.getElementById("adminLoginStatus"),adminStatus=document.getElementById("adminStatus");
+let editingSlug=null;
+document.getElementById("adminToggle").addEventListener("click",()=>{adminPanel.classList.toggle("show");if(adminPanel.classList.contains("show")){adminPanel.scrollIntoView({behavior:"smooth",block:"start"});verifyAdminSession();}});
+function setAdminMessage(el,msg,bad=false){el.textContent=msg;el.style.color=bad?"#ffaaa3":"#a8cbb5";}
+async function verifyAdminSession(){
+ if(!supabaseClient){setAdminMessage(adminLoginStatus,"Publishable Key belum dipasang atau formatnya salah.",true);return false;}
+ const {data:{session}}=await supabaseClient.auth.getSession();
+ if(!session){adminLoginBox.hidden=false;adminWorkspace.hidden=true;return false;}
+ const {data,error}=await supabaseClient.rpc("is_alb345_admin");
+ if(error||data!==true){await supabaseClient.auth.signOut();adminLoginBox.hidden=false;adminWorkspace.hidden=true;setAdminMessage(adminLoginStatus,"Akun ini belum terdaftar sebagai admin. Periksa admin_users dan fungsi is_alb345_admin().",true);return false;}
+ adminLoginBox.hidden=true;adminWorkspace.hidden=false;adminLoginStatus.textContent="";await loadAdminMovies();return true;
+}
+document.getElementById("adminLoginForm").addEventListener("submit",async e=>{
+ e.preventDefault();setAdminMessage(adminLoginStatus,"Sedang masuk...");
+ if(!supabaseClient){setAdminMessage(adminLoginStatus,"Publishable Key belum dipasang atau formatnya salah.",true);return;}
+ const email=document.getElementById("adminEmail").value.trim(),password=document.getElementById("adminPassword").value;
+ const {error}=await supabaseClient.auth.signInWithPassword({email,password});
+ if(error){setAdminMessage(adminLoginStatus,"Gagal masuk: "+error.message,true);return;}await verifyAdminSession();
+});
+document.getElementById("adminSignOut").addEventListener("click",async()=>{if(supabaseClient)await supabaseClient.auth.signOut();adminLoginBox.hidden=false;adminWorkspace.hidden=true;setAdminMessage(adminLoginStatus,"Anda sudah keluar dari panel admin.");});
+document.getElementById("adminRefresh").addEventListener("click",loadAdminMovies);
+function makeSlug(v){return v.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,150);}
+function resetMovieForm(){editingSlug=null;document.getElementById("movieAdminForm").reset();document.getElementById("admSave").textContent="Simpan Film";}
+document.getElementById("admCancel").addEventListener("click",resetMovieForm);
+async function loadAdminMovies(){
+ if(!supabaseClient)return;const list=document.getElementById("adminMovieList");list.textContent="Memuat daftar film...";
+ const {data,error}=await supabaseClient.from("movies").select("slug,title,year,availability").order("title");
+ if(error){list.textContent="Gagal memuat daftar: "+error.message;return;}list.innerHTML="";
+ (data||[]).forEach(row=>{
+  const item=document.createElement("div");item.className="admin-row";const label=document.createElement("div");
+  const title=document.createElement("b");title.textContent=row.title||row.slug;const sub=document.createElement("small");sub.textContent=(row.year||"")+" · "+(row.availability||"info");label.append(title,sub);
+  const actions=document.createElement("div");actions.className="admin-row-actions";
+  const edit=document.createElement("button");edit.type="button";edit.className="admin-btn";edit.textContent="Edit";edit.onclick=()=>editMovie(row.slug);
+  const del=document.createElement("button");del.type="button";del.className="admin-btn danger";del.textContent="Hapus";del.onclick=()=>deleteMovie(row.slug,row.title);
+  actions.append(edit,del);item.append(label,actions);list.append(item);
+ });if(!data?.length)list.textContent="Belum ada film di database.";
+}
+async function editMovie(slug){
+ const {data,error}=await supabaseClient.from("movies").select("*").eq("slug",slug).single();
+ if(error){setAdminMessage(adminStatus,"Gagal membuka film: "+error.message,true);return;}editingSlug=slug;
+ document.getElementById("admTitle").value=data.title||"";document.getElementById("admYear").value=data.year||"";
+ document.getElementById("admGenre").value=data.genre||"";document.getElementById("admDuration").value=data.duration_minutes||"";
+ document.getElementById("admPosterUrl").value=data.poster_url||"";document.getElementById("admSynopsis").value=data.synopsis||"";
+ document.getElementById("admTrailer").value=data.trailer_url||"";document.getElementById("admWatch").value=data.watch_url||"";
+ document.getElementById("admAvailability").value=data.availability||"info";document.getElementById("admSave").textContent="Simpan Perubahan";
+ document.getElementById("movieAdminForm").scrollIntoView({behavior:"smooth",block:"center"});
+}
+async function deleteMovie(slug,title){
+ if(!confirm('Hapus film "'+title+'"?'))return;const {error}=await supabaseClient.from("movies").delete().eq("slug",slug);
+ if(error){setAdminMessage(adminStatus,"Gagal menghapus: "+error.message,true);return;}
+ if(editingSlug===slug)resetMovieForm();setAdminMessage(adminStatus,"Film berhasil dihapus.");await loadAdminMovies();await loadMoviesFromSupabase();
+}
+document.getElementById("movieAdminForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(!supabaseClient){setAdminMessage(adminStatus,"Publishable Key belum dipasang.",true);return;}
+ const title=document.getElementById("admTitle").value.trim(),year=Number(document.getElementById("admYear").value);
+ const slug=editingSlug||makeSlug(title+"-"+year);let posterUrl=document.getElementById("admPosterUrl").value.trim();
+ const file=document.getElementById("admPosterFile").files[0];setAdminMessage(adminStatus,"Sedang menyimpan film...");
+ try{
+  if(file){
+   if(!file.type.startsWith("image/"))throw new Error("File poster harus berupa gambar.");
+   if(file.size>5*1024*1024)throw new Error("Ukuran poster maksimal 5 MB.");
+   const ext=(file.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,"")||"jpg";
+   const path="posters/"+Date.now()+"-"+Math.random().toString(36).slice(2,8)+"."+ext;
+   const {error:uploadError}=await supabaseClient.storage.from("movie-posters").upload(path,file,{upsert:false,contentType:file.type});
+   if(uploadError)throw uploadError;posterUrl=supabaseClient.storage.from("movie-posters").getPublicUrl(path).data.publicUrl;
+  }
+  const payload={slug,title,year,genre:document.getElementById("admGenre").value.trim(),
+   duration_minutes:Number(document.getElementById("admDuration").value)||null,poster_url:posterUrl||null,
+   synopsis:document.getElementById("admSynopsis").value.trim()||null,trailer_url:document.getElementById("admTrailer").value.trim()||null,
+   watch_url:document.getElementById("admWatch").value.trim()||null,availability:document.getElementById("admAvailability").value};
+  const {error}=await supabaseClient.from("movies").upsert(payload,{onConflict:"slug"});if(error)throw error;
+  setAdminMessage(adminStatus,"Film berhasil disimpan ke Supabase.");resetMovieForm();await loadAdminMovies();await loadMoviesFromSupabase();
+ }catch(error){console.error(error);setAdminMessage(adminStatus,"Gagal menyimpan: "+error.message,true);}
+});
+if(supabaseClient){supabaseClient.auth.onAuthStateChange((_event,session)=>{if(!session){adminLoginBox.hidden=false;adminWorkspace.hidden=true;}});}
+
+
 document.getElementById("year").textContent=new Date().getFullYear();render();loadMoviesFromSupabase();
 </script>
 </body>
