@@ -182,7 +182,7 @@ const grid=document.getElementById("grid"),search=document.getElementById("searc
 // Tempel Publishable key dari Supabase pada SUPABASE_PUBLISHABLE_KEY.
 // Jangan pernah memasukkan Secret key atau password database ke file website.
 const SUPABASE_URL = "https://qvbilbkbhoruztqisdoa.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
+const SUPABASE_PUBLISHABLE_KEY = "sb_secret_5_pfafqopOVBoXAfz6Gt2Q_LpQwAdsP";
 async function loadMoviesFromSupabase(){
  const status=document.getElementById("dbStatus");
  if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY==="TEMPEL_PUBLISHABLE_KEY_DI_SINI"){
@@ -258,68 +258,14 @@ function render(){
   const h=document.createElement("h3");h.textContent=m.title;
   const meta=document.createElement("div");meta.className="meta";meta.textContent=m.genre+" • "+m.year+(m.duration?" • "+Math.floor(m.duration/60)+"j "+(m.duration%60?m.duration%60+"m":""):"");
   const desc=document.createElement("div");desc.className="desc";desc.textContent=m.desc;
-  const isDoodEmbed=isDoodstreamEmbed(m.watchUrl);
-  let btn;if(m.watchUrl && !isDoodEmbed){btn=document.createElement("a");btn.href=m.watchUrl;btn.target="_blank";btn.rel="noopener noreferrer";btn.className="play external";btn.textContent="▶ Tonton di Sumber Lain ↗";}else{btn=document.createElement("button");btn.className="play"+(m.trailer?" trailer":(m.type!=="available"?" soon":""));btn.textContent=isDoodEmbed?"▶ Tonton Film":(m.trailer?"▶ Tonton Trailer":(m.type==="available"?"▶ Tonton Sekarang":(m.type==="info"?"Lihat Info Film":"Segera Hadir")));btn.onclick=()=>openMovie(m);}
+  let btn;if(m.watchUrl){btn=document.createElement("a");btn.href=m.watchUrl;btn.target="_blank";btn.rel="noopener noreferrer";btn.className="play external";btn.textContent="▶ Tonton di Sumber Lain ↗";}else{btn=document.createElement("button");btn.className="play"+(m.trailer?" trailer":(m.type!=="available"?" soon":""));btn.textContent=m.trailer?"▶ Tonton Trailer":(m.type==="available"?"▶ Tonton Sekarang":(m.type==="info"?"Lihat Info Film":"Segera Hadir"));btn.onclick=()=>openMovie(m);}
   info.append(h,meta,desc,btn);card.append(poster,info);grid.appendChild(card);
  });
 }
-function isDoodstreamEmbed(url){
- if(!url) return false;
- try{
-  const u=new URL(url);
-  const allowedHosts=["playmogo.com","www.playmogo.com","doodstream.com","www.doodstream.com","dood.ws","dood.to","dood.pm"];
-  return allowedHosts.includes(u.hostname.toLowerCase()) && /^\/e\/[a-zA-Z0-9]+\/?$/.test(u.pathname);
- }catch(e){return false}
-}
 function openMovie(m){
- modal.classList.add("show");
- document.getElementById("modalTitle").textContent=m.title;
- player.innerHTML="";
- const foot=document.getElementById("foot");
- foot.textContent="";
- if(isDoodstreamEmbed(m.watchUrl)){
-  const f=document.createElement("iframe");
-  f.src=m.watchUrl;
-  f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
-  f.allowFullscreen=true;
-  f.referrerPolicy="strict-origin-when-cross-origin";
-  f.loading="lazy";
-  f.title="Pemutar video "+m.title;
-  player.appendChild(f);
-  foot.textContent="Video diputar melalui embed DoodStream. Jika pemutar tidak tampil, buka sumber video: ";
-  const fallback=document.createElement("a");
-  fallback.href=m.watchUrl;
-  fallback.target="_blank";
-  fallback.rel="noopener noreferrer";
-  fallback.textContent="Buka video ↗";
-  fallback.style.color="#13dc83";
-  fallback.style.fontWeight="700";
-  foot.appendChild(fallback);
- }else if(m.video||m.trailer){
-  const videoId=m.video||m.trailer;
-  const f=document.createElement("iframe");
-  f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(videoId)+"?autoplay=1&rel=0";
-  f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
-  f.allowFullscreen=true;
-  f.referrerPolicy="strict-origin-when-cross-origin";
-  f.title=(m.trailer?"Trailer ":"Film ")+m.title;
-  player.appendChild(f);
-  foot.textContent=m.trailer?"Trailer dari kanal promosi YouTube. Film penuh belum tersedia di ALB345 MOVIE. ":"Video dari YouTube. Jika pemutar tidak tersedia, buka sumber aslinya: ";
-  const fallback=document.createElement("a");
-  fallback.href="https://www.youtube.com/watch?v="+encodeURIComponent(videoId);
-  fallback.target="_blank";
-  fallback.rel="noopener noreferrer";
-  fallback.textContent="Buka di YouTube ↗";
-  fallback.style.color="#13dc83";
-  fallback.style.fontWeight="700";
-  foot.appendChild(fallback);
- }else{
-  const box=document.createElement("div");
-  box.className="msg";
-  box.innerHTML=m.type==="info"?"<b>Informasi film</b><p>Judul ini sedang kami lengkapi. Kami belum menampilkan pemutar film karena sumber tayang dan izin embed belum dapat diverifikasi. Kami tidak ingin mengarahkan pengunjung ke salinan yang tidak resmi.</p>":"<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";
-  player.appendChild(box);
-  foot.textContent="ALB345 MOVIE — Your Cinema, Your Experience.";
- }
+ modal.classList.add("show");document.getElementById("modalTitle").textContent=m.title;player.innerHTML="";
+ if(m.video||m.trailer){const videoId=m.video||m.trailer;const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(videoId)+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(m.trailer?"Trailer ":"Film ")+m.title;player.appendChild(f);const foot=document.getElementById("foot");foot.textContent=m.trailer?"Trailer dari kanal promosi YouTube. Film penuh belum tersedia di ALB345 MOVIE. ":"Video dari YouTube. Jika pemutar tidak tersedia, buka sumber aslinya: ";const fallback=document.createElement("a");fallback.href="https://www.youtube.com/watch?v="+encodeURIComponent(videoId);fallback.target="_blank";fallback.rel="noopener noreferrer";fallback.textContent="Buka di YouTube ↗";fallback.style.color="#13dc83";fallback.style.fontWeight="700";foot.appendChild(fallback)}
+ else{const box=document.createElement("div");box.className="msg";box.innerHTML=m.type==="info"?"<b>Informasi film</b><p>Judul ini sedang kami lengkapi. Kami belum menampilkan pemutar film karena sumber tayang dan izin embed belum dapat diverifikasi. Kami tidak ingin mengarahkan pengunjung ke salinan yang tidak resmi.</p>":"<b>Segera Hadir di ALB345 MOVIE</b><p>Kami sedang menyiapkan informasi dan sumber tontonan yang sesuai untuk judul ini. Silakan kunjungi kembali nanti.</p>";player.appendChild(box);document.getElementById("foot").textContent="ALB345 MOVIE — Your Cinema, Your Experience."}
 }
 function closeModal(){modal.classList.remove("show");player.innerHTML=""}
 document.getElementById("close").onclick=closeModal;modal.onclick=e=>{if(e.target===modal)closeModal()};document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
@@ -328,4 +274,4 @@ document.getElementById("menuBtn").onclick=()=>document.getElementById("navLinks
 document.getElementById("year").textContent=new Date().getFullYear();render();loadMoviesFromSupabase();
 </script>
 </body>
- </html>
+</html>
