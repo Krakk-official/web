@@ -13,7 +13,7 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 .logo b{font-size:21px}
 .logo b span{color:#ffcc00}
 .logo small{font-size:10px;color:#aaa;letter-spacing:2px}
-.live{background:#ff2d55;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:bold}
+.date-badge{background:#ffcc00;color:#000;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:bold}
 .banner{margin:14px 16px;background:linear-gradient(135deg,#ff5722,#ff9800,#ffcc00);border-radius:16px;padding:20px;color:#000}
 .banner h1{font-size:27px;line-height:1.1}
 .banner p{font-size:13px;margin-top:6px;font-weight:600}
@@ -54,7 +54,7 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 
 <div class="top">
 <div class="logo"><div class="logo-icon">A3</div><div><b>AL<span>345</span></b><br><small>KODE REDEEM HARI INI</small></div></div>
-<div class="live">● LIVE</div>
+<div class="date-badge">5 DES 2026</div>
 </div>
 
 <div class="banner">
@@ -66,9 +66,9 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 <div class="search"><input id="cari" oninput="tampil()" placeholder="🔍 Cari kode / hadiah..."></div>
 
 <div class="tabs">
-<button id="btnFF" class="active" onclick="setFilter('FF')">🔥 FREE FIRE</button>
+<button id="btnFF" onclick="setFilter('FF')">🔥 FREE FIRE</button>
 <button id="btnML" onclick="setFilter('ML')">💜 MLBB</button>
-<button id="btnALL" onclick="setFilter('ALL')">SEMUA</button>
+<button id="btnALL" class="active" onclick="setFilter('ALL')">SEMUA</button>
 </div>
 
 <div class="list" id="list" style="margin-top:12px"></div>
@@ -86,9 +86,8 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 <script>
 // ==========================================================
 // INI SATU-SATUNYA TEMPAT KAMU GANTI KODE TIAP HARI
-// Cara ganti: Buka file ini di GitHub > Pencet pensil (Edit)
+// Buka file ini di GitHub > Pencet pensil (Edit)
 // Ganti tulisan di dalam tanda " " ini aja, lalu Save.
-// Semua pengunjung akan liat kode yang sama kayak kamu.
 // ==========================================================
 let data = [
   {game:'FF', code:'FFK7XC8P0N3M', reward:'Weapon Loot Crate & Gold Voucher', time:'Update Hari Ini'},
@@ -103,7 +102,7 @@ let data = [
 // ==========================================================
 // JANGAN UBAH APA-APA DI BAWAH INI
 // ==========================================================
-let filter='FF';
+let filter='ALL';
 function tampil(){
  let q=(document.getElementById('cari').value||'').toLowerCase();
  let list=document.getElementById('list'); list.innerHTML='';
