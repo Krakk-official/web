@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AL345 - Kode Redeem FF & ML Hari Ini</title>
+<title>AL345 - Kode Redeem FF, ML, PUBG, Roblox, Genshin, HSR Hari Ini</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#08080f;color:#fff;padding-bottom:30px}
@@ -18,20 +18,24 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 .banner h1{font-size:27px;line-height:1.1}
 .banner p{font-size:13px;margin-top:6px;font-weight:600}
 .banner button{margin-top:12px;background:#000;color:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
-.tabs{display:flex;gap:8px;padding:0 16px}
-.tabs button{flex:1;padding:12px;border:none;border-radius:12px;font-weight:bold;cursor:pointer;font-size:13px}
-#btnFF.active{background:#ff5722;color:#fff}
-#btnML.active{background:#7b1fa2;color:#fff}
-#btnALL.active{background:#ffcc00;color:#000}
+.event{margin:0 16px 14px;background:#ffe600;color:#000;padding:13px;border-radius:14px;text-align:center;font-weight:bold;font-size:13px;line-height:1.5}
+.tabs{display:flex;gap:8px;padding:0 16px;flex-wrap:wrap}
+.tabs button{flex:1;padding:12px 8px;border:none;border-radius:12px;font-weight:bold;cursor:pointer;font-size:12px;min-width:30%}
+.tabs button.active{background:#ffcc00;color:#000}
 .tabs button:not(.active){background:#1a1a2e;color:#aaa}
 .search{padding:12px 16px}
 .search input{width:100%;background:#141427;border:1px solid #26264a;color:#fff;padding:13px;border-radius:12px;font-size:14px;outline:none}
 .list{padding:0 16px}
 .card{background:#17172c;border:1px solid #2a2a4a;border-radius:16px;padding:0;margin-bottom:14px;overflow:hidden}
 .card-top{padding:14px;display:flex;gap:12px;align-items:center}
-.card-img{width:58px;height:58px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:28px}
+.card-img{width:58px;height:58px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
 .card-img.ff{background:linear-gradient(135deg,#ff5722,#ff9800)}
 .card-img.ml{background:linear-gradient(135deg,#7b1fa2,#b388ff)}
+.card-img.pubg{background:linear-gradient(135deg,#f57c00,#ffca28)}
+.card-img.roblox{background:linear-gradient(135deg,#e53935,#ff7043)}
+.card-img.genshin{background:linear-gradient(135deg,#2196f3,#00bcd4)}
+.card-img.hsr{background:linear-gradient(135deg,#9c27b0,#e91e63)}
+.card-img.ffmax{background:linear-gradient(135deg,#ff1744,#ff9100)}
 .card-info{flex:1}
 .card-info b{font-size:14px}
 .card-info span{font-size:11px;color:#aaa;display:block}
@@ -46,6 +50,8 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 .btn-copy.done{background:#ffcc00;color:#000}
 .info{margin:14px 16px;background:#141427;border:1px solid #26264a;padding:14px;border-radius:14px;font-size:12.5px;color:#aaa;line-height:1.7}
 .info b{color:#fff}
+.mabar{margin:14px 16px;background:#111;color:#fff;padding:16px;border-radius:14px;text-align:center;line-height:1.7;font-size:13px;border:1px solid #333}
+.mabar b{color:#ffe600}
 .footer{text-align:center;color:#555;font-size:11px;padding:18px;line-height:1.6}
 .empty{text-align:center;color:#777;padding:25px}
 </style>
@@ -59,16 +65,26 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 
 <div class="banner">
 <h1>KODE REDEEM<br>HARI INI</h1>
-<p>FF & ML • Gratis • Update Tiap Pagi • Tinggal Pencet COPY</p>
+<p>FF • ML • PUBG • ROBLOX • GENSHIN • HSR • FF MAX • Gratis • Update Tiap Pagi</p>
 <button onclick="document.getElementById('list').scrollIntoView({behavior:'smooth'})">LIHAT KODE ↓</button>
+</div>
+
+<div class="event">
+🔥 EVENT HARI INI: FF x BEN 10 - HERO TIME SAMPAI 29 DES! Klaim kode di bawah, jangan sampe telat!<br>
+💎 CARA DAPET SKIN GRATIS: Klaim semua kode di halaman ini tiap jam 07.00
 </div>
 
 <div class="search"><input id="cari" oninput="tampil()" placeholder="🔍 Cari kode / hadiah..."></div>
 
 <div class="tabs">
-<button id="btnFF" onclick="setFilter('FF')">🔥 FREE FIRE</button>
-<button id="btnML" onclick="setFilter('ML')">💜 MLBB</button>
-<button id="btnALL" class="active" onclick="setFilter('ALL')">SEMUA</button>
+<button onclick="setFilter('ALL')" id="btnALL" class="active">SEMUA</button>
+<button onclick="setFilter('FF')" id="btnFF">🔥 FF</button>
+<button onclick="setFilter('ML')" id="btnML">💜 MLBB</button>
+<button onclick="setFilter('PUBG')" id="btnPUBG">🎯 PUBG</button>
+<button onclick="setFilter('ROBLOX')" id="btnROBLOX">🧱 ROBLOX</button>
+<button onclick="setFilter('GENSHIN')" id="btnGENSHIN">🌸 GENSHIN</button>
+<button onclick="setFilter('HSR')" id="btnHSR">🚀 HSR</button>
+<button onclick="setFilter('FFMAX')" id="btnFFMAX">🔥 FF MAX</button>
 </div>
 
 <div class="list" id="list" style="margin-top:12px"></div>
@@ -76,19 +92,22 @@ body{background:#08080f;color:#fff;padding-bottom:30px}
 <div class="info">
 <b>✅ CARA KLAIM:</b><br>
 1. Pencet <b>COPY KODE</b><br>
-2. FF: <b>reward.ff.garena.com</b> | ML: <b>m.mobilelegends.com/en/codexchange</b><br>
-3. Login, tempel, Redeem, cek Mailbox di game<br><br>
+2. FF / FF MAX: <b>reward.ff.garena.com</b> | ML: <b>m.mobilelegends.com/en/codexchange</b><br>
+3. PUBG: <b>pubgmobile.com/redeem</b> | ROBLOX: <b>roblox.com/redeem</b><br>
+4. GENSHIN / HSR: <b>Web HoYoverse / Menu Settings > Account > Redeem</b><br>
+5. Login, tempel, Redeem, cek Mailbox di game<br><br>
 <b>⚠️ AL345 TIDAK PERNAH MINTA PASSWORD.</b> Kalau gagal, coba kode lain / balik besok.
 </div>
 
-<div class="footer">© 2026 AL345 • Kode Redeem FF & ML Hari Ini<br>Bukan situs resmi Garena / Moonton.</div>
+<div class="mabar">
+🎮 <b>MABAR AL345 TIAP MALAM MINGGU JAM 20.00 WIB</b><br>
+FF + ML + PUBG - Komen ID kamu di TikTok @al345 biar di-invite!<br>
+<b>NEXT MABAR: MINGGU, 7 DES 2026 - 20.00 WIB</b>
+</div>
+
+<div class="footer">© 2026 AL345 • Kode Redeem Hari Ini<br>Bukan situs resmi Garena / Moonton / Krafton / Roblox / HoYoverse.</div>
 
 <script>
-// ==========================================================
-// INI SATU-SATUNYA TEMPAT KAMU GANTI KODE TIAP HARI
-// Buka file ini di GitHub > Pencet pensil (Edit)
-// Ganti tulisan di dalam tanda " " ini aja, lalu Save.
-// ==========================================================
 let data = [
   {game:'FF', code:'FFK7XC8P0N3M', reward:'Weapon Loot Crate & Gold Voucher', time:'Update Hari Ini'},
   {game:'FF', code:'FA3S7D5F1G9H', reward:'Bundle Trial / Skin Fragment', time:'Update Hari Ini'},
@@ -98,11 +117,33 @@ let data = [
   {game:'ML', code:'es721azy3', reward:'1000 Diamond + 10 Miracle Summon Scroll', time:'Update Hari Ini'},
   {game:'ML', code:'k0m3fvyza', reward:'1000 Diamond + 10 Miracle Summon Scroll', time:'Update Hari Ini'},
   {game:'ML', code:'HOLAMLBB', reward:'Khusus Pemain Baru', time:'Update Hari Ini'},
+  {game:'PUBG', code:'PGMB20', reward:'3.000 Silver Fragments', time:'Update Hari Ini'},
+  {game:'PUBG', code:'PUBGGAMECODECITY', reward:'1.000 UC', time:'Update Hari Ini'},
+  {game:'PUBG', code:'CMCKZBZBAW', reward:'Sea Breeze Mythic Voucher', time:'Update Hari Ini'},
+  {game:'PUBG', code:'PUBGMBGCCTODAY', reward:'Random Top Weapon Skin', time:'Update Hari Ini'},
+  {game:'PUBG', code:'PUBGMOBGIFTFREE', reward:'Elite Royale Pass Voucher', time:'Update Hari Ini'},
+  {game:'PUBG', code:'DCLLZEJTZ3RS', reward:'In-Game Supply Bundle', time:'Update Hari Ini'},
+  {game:'PUBG', code:'DCLLZEJUZBM8', reward:'Classic Crate + Outfit Bundle', time:'Update Hari Ini'},
+  {game:'PUBG', code:'CLPOZEZVEG', reward:'20 Challenge Points', time:'Update Hari Ini'},
+  {game:'ROBLOX', code:'SPIDERCOLA', reward:'Spider Cola Shoulder Pet', time:'Update Hari Ini'},
+  {game:'ROBLOX', code:'FREENGNBOI', reward:'Nguyen Boi Bundle - Coba Dulu', time:'Update Hari Ini'},
+  {game:'ROBLOX', code:'TWEETROBLOX', reward:'The Bird Says Accessory', time:'Update Hari Ini'},
+  {game:'GENSHIN', code:'THEWORLDSHELOVES', reward:'100 Primogems + 10 Mystic Ore - EXP 7 DES!', time:'Update Hari Ini'},
+  {game:'GENSHIN', code:'CRYOARCHONAFS', reward:'100 Primogems + 5 Hero Wit - EXP 7 DES!', time:'Update Hari Ini'},
+  {game:'GENSHIN', code:'THEHEADMAID', reward:'100 Primogems + 50.000 Mora - EXP 7 DES!', time:'Update Hari Ini'},
+  {game:'GENSHIN', code:'GENSHINGIFT', reward:'50 Primogems + 3 Hero Wit', time:'Update Hari Ini'},
+  {game:'HSR', code:'STARRAILGIFT', reward:'50 Stellar Jade + 10K Credits', time:'Update Hari Ini'},
+  {game:'HSR', code:'OMEGA', reward:'60 Stellar Jade + 1 Fuel', time:'Update Hari Ini'},
+  {game:'HSR', code:'CREATIONNYMPH', reward:'60 Stellar Jade + 1 Fuel', time:'Update Hari Ini'},
+  {game:'HSR', code:'AeonAha', reward:'3 Traveler Guide + 2 Aeon Balloon', time:'Update Hari Ini'},
+  {game:'FFMAX', code:'FFK7XC8P0N3M', reward:'Weapon Loot Crate & Gold Voucher', time:'Update Hari Ini'},
+  {game:'FFMAX', code:'FFR4G3HM5YJN', reward:'Weapon Loot Crate', time:'Update Hari Ini'},
+  {game:'FFMAX', code:'6KWMFJVMQQYG', reward:'Diamond Voucher', time:'Update Hari Ini'},
+  {game:'FFMAX', code:'FK3J9H5G1F7D', reward:'Skin / Voucher', time:'Update Hari Ini'},
 ];
-// ==========================================================
-// JANGAN UBAH APA-APA DI BAWAH INI
-// ==========================================================
 let filter='ALL';
+let gameName={FF:'FREE FIRE',ML:'MOBILE LEGENDS',PUBG:'PUBG MOBILE',ROBLOX:'ROBLOX',GENSHIN:'GENSHIN IMPACT',HSR:'HONKAI STAR RAIL',FFMAX:'FREE FIRE MAX'};
+let gameEmoji={FF:'🔥',ML:'💜',PUBG:'🎯',ROBLOX:'🧱',GENSHIN:'🌸',HSR:'🚀',FFMAX:'🔥'};
 function tampil(){
  let q=(document.getElementById('cari').value||'').toLowerCase();
  let list=document.getElementById('list'); list.innerHTML='';
@@ -110,7 +151,7 @@ function tampil(){
  if(show.length===0){ list.innerHTML='<div class="empty">Belum ada kode. Cek lagi nanti.</div>'; return; }
  show.forEach(d=>{
   let div=document.createElement('div'); div.className='card';
-  div.innerHTML=`<div class="card-top"><div class="card-img ${d.game==='FF'?'ff':'ml'}">${d.game==='FF'?'🔥':'💜'}</div><div class="card-info"><b>${d.game==='FF'?'FREE FIRE':'MOBILE LEGENDS'}</b><span>AL345 • ${d.time||''}</span></div><span class="tag hot">🔥 HOT</span> <span class="tag new">BARU</span></div><div class="card-body"><div class="code">${d.code}</div><div class="reward">🎁 ${d.reward}</div><div class="meta">Status: Masih Aktif • Kuota Terbatas</div><button class="btn-copy" onclick="copyKode(this,'${d.code}')">📋 COPY KODE</button></div>`;
+  div.innerHTML=`<div class="card-top"><div class="card-img ${d.game.toLowerCase()}">${gameEmoji[d.game]||'🎁'}</div><div class="card-info"><b>${gameName[d.game]||d.game}</b><span>AL345 • ${d.time||''}</span></div><span class="tag hot">🔥 HOT</span> <span class="tag new">BARU</span></div><div class="card-body"><div class="code">${d.code}</div><div class="reward">🎁 ${d.reward}</div><div class="meta">Status: Masih Aktif • Kuota Terbatas</div><button class="btn-copy" onclick="copyKode(this,'${d.code}')">📋 COPY KODE</button></div>`;
   list.appendChild(div);
  });
 }
@@ -119,7 +160,7 @@ function copyKode(btn,k){
  btn.innerText='✅ BERHASIL DI-COPY!'; btn.classList.add('done');
  setTimeout(()=>{btn.innerText='📋 COPY KODE'; btn.classList.remove('done')},2000);
 }
-function setFilter(g){ filter=g; document.getElementById('btnFF').className=g==='FF'?'active':''; document.getElementById('btnML').className=g==='ML'?'active':''; document.getElementById('btnALL').className=g==='ALL'?'active':''; tampil(); }
+function setFilter(g){ filter=g; ['ALL','FF','ML','PUBG','ROBLOX','GENSHIN','HSR','FFMAX'].forEach(x=>{let b=document.getElementById('btn'+x); if(b) b.className=g===x?'active':'';}); tampil(); }
 tampil();
 </script>
 </body>
