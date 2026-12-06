@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:07:03.106548+00:00",
+  "generatedAt": "2026-12-06T17:21:32.849052+00:00",
   "items": [
     {
       "game": "ROBLOX",
@@ -7,7 +7,7 @@
       "summary": "Welcome to the Roblox Developer Forum! The Developer Forum is a space for both new and experienced Roblox developers and creators to discuss all things related to creating on Roblox, from official product announcements …",
       "date": "2024-09-24T17:25:21.333000+00:00",
       "url": "https://devforum.roblox.com/t/roblox-developer-forum-rules-international-communities/3170997",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -16,7 +16,7 @@
       "summary": "Product announcements, news, community spotlights, and other updates from Roblox Staff. Who can post here? Only Roblox staff members can create topics in this category. All Members of the forum can reply to the topics …",
       "date": "2016-08-03T17:30:00.628000+00:00",
       "url": "https://devforum.roblox.com/t/about-the-updates-category/27616",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -25,7 +25,7 @@
       "summary": ":star: Check out our Updates page in Creator Hub where you can find a scrollable changelog of all product announcements and updates, updated in real time. Betas and Tests [Studio Beta] Fitting Maps: Keep Your Layered …",
       "date": "2026-12-04T23:32:31.175000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -34,7 +34,7 @@
       "summary": "Hi Creators! We’re excited to announce the Studio Beta for ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects! Creating expressive, living particle effects like flickering flames, swirling energ…",
       "date": "2026-12-06T15:36:17.431000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -43,7 +43,7 @@
       "summary": "Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authentication on the Invent…",
       "date": "2026-12-05T02:48:54.068000+00:00",
       "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -52,7 +52,7 @@
       "summary": "Hi Creators, Today, we’re launching Fitting Maps as a Studio Beta, which let you control how your layered clothing and accessories fit across different avatar bodies. You mark which parts of an item follow the body a…",
       "date": "2026-12-04T21:39:47.123000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -61,7 +61,7 @@
       "summary": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permi…",
       "date": "2026-12-06T07:24:45.213000+00:00",
       "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -70,7 +70,7 @@
       "summary": "Hi Creators, We’re introducing seven new options to Enum.ImageCombineType for EditableImage: Darken: Keep the darker of the source and destination values for each channel. Lighten: Keep the lighter of the source…",
       "date": "2026-12-05T18:55:56.734000+00:00",
       "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -79,7 +79,7 @@
       "summary": "Hi Creators, We’re launching MarketplaceService:PromptVIPServerPurchase(), which lets you offer private servers to players at the moment they want one, without them leaving your game. Starting today, you can trigger a…",
       "date": "2026-12-06T00:16:06.734000+00:00",
       "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -88,11 +88,11 @@
       "summary": "Key Takeaways Signed Distance Fields, Virtual Texturing, and Projected Decals for Terrain are now in Early Access. These updates give you smoother terrain, sharper materials at far distances, and decals that follow terr…",
       "date": "2026-12-06T10:26:22.757000+00:00",
       "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
-      "source": "Roblox Developer Forum — kategori Updates",
+      "source": "Roblox Developer Forum — Updates",
       "label": "UPDATE ROBLOX TERBARU"
     }
   ],
   "sourceErrors": [
-    "Genshin: RuntimeError: sumber tidak mengembalikan item"
+    "Genshin: RuntimeError: https://genshin-feed.com/feed/rss-id-all-articles.xml: feed kosong | https://genshin-feed.com/feed/rss-en-all-articles.xml: feed kosong"
   ]
 }
