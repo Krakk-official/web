@@ -1,0 +1,40 @@
+name: AL345 Auto Update
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: al345-auto-update
+  cancel-in-progress: false
+
+jobs:
+  refresh-game-updates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Ambil berita Genshin dan Roblox
+        run: python scripts/update_game_data.py
+
+      - name: Simpan data terbaru ke GitHub
+        run: |
+          if [[ -n "$(git status --porcelain data/game-updates.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/game-updates.json
+            git commit -m "chore: refresh AL345 game updates"
+            git push
+          else
+            echo "Tidak ada perubahan data."
+          fi
