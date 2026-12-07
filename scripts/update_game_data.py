@@ -272,7 +272,7 @@ def update_roblox_trending():
         }
         print("PERINGATAN Roblox trending: " + payload["sourceError"])
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 def main():
     old = {"items": []}
@@ -319,7 +319,7 @@ def main():
                 continue
         except (TypeError, ValueError):
             continue
-        normalized_title = re.sub(r"\\s+", " ", item.get("title", "").lower()).strip()
+        normalized_title = re.sub(r"\s+", " ", item.get("title", "").lower()).strip()
         key = (item.get("game"), normalized_title)
         if key not in seen:
             seen.add(key)
