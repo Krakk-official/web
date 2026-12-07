@@ -297,7 +297,7 @@ def apply_reports(payload, reports, now=None):
         "errors": payload.get("_scan_errors", []),
         "newCandidates": added,
         "updatedCandidates": updated,
-        "rule": "Kode baru hanya ditambahkan bila muncul di minimal dua sumber; semua kandidat tetap BELUM TERVERIFIKASI."
+        "rule": "Kandidat umumnya perlu dua sumber; sumber tunggal segar yang disetujui (Pocket Gamer Genshin dan FFAPKDownload) hanya menambah status DIRAGUKAN. Tidak ada kode yang otomatis ditandai AKTIF."
     }
     payload.pop("_scan_status", None)
     payload.pop("_scan_errors", None)
