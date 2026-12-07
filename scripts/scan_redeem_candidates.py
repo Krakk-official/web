@@ -209,11 +209,18 @@ def scan_google_news(source, reports, errors, fetcher, now):
             continue
         active, expired = extract_section_codes(article_html, source["pattern"])
         description = clean_text(item.findtext("description") or "")
+        article_text = clean_text(article_html)
+        token_pattern = re.compile(source["pattern"])
         description_codes = {
-            code for code in re.compile(source["pattern"]).findall(description)
+            code for code in token_pattern.findall(description)
+            if code.lower() not in STOPWORDS and not code.isdigit()
+        }
+        article_codes = {
+            code for code in token_pattern.findall(article_text)
             if code.lower() not in STOPWORDS and not code.isdigit()
         }
         active.update(description_codes)
+        active.update(article_codes)
         key = (source["game"], source.get("experience", ""))
         bucket = reports.setdefault(key, {})
         for code in active:
