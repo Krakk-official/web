@@ -6,7 +6,7 @@ import json
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
@@ -240,7 +240,21 @@ def main():
     seen = set()
     unique = []
 
+    cutoff = datetime.now(timezone.utc) - timedelta(days=180)
+
     for item in items:
+        # Never publish stale or undated entries as current game updates.
+        try:
+            published = datetime.fromisoformat(
+                str(item.get("date", "")).replace("Z", "+00:00")
+            )
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=timezone.utc)
+            if published < cutoff:
+                continue
+        except (TypeError, ValueError):
+            continue
+
         key = (item.get("game"), item.get("url"))
 
         if key not in seen:
@@ -261,6 +275,11 @@ def main():
     )
 
     print("Total data tersimpan:", len(unique[:20]))
+
+    # A green workflow must mean every configured source succeeded.
+    # Keep the successful sources' data, but fail the run if any source failed.
+    if errors:
+        raise SystemExit("Sumber gagal: " + " | ".join(errors))
 
 
 if __name__ == "__main__":
