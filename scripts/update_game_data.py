@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AL345 public game-news updater. No redeem codes are inferred or generated."""
+import http.client
 import json
 import re
 import time
@@ -36,23 +37,31 @@ SOURCES = [
 ]
 
 def fetch(url):
+    """Fetch with retries for rate limits, transient HTTP errors and truncated responses."""
     request = urllib.request.Request(url, headers=HEADERS)
-    for attempt in range(4):
+    last_error = None
+    for attempt in range(5):
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
+            with urllib.request.urlopen(request, timeout=40) as response:
                 return response.read()
         except urllib.error.HTTPError as exc:
+            last_error = exc
             retryable = exc.code == 429 or exc.code in (500, 502, 503, 504)
-            if not retryable or attempt == 3:
+            if not retryable or attempt == 4:
                 raise
             retry_after = exc.headers.get("Retry-After", "")
             try:
                 delay = min(max(int(retry_after), 2), 30)
             except (TypeError, ValueError):
-                delay = 2 ** (attempt + 1)
-            print("HTTP", exc.code, "- ulangi dalam", delay, "detik:", url)
-            time.sleep(delay)
-    raise RuntimeError("fetch retry exhausted")
+                delay = min(2 ** (attempt + 1), 20)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.IncompleteRead) as exc:
+            last_error = exc
+            if attempt == 4:
+                raise
+            delay = min(2 ** (attempt + 1), 20)
+        print("Gangguan jaringan", type(last_error).__name__, "- ulangi dalam", delay, "detik:", url)
+        time.sleep(delay)
+    raise RuntimeError("fetch retry exhausted") from last_error
 
 def clean_html(value, limit=260):
     value = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", value or "", flags=re.I | re.S)
