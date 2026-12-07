@@ -6,8 +6,10 @@ on:
       - ".github/workflows/auto-update.yml"
       - "scripts/update_game_data.py"
       - "scripts/update_redeem_codes.py"
+      - "scripts/scan_redeem_candidates.py"
       - "tests/test_update_game_data.py"
       - "tests/test_update_redeem_codes.py"
+      - "tests/test_scan_redeem_candidates.py"
       - "tests/test_site_script.py"
       - "index.html"
   schedule:
@@ -43,6 +45,9 @@ jobs:
 
       - name: Perbarui status kedaluwarsa kode redeem
         run: python scripts/update_redeem_codes.py
+
+      - name: Cari kandidat kode dari minimal dua sumber publik
+        run: python scripts/scan_redeem_candidates.py
 
       - name: Ambil berita dari sumber yang dikonfigurasi
         run: |
