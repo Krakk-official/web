@@ -21,7 +21,10 @@ STOPWORDS = {
     "added", "listed", "reported", "source", "page", "status", "latest",
     "new", "rewards", "works", "work", "valid", "used", "use", "check",
     "miracle", "summon", "scrolls", "minutes", "minutes", "hours", "days",
-    "beli", "stat", "reset", "boost", "cosmetic", "uncommon", "pack"
+    "beli", "stat", "reset", "boost", "cosmetic", "uncommon", "pack",
+    "choose", "scroll", "press", "enter", "tap", "claim", "click", "open",
+    "start", "select", "settings", "button", "menu", "step", "player",
+    "brazil", "turkiye", "turkey", "global", "regional", "region", "server"
 }
 
 SOURCES = [
