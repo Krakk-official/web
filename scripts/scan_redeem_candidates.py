@@ -5,6 +5,9 @@ import re
 import time
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from urllib.parse import quote_plus, urlparse
 from datetime import datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
@@ -29,8 +32,9 @@ STOPWORDS = {
 }
 
 SOURCES = [
-    {"game": "FF", "name": "Rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
-    {"game": "FF", "name": "SurabayaInside", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
+    {"game": "FF", "name": "Google News FF", "type": "google_news", "query": "Free Fire redeem codes today when:7d", "allowedDomains": ["rival.co.id", "surabayainside.com", "viv.co.id", "journalarta.com", "gadgetbridge.com", "gadgetsnow.indiatimes.com", "gizbot.com", "sundayguardianlive.com", "as.com", "meristation.com"], "pattern": r"\b[A-Z0-9]{12}\b", "maxArticles": 8},
+    {"game": "FF", "name": "rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
+    {"game": "FF", "name": "surabayainside.com", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "ML", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "Dexerto", "url": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "BuffBuff", "url": "https://buffbuff.com/id/blog/mobile-legends-bang-bang-redeem-codes", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
@@ -162,6 +166,62 @@ def extract_page_date(html, now=None):
     return max(candidates) if candidates else None
 
 
+def scan_google_news(source, reports, errors, fetcher, now):
+    query = quote_plus(source["query"])
+    rss_url = "https://news.google.com/rss/search?q=" + query + "&hl=id&gl=ID&ceid=ID:id"
+    rss = fetcher(rss_url)
+    root = ET.fromstring(rss)
+    scanned = 0
+    domains_seen = set()
+    seen_links = set()
+    for item in root.findall(".//item"):
+        source_node = item.find("source")
+        publisher_url = source_node.attrib.get("url", "") if source_node is not None else ""
+        domain = urlparse(publisher_url).netloc.lower().removeprefix("www.")
+        if not domain or not any(domain == allowed or domain.endswith("." + allowed) for allowed in source["allowedDomains"]):
+            continue
+        link = (item.findtext("link") or "").strip()
+        if not link or link in seen_links:
+            continue
+        seen_links.add(link)
+        published = None
+        pub_date = item.findtext("pubDate")
+        if pub_date:
+            try:
+                published = parsedate_to_datetime(pub_date).astimezone(timezone.utc)
+            except (TypeError, ValueError, OverflowError):
+                published = None
+        if published and (now - published).total_seconds() > 14 * 86400:
+            continue
+        try:
+            article_html = fetcher(link)
+        except Exception as exc:
+            errors.append("Google News " + domain + ": " + str(exc))
+            continue
+        page_date = extract_page_date(article_html, now) or published
+        if not page_date or (now - page_date).total_seconds() > 14 * 86400:
+            continue
+        active, expired = extract_section_codes(article_html, source["pattern"])
+        key = (source["game"], source.get("experience", ""))
+        bucket = reports.setdefault(key, {})
+        for code in active:
+            entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+            entry["active"].add(domain)
+            entry["sourceUrls"].append(link)
+        for code in expired:
+            entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+            entry["expired"].add(domain)
+            entry["sourceUrls"].append(link)
+        if active or expired:
+            scanned += 1
+            domains_seen.add(domain)
+    return {
+        "game": source["game"], "experience": source.get("experience", ""),
+        "source": "Google News RSS", "status": "ok" if scanned else "empty",
+        "articlesScanned": scanned, "publishers": sorted(domains_seen)
+    }
+
+
 def scan(sources=None, fetcher=fetch_page, now=None):
     sources = sources or SOURCES
     now = now or datetime.now(timezone.utc)
@@ -171,6 +231,9 @@ def scan(sources=None, fetcher=fetch_page, now=None):
     for source in sources:
         key = (source["game"], source.get("experience", ""))
         try:
+            if source.get("type") == "google_news":
+                status.append(scan_google_news(source, reports, errors, fetcher, now))
+                continue
             html = fetcher(source["url"])
             page_date = extract_page_date(html, now)
             if source.get("requireFreshness"):
