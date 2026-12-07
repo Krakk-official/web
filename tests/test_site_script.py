@@ -60,6 +60,8 @@ class SiteScriptTests(unittest.TestCase):
 
     def test_redeem_code_cards_offer_github_issue_reporting(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('d.status==="aktif"&&d.verified===true', html)
+        self.assertIn("uniqueItems", html)
         self.assertIn("issues/new?title=", html)
         self.assertIn("LAPORKAN KODE INI VIA GITHUB", html)
         self.assertIn("Jangan pernah kirim password atau OTP", html)
