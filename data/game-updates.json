@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:27:37.385514+00:00",
+  "generatedAt": "2026-12-07T14:29:06.716648+00:00",
   "successfulSources": [
     "Free Fire",
     "PUBG Mobile",
@@ -19,7 +19,7 @@
       "name": "MLBB",
       "status": "error",
       "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "PUBG",
@@ -47,7 +47,7 @@
     }
   ],
   "sourceErrors": [
-    "MLBB: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+    "MLBB: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
   ],
   "items": [
     {
