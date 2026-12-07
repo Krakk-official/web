@@ -33,6 +33,10 @@ Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu
 - Kode yang belum bisa dikonfirmasi melalui sumber yang layak tetap diberi label diragukan.
 - Tidak ada jaminan semua kode yang beredar dapat ditemukan atau berhasil ditukar.
 
+## Panel pengelolaan
+
+Tidak ada panel admin web yang mengubah data publik. Tombol STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global disimpan melalui commit ke repository, dan workflow otomatis memperbarui file data.
+
 ## Struktur data
 
 - data/game-updates.json — berita dan pembaruan game.
