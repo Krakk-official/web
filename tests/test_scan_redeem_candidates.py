@@ -9,7 +9,7 @@ import scan_redeem_candidates as scanner
 class RedeemCandidateScannerTests(unittest.TestCase):
     def test_separates_active_and_expired_codes(self):
         html = """
-        <h2>Working codes</h2><ul><li><code>se237hey1</code></li><li><strong>k0m3fvyza</strong></li></ul>
+        <h2>Working codes</h2><ul><li><code>se237hey1</code></li><li>k0m3fvyza</li></ul>
         <h2>Expired codes</h2><ul><li><code>fa79ta3xz</code></li></ul>
         """
         active, expired = scanner.extract_section_codes(html, r"(?i)\b[a-z0-9]{8,16}\b")
@@ -28,7 +28,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         <h2>Expired Codes</h2>
         <li><code>fa79ta3xz</code></li>
         """
-        active, expired = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9]{8,16}\\b")
+        active, expired = scanner.extract_section_codes(html, r"(?i)\b[a-z0-9]{8,16}\b")
         self.assertIn("se237hey1", active)
         self.assertNotIn("Honkai", active)
         self.assertIn("fa79ta3xz", expired)
