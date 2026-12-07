@@ -81,34 +81,50 @@ function renderAdmin(){let el=document.getElementById("adminList");el.innerHTML=
 document.getElementById("globalUpdate").textContent="KODE REDEEM: status dapat berubah dan belum tentu aktif di semua server. Berita game diperbarui otomatis terpisah.";
 async function loadAutoGameUpdates(){
   const status=document.getElementById("autoUpdateStatus"), target=document.getElementById("autoUpdateItems");
+  const groups=[
+    {key:"FF",label:"🔥 FREE FIRE"},
+    {key:"ML",label:"⚔️ MOBILE LEGENDS"},
+    {key:"PUBG",label:"🎯 PUBG MOBILE"},
+    {key:"ROBLOX",label:"🧱 ROBLOX"},
+    {key:"GENSHIN",label:"🌸 GENSHIN IMPACT"},
+    {key:"HSR",label:"🚄 HONKAI STAR RAIL"}
+  ];
   try{
     const response=await fetch("data/game-updates.json? t=".replace(" ","")+Date.now(),{cache:"no-store"});
-    if(!response.ok) throw new Error("Data belum tersedia");
+    if(!response.ok) throw new Error("HTTP "+response.status);
     const payload=await response.json();
     const items=Array.isArray(payload.items)?payload.items:[];
     const errors=Array.isArray(payload.sourceErrors)?payload.sourceErrors:[];
-    if(errors.length){status.textContent="PERINGATAN SUMBER: "+errors.join(" | ");}
-    if(!items.length) throw new Error("Belum ada data terverifikasi dari feed otomatis");
+    const successes=Array.isArray(payload.successfulSources)?payload.successfulSources:[];
     target.textContent="";
-    const groups=[{key:"GENSHIN",label:"🌸 GENSHIN IMPACT"},{key:"ROBLOX",label:"🧱 ROBLOX"}];
+    let rendered=0;
     groups.forEach(group=>{
       const groupItems=items.filter(item=>item.game===group.key);
       if(!groupItems.length)return;
-      const heading=document.createElement("h3");heading.style.cssText="margin:14px 0 10px;color:#ffcc00";heading.textContent=group.label;target.appendChild(heading);
+      const heading=document.createElement("h3");
+      heading.style.cssText="margin:14px 0 10px;color:#ffcc00";
+      heading.textContent=group.label;
+      target.appendChild(heading);
       groupItems.forEach(item=>{
         const card=document.createElement("div");card.className="update-card";
         const label=document.createElement("span");label.className="update-label";label.textContent=item.label||"UPDATE TERBARU";card.appendChild(label);
         const title=document.createElement("h3");title.textContent=item.title||"Pembaruan game";card.appendChild(title);
         const summary=document.createElement("p");summary.textContent=item.summary||"Buka sumber untuk membaca pengumuman lengkap.";card.appendChild(summary);
-        const meta=document.createElement("div");meta.className="meta";meta.textContent=(item.date?item.date+" • ":"")+(item.source||"Sumber publik");card.appendChild(meta);
+        const meta=document.createElement("div");meta.className="meta";
+        const date=item.date?new Date(item.date).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB • ":"";
+        meta.textContent=date+(item.source||"Sumber publik");card.appendChild(meta);
         if(item.url){const link=document.createElement("a");link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Baca sumber ↗";card.appendChild(link);}
-        target.appendChild(card);
+        target.appendChild(card);rendered++;
       });
     });
-    if(target.childElementCount){document.getElementById("staticUpdateFallback").style.display="none";}
+    if(rendered)document.getElementById("staticUpdateFallback").style.display="none";
     const generated=payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"}):"waktu tidak tersedia";
-    status.textContent="Data otomatis terakhir diperbarui: "+generated+" WIB. Sumber: feed berita Genshin dan Roblox Developer Forum.";
-  }catch(error){status.textContent="Data otomatis belum berhasil dimuat. Menampilkan informasi cadangan; coba muat ulang nanti.";}
+    const summary="Feed terakhir diproses: "+generated+" WIB. Sumber berhasil: "+(successes.join(", ")||"tidak ada")+".";
+    status.textContent=errors.length?summary+" PERINGATAN: "+errors.join(" | "):summary;
+    if(!rendered)status.textContent+=" Belum ada artikel yang dapat ditampilkan.";
+  }catch(error){
+    status.textContent="Data otomatis gagal dimuat ("+error.message+"). Informasi cadangan ditampilkan.";
+  }
 }
 loadAutoGameUpdates();
 tampil();
