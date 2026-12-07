@@ -29,6 +29,12 @@ class SiteScriptTests(unittest.TestCase):
             result = subprocess.run([node, "--check", handle.name], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+
+    def test_search_includes_roblox_experience_name(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('String(d.experience||"").toLowerCase().includes(q)', html)
+        self.assertIn('Cari kode / game / hadiah', html)
+
     def test_dynamic_data_sources_are_connected(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
