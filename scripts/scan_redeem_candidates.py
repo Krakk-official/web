@@ -222,7 +222,17 @@ def apply_reports(payload, reports, now=None):
                 continue
             if len(active_sources) < 2:
                 continue
-            source_label = " + ".join(active_sources) + "; laporan pihak ketiga, belum diuji AL345"
+            source_label = "Masih dicantumkan: " + " + ".join(active_sources)
+            if expired_sources:
+                source_label += " | juga masuk daftar kedaluwarsa: " + " + ".join(expired_sources)
+            source_label += "; belum diuji AL345"
+            status_note = (
+                "Sumber berbeda pendapat: masih dicantumkan oleh " + str(len(active_sources)) +
+                " sumber, tetapi masuk daftar kedaluwarsa di " + str(len(expired_sources)) +
+                " sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+                if expired_sources else
+                "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+            )
             if existing:
                 existing["source"] = source_label
                 existing["sourceUrl"] = source_urls[0]
@@ -232,7 +242,7 @@ def apply_reports(payload, reports, now=None):
                 if existing.get("status") != "exp":
                     existing["status"] = "ragu"
                     existing["verified"] = 0
-                    existing["statusNote"] = "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+                    existing["statusNote"] = status_note
                 updated += 1
             else:
                 item = {
@@ -242,7 +252,7 @@ def apply_reports(payload, reports, now=None):
                     "checkedAt": checked, "lastReportedAt": now.isoformat(),
                     "source": source_label, "sourceUrl": source_urls[0],
                     "sourceCount": len(active_sources),
-                    "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+                    "statusNote": status_note
                 }
                 if experience:
                     item["experience"] = experience
