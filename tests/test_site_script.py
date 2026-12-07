@@ -65,6 +65,17 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("Jangan pernah kirim password atau OTP", html)
         self.assertIn("encodeURIComponent", html)
 
+    def test_public_policy_pages_and_crawler_files_exist(self):
+        for name in ("about.html", "privacy.html", "disclaimer.html", "robots.txt", "sitemap.xml"):
+            self.assertTrue((ROOT / name).is_file(), f"{name} must exist")
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="about.html"', html)
+        self.assertIn('href="privacy.html"', html)
+        self.assertIn('href="disclaimer.html"', html)
+        privacy = (ROOT / "privacy.html").read_text(encoding="utf-8").lower()
+        self.assertIn("iklan", privacy)
+        self.assertIn("localstorage", privacy)
+
     def test_dynamic_data_sources_are_connected(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
