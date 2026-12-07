@@ -1,0 +1,49 @@
+{
+  "updatedAt": "2026-12-07T00:00:00Z",
+  "genshin": {
+    "version": "7.3 — The World She Loves",
+    "releaseDate": "2026-12-16",
+    "versionStatus": "Diumumkan resmi",
+    "versionUrl": "https://genshin.hoyoverse.com/m/en/news/detail/167569",
+    "characters": [
+      {
+        "name": "Anastasya",
+        "element": "Cryo",
+        "wish": "Darkest Night Turns to Dawn",
+        "availability": "Setelah update Versi 7.3 pada 16 Desember; fase belum dicantumkan pada pengumuman yang diperiksa.",
+        "url": "https://genshin.hoyoverse.com/m/en/news/detail/167566"
+      },
+      {
+        "name": "Danica",
+        "element": "Electro",
+        "wish": "In the Pale Star's Service",
+        "availability": "Setelah update Versi 7.3 pada 16 Desember; fase belum dicantumkan pada pengumuman yang diperiksa.",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167656"
+      }
+    ],
+    "events": [
+      {
+        "name": "Long Night — Web Event",
+        "start": "2026-12-04",
+        "end": "2026-12-15",
+        "detail": "4–15 Desember 2026, hingga 23:59 UTC+8. Syarat Adventure Rank 1 atau lebih.",
+        "url": "https://www.hoyolab.com/events"
+      },
+      {
+        "name": "Memories of Teyvat",
+        "start": "2026-12-04",
+        "end": "2026-12-18",
+        "detail": "Event komunitas berlangsung 4–18 Desember 2026.",
+        "url": "https://www.hoyolab.com/events"
+      },
+      {
+        "name": "Ley Line Overflow",
+        "start": "2026-12-07",
+        "end": "2026-12-14",
+        "detail": "Hadiah ganda dari Blossoms of Wealth dan Blossoms of Revelation; 7–14 Desember 2026.",
+        "url": "https://www.hoyolab.com/events"
+      }
+    ],
+    "note": "Jadwal banner per fase tidak ditampilkan karena belum tercantum pada pengumuman karakter resmi yang diperiksa."
+  }
+}
