@@ -164,7 +164,7 @@ async function loadAutoGameUpdates(){
     const response=await fetch("data/game-updates.json?t="+Date.now(),{cache:"no-store"});
     if(!response.ok) throw new Error("HTTP "+response.status);
     const payload=await response.json();
-    const items=Array.isArray(payload.items)?payload.items:[];
+    const rawItems=Array.isArray(payload.items)?payload.items:[];const uniqueItems=new Map();rawItems.forEach(item=>{if(!item)return;const key=String(item.game||"")+"|"+String(item.url||"").toLowerCase()+"|"+String(item.title||"").trim().toLowerCase();if(!uniqueItems.has(key))uniqueItems.set(key,item);});const items=Array.from(uniqueItems.values());
     const errors=Array.isArray(payload.sourceErrors)?payload.sourceErrors:[];
     const successes=Array.isArray(payload.successfulSources)?payload.successfulSources:[];
     const sourceStatus=Array.isArray(payload.sourceStatus)?payload.sourceStatus:[];
