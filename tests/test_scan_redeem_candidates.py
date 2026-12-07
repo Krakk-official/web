@@ -61,7 +61,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
             "game": "FF", "name": "Google News FF", "type": "google_news",
             "query": "Free Fire redeem codes when:7d",
             "allowedDomains": ["rival.co.id"],
-            "pattern": r"\\b[A-Z0-9]{12}\\b"
+            "pattern": r"\b[A-Z0-9]{12}\b"
         }
         def fake_fetch(url):
             if "news.google.com/rss/search" in url:
