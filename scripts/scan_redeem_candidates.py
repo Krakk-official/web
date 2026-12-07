@@ -191,7 +191,6 @@ def scan(sources=None, fetcher=fetch_page, now=None):
                 entry["sourceUrls"].append(source["url"])
             for code in expired:
                 entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
-                entry["minSources"] = min(entry.get("minSources", 2), source.get("minSources", 2))
                 entry["expired"].add(source["name"])
                 entry["sourceUrls"].append(source["url"])
             status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "lastUpdated": page_date.date().isoformat() if page_date else "tidak diketahui", "activeCandidates": len(active), "expiredCandidates": len(expired)})
