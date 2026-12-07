@@ -18,6 +18,21 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertIn("fa79ta3xz", expired)
         self.assertNotIn("fa79ta3xz", active)
 
+
+    def test_ignores_navigation_expired_link_and_non_code_bold_titles(self):
+        html = """
+        <nav><a>Expired Codes</a></nav>
+        <h2>Working Codes</h2>
+        <li><code>se237hey1</code></li>
+        <strong>Honkai</strong>
+        <h2>Expired Codes</h2>
+        <li><code>fa79ta3xz</code></li>
+        """
+        active, expired = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9]{8,16}\\b")
+        self.assertIn("se237hey1", active)
+        self.assertNotIn("Honkai", active)
+        self.assertIn("fa79ta3xz", expired)
+
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
