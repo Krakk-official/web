@@ -5,7 +5,7 @@ import re
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
 
@@ -28,6 +28,8 @@ STOPWORDS = {
 }
 
 SOURCES = [
+    {"game": "FF", "name": "Rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
+    {"game": "FF", "name": "SurabayaInside", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "ML", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "Dexerto", "url": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "BuffBuff", "url": "https://buffbuff.com/id/blog/mobile-legends-bang-bang-redeem-codes", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
@@ -40,6 +42,8 @@ SOURCES = [
     {"game": "ROBLOX", "experience": "Grow a Garden", "name": "GuildMeta", "url": "https://guildmeta.com/roblox/grow-a-garden-codes", "pattern": r"(?i)\b[a-z0-9_]{6,20}\b"},
     {"game": "ROBLOX", "experience": "Blade Ball", "name": "RBXScoop", "url": "https://rbxscoop.com/blade-ball/codes/", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
     {"game": "ROBLOX", "experience": "Blade Ball", "name": "Codblox", "url": "https://codblox.com/en/codes/blade-ball", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
+    {"game": "ROBLOX", "experience": "Pet Simulator 99", "name": "RBX Radar", "url": "https://rbxradar.com/codes/pet-simulator-99", "pattern": r"(?i)\b[a-z0-9_-]{5,24}\b", "requireFreshness": True},
+    {"game": "ROBLOX", "experience": "Pet Simulator 99", "name": "BloxArchive", "url": "https://bloxarchive.com/pet-simulator-99-codes", "pattern": r"(?i)\b[a-z0-9_-]{5,24}\b", "requireFreshness": True},
 ]
 
 def clean_text(value):
@@ -117,6 +121,48 @@ def extract_section_codes(html, pattern):
             target.add(code)
     return active, expired
 
+def extract_page_date(html, now=None):
+    """Find the latest non-future date on a code page for freshness checks."""
+    now = now or datetime.now(timezone.utc)
+    text = clean_text(html)
+    candidates = []
+    months = {
+        "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+        "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7,
+        "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+        "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12,
+        "december": 12, "januari": 1, "februari": 2, "maret": 3, "april": 4,
+        "mei": 5, "juni": 6, "juli": 7, "agustus": 8, "september": 9,
+        "oktober": 10, "november": 11, "desember": 12
+    }
+    for match in re.finditer(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", text):
+        try:
+            candidates.append(datetime(int(match.group(1)), int(match.group(2)), int(match.group(3)), tzinfo=timezone.utc))
+        except ValueError:
+            pass
+    for match in re.finditer(r"\b(\d{1,2})[-/](\d{1,2})[-/](20\d{2})\b", text):
+        try:
+            candidates.append(datetime(int(match.group(3)), int(match.group(2)), int(match.group(1)), tzinfo=timezone.utc))
+        except ValueError:
+            pass
+    for match in re.finditer(r"\b([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(20\d{2})\b", text, re.I):
+        month = months.get(match.group(1).lower())
+        if month:
+            try:
+                candidates.append(datetime(int(match.group(3)), month, int(match.group(2)), tzinfo=timezone.utc))
+            except ValueError:
+                pass
+    for match in re.finditer(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b", text, re.I):
+        month = months.get(match.group(2).lower())
+        if month:
+            try:
+                candidates.append(datetime(int(match.group(3)), month, int(match.group(1)), tzinfo=timezone.utc))
+            except ValueError:
+                pass
+    candidates = [date for date in candidates if date <= now + timedelta(days=1)]
+    return max(candidates) if candidates else None
+
+
 def scan(sources=None, fetcher=fetch_page, now=None):
     sources = sources or SOURCES
     now = now or datetime.now(timezone.utc)
@@ -127,6 +173,15 @@ def scan(sources=None, fetcher=fetch_page, now=None):
         key = (source["game"], source.get("experience", ""))
         try:
             html = fetcher(source["url"])
+            page_date = extract_page_date(html, now)
+            if source.get("requireFreshness"):
+                if not page_date:
+                    status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "stale_or_unknown", "message": "tanggal pembaruan halaman tidak ditemukan"})
+                    continue
+                age_days = (now - page_date).total_seconds() / 86400
+                if age_days > 14:
+                    status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "stale", "lastUpdated": page_date.date().isoformat()})
+                    continue
             active, expired = extract_section_codes(html, source["pattern"])
             bucket = reports.setdefault(key, {})
             for code in active:
@@ -137,7 +192,7 @@ def scan(sources=None, fetcher=fetch_page, now=None):
                 entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
                 entry["expired"].add(source["name"])
                 entry["sourceUrls"].append(source["url"])
-            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "activeCandidates": len(active), "expiredCandidates": len(expired)})
+            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "lastUpdated": page_date.date().isoformat() if page_date else "tidak diketahui", "activeCandidates": len(active), "expiredCandidates": len(expired)})
         except Exception as exc:
             message = source["name"] + ": " + type(exc).__name__ + ": " + str(exc)
             errors.append(message)
