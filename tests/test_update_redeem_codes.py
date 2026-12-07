@@ -7,10 +7,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import update_redeem_codes as updater
 
 class RedeemExpiryTests(unittest.TestCase):
-    def test_expired_code_is_marked_expired(self):
-        payload = {"items": [{"code": "OLD", "status": "aktif", "expiresAt": "2026-12-06T00:00:00Z"}]}
+    def test_expired_code_is_removed_from_public_feed(self):
+        payload = {"items": [{"code": "OLD", "status": "aktif", "expiresAt": "2026-12-06T00:00:00Z"}, {"code": "NEW", "status": "ragu"}]}
         updater.refresh(payload, datetime(2026, 12, 7, tzinfo=timezone.utc))
-        self.assertEqual(payload["items"][0]["status"], "exp")
+        self.assertEqual([item["code"] for item in payload["items"]], ["NEW"])
+        self.assertEqual(payload["expiredRemoved"], 1)
 
     def test_future_code_is_not_promoted_or_downgraded(self):
         payload = {"items": [{"code": "FUTURE", "status": "ragu", "expiresAt": "2026-12-08T00:00:00Z"}]}
