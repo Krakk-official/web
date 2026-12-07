@@ -73,6 +73,22 @@ class RedeemCandidateScannerTests(unittest.TestCase):
 
 
 
+
+    def test_expired_tracker_does_not_lower_active_source_threshold(self):
+        payload = {"items": []}
+        reports = {
+            ("FF", ""): {
+                "ABCD1234EF56": {
+                    "active": {"rival.co.id"}, "expired": {"FFAPKDownload"},
+                    "sourceUrls": ["https://example.com/a", "https://example.com/expired"],
+                    "minSources": 2
+                }
+            }
+        }
+        added, _ = scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(added, 0)
+        self.assertEqual(payload["items"], [])
+
     def test_single_trusted_tracker_adds_candidate_as_unverified(self):
         payload = {"items": []}
         reports = {
