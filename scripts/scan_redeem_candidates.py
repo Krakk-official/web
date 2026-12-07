@@ -83,9 +83,9 @@ def code_blocks(html):
         text = clean_text(match.group("body"))
         if text:
             blocks.append((match.start(), text, match.group("tag").lower()))
-    row_pattern = re.compile(r"<tr\\b[^>]*>(.*?)</tr>", re.I | re.S)
+    row_pattern = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.I | re.S)
     for match in row_pattern.finditer(html):
-        cells = re.findall(r"<td\\b[^>]*>(.*?)</td>", match.group(1), re.I | re.S)
+        cells = re.findall(r"<td\b[^>]*>(.*?)</td>", match.group(1), re.I | re.S)
         if cells:
             text = clean_text(cells[0])
             if text:
