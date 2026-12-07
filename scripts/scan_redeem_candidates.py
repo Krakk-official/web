@@ -60,7 +60,7 @@ def code_blocks(html):
     """Read code-like elements, table cells, and list rows with their positions."""
     blocks = []
     tag_pattern = re.compile(
-        r"<(?P<tag>code|strong|b|td|li)\b[^>]*>(?P<body>.*?)</(?P=tag)>",
+        r"<(?P<tag>code|td|li)\b[^>]*>(?P<body>.*?)</(?P=tag)>",
         re.I | re.S
     )
     for match in tag_pattern.finditer(html):
@@ -77,19 +77,29 @@ def code_blocks(html):
             blocks.append((match.start(), text, "span"))
     return sorted(blocks, key=lambda item: item[0])
 
+def heading_positions(html, markers):
+    positions = []
+    for match in re.finditer(r"<h[1-6]\\b[^>]*>(.*?)</h[1-6]>", html, flags=re.I | re.S):
+        heading = clean_text(match.group(1)).lower()
+        if any(marker in heading for marker in markers):
+            positions.append(match.start())
+    return positions
+
+
 def extract_section_codes(html, pattern):
-    """Return candidates split into active and expired sections."""
-    lower = html.lower()
-    expired_positions = [p for marker in ("expired codes", "expired code", "kode kedaluwarsa") if (p := lower.find(marker)) >= 0]
-    expired_start = min(expired_positions) if expired_positions else len(html)
-    active_positions = [p for marker in ("working codes", "active codes", "redeem codes", "kode redeem") if (p := lower.find(marker)) >= 0]
+    """Return candidates split by actual section headings, not navigation text."""
+    active_positions = heading_positions(html, ("working codes", "active codes", "redeem codes", "kode redeem"))
+    expired_positions = heading_positions(html, ("expired codes", "expired code", "kode kedaluwarsa"))
     active_start = min(active_positions) if active_positions else 0
+    expired_start = min(expired_positions) if expired_positions else len(html)
+    if expired_start <= active_start:
+        expired_start = len(html)
     active, expired = set(), set()
     regex = re.compile(pattern)
     for position, block, tag in code_blocks(html):
-        target = expired if position >= expired_start else active
-        if position < active_start and target is active:
+        if position < active_start:
             continue
+        target = expired if position >= expired_start else active
         if tag in ("li", "td"):
             first = re.match(r"^[^A-Za-z0-9]*([A-Za-z0-9_]{5,28})", block)
             candidates = [first.group(1)] if first else []
