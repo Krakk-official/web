@@ -42,6 +42,12 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         active, _ = scanner.extract_section_codes(html, r"(?i)\b[a-z0-9_]{5,24}\b")
         self.assertEqual(active, {"SUB2CAPTAINMAUI"})
 
+
+    def test_extracts_recent_page_date_and_ignores_future_event_date(self):
+        html = "Updated on December 7th, 2026. Event ends December 29, 2026."
+        found = scanner.extract_page_date(html, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(found.date().isoformat(), "2026-12-07")
+
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
