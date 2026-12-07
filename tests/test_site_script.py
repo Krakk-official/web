@@ -36,6 +36,13 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('Cari kode / game / hadiah', html)
 
 
+
+    def test_admin_panel_is_labeled_local_and_explains_global_data_file(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("ADMIN LOKAL", html)
+        self.assertIn("data/redeem-codes.json harus diperbarui", html)
+        self.assertIn("PIN 345 bukan pengamanan server", html)
+
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
