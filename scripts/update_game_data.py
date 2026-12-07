@@ -25,7 +25,7 @@ GOOGLE_NEWS = "https://news.google.com/rss/search?"
 SOURCES = [
     ("Free Fire", "FF", "site:freefiremobile.com OR site:ff.garena.com",
      ("freefiremobile.com", "ff.garena.com")),
-    ("MLBB", "ML", "site:mobilelegends.com",
+    ("MLBB", "ML", '"Mobile Legends" (patch OR event OR update OR hero OR skin) site:mobilelegends.com/news',
      ("mobilelegends.com",)),
     ("PUBG Mobile", "PUBG", '"PUBG MOBILE" site:pubgmobile.com',
      ("pubgmobile.com",)),
@@ -131,7 +131,7 @@ def indexed_news(game, query, domains):
     params = urllib.parse.urlencode({"q": query, "hl": "id", "gl": "ID", "ceid": "ID:id"})
     xml_data = fetch(GOOGLE_NEWS + params)
     items = parse_google_news_feed(xml_data, game, domains)
-    cutoff = datetime.now(timezone.utc) - timedelta(days=180)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=90)
     items = [
         item for item in items
         if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
@@ -159,7 +159,7 @@ def roblox_items():
             "publisherUrl": "https://devforum.roblox.com",
             "label": "UPDATE ROBLOX TERBARU"
         })
-    cutoff = datetime.now(timezone.utc) - timedelta(days=180)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=90)
     results = [
         item for item in results
         if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
