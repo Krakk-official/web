@@ -108,6 +108,8 @@ def parse_google_news_feed(xml_data, game, domains):
         if not title or not link.startswith("https://") or not allowed_publisher(publisher_url, domains):
             continue
         publisher_host = (urlparse(publisher_url).hostname or "").lower()
+        if publisher_host == "dl.dir.freefiremobile.com" or "situs resmi" in title.lower():
+            continue
         if publisher_host.endswith("hoyolab.com"):
             expected = "genshin impact" if game == "GENSHIN" else "honkai"
             if expected not in publisher_name.lower():
@@ -210,7 +212,8 @@ def main():
                 continue
         except (TypeError, ValueError):
             continue
-        key = (item.get("game"), item.get("url"))
+        normalized_title = re.sub(r"\\s+", " ", item.get("title", "").lower()).strip()
+        key = (item.get("game"), normalized_title)
         if key not in seen:
             seen.add(key)
             unique.append(item)
