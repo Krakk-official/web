@@ -294,7 +294,10 @@ def main():
             errors.append(message)
             source_status.append({"game": game, "name": name, "status": "error", "count": 0, "message": str(exc)})
             print(message)
-            items.extend(item for item in old.get("items", []) if item.get("game") == game)
+            cached = [item for item in old.get("items", []) if item.get("game") == game]
+            if game == "ML":
+                cached = [item for item in cached if not any(term in item.get("title", "").lower() for term in ("academy", "tutorial", "punishment", "cheating"))]
+            items.extend(cached)
     try:
         fresh = roblox_items()
         items.extend(fresh)
