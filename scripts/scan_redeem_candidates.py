@@ -31,7 +31,7 @@ STOPWORDS = {
 SOURCES = [
     {"game": "FF", "name": "rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "FF", "name": "surabayainside.com", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
-    {"game": "FF", "name": "FFAPKDownload", "url": "https://ffapkdownload.com/codes/", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
+    {"game": "FF", "name": "FFAPKDownload", "url": "https://ffapkdownload.com/codes/", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True, "minSources": 1},
     {"game": "ML", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "Dexerto", "url": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
     {"game": "ML", "name": "BuffBuff", "url": "https://buffbuff.com/id/blog/mobile-legends-bang-bang-redeem-codes", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
@@ -185,11 +185,13 @@ def scan(sources=None, fetcher=fetch_page, now=None):
             active, expired = extract_section_codes(html, source["pattern"])
             bucket = reports.setdefault(key, {})
             for code in active:
-                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
+                entry["minSources"] = min(entry.get("minSources", 2), source.get("minSources", 2))
                 entry["active"].add(source["name"])
                 entry["sourceUrls"].append(source["url"])
             for code in expired:
-                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
+                entry["minSources"] = min(entry.get("minSources", 2), source.get("minSources", 2))
                 entry["expired"].add(source["name"])
                 entry["sourceUrls"].append(source["url"])
             status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "lastUpdated": page_date.date().isoformat() if page_date else "tidak diketahui", "activeCandidates": len(active), "expiredCandidates": len(expired)})
@@ -220,7 +222,8 @@ def apply_reports(payload, reports, now=None):
                     existing["checkedAt"] = checked
                     updated += 1
                 continue
-            if len(active_sources) < 2:
+            required_sources = evidence.get("minSources", 2)
+            if len(active_sources) < required_sources:
                 continue
             source_label = "Masih dicantumkan: " + " + ".join(active_sources)
             if expired_sources:
@@ -231,7 +234,9 @@ def apply_reports(payload, reports, now=None):
                 " sumber, tetapi masuk daftar kedaluwarsa di " + str(len(expired_sources)) +
                 " sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
                 if expired_sources else
-                "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+                ("Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+                 if len(active_sources) < 2 else
+                 "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.")
             )
             if existing:
                 existing["source"] = source_label
