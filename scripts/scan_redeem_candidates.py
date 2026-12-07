@@ -29,7 +29,7 @@ STOPWORDS = {
     "appspy", "mobilegamesawards", "fantasy", "arcade", "pocketgamer",
     "gameknot", "addicting", "148apps", "pcgamesinsider", "blockchaingamer",
     "stellar", "traveler", "honkai", "credits", "jade", "fuel", "guide", "guides",
-    "balloon", "balloons", "bottled", "soda", "heroic", "variable", "mora", "primogem", "primogems"
+    "balloon", "balloons", "bottled", "soda", "heroic", "variable", "mora", "primogem", "primogems", "bigindiepitch"
 }
 
 SOURCES = [
