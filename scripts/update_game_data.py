@@ -38,10 +38,10 @@ def fetch(url):
         return response.read()
 
 def clean_html(value, limit=260):
-    value = re.sub(r"<script\\b.*?</script>|<style\\b.*?</style>", " ", value or "", flags=re.I | re.S)
+    value = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", value or "", flags=re.I | re.S)
     value = re.sub(r"<[^>]+>", " ", value)
     value = unescape(value)
-    value = re.sub(r"\\s+", " ", value).strip()
+    value = re.sub(r"\s+", " ", value).strip()
     return value[:limit] + ("…" if len(value) > limit else "")
 
 def iso_date(value):
@@ -187,7 +187,7 @@ def main():
         "items": unique[:60]
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Sumber berhasil:", ", ".join(successes) or "tidak ada")
     print("Total data tersimpan:", len(output["items"]))
     if errors:
