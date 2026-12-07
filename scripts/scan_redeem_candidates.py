@@ -17,7 +17,11 @@ STOPWORDS = {
     "expired", "verified", "updated", "checked", "today", "redeem",
     "mobile", "legends", "pubg", "roblox", "blox", "fruits", "grow",
     "garden", "blade", "ball", "code", "codes", "game", "games",
-    "experience", "diamonds", "diamond", "spin", "spins", "current"
+    "experience", "diamonds", "diamond", "spin", "spins", "current",
+    "added", "listed", "reported", "source", "page", "status", "latest",
+    "new", "rewards", "works", "work", "valid", "used", "use", "check",
+    "miracle", "summon", "scrolls", "minutes", "minutes", "hours", "days",
+    "beli", "stat", "reset", "boost", "cosmetic", "uncommon", "pack"
 }
 
 SOURCES = [
@@ -62,7 +66,7 @@ def code_blocks(html):
     for match in tag_pattern.finditer(html):
         text = clean_text(match.group("body"))
         if text:
-            blocks.append((match.start(), text))
+            blocks.append((match.start(), text, match.group("tag").lower()))
     span_pattern = re.compile(
         r"""<span\b[^>]*class=["'][^"']*(?:code|redeem|token)[^"']*["'][^>]*>(.*?)</span>""",
         re.I | re.S
@@ -70,7 +74,7 @@ def code_blocks(html):
     for match in span_pattern.finditer(html):
         text = clean_text(match.group(1))
         if text:
-            blocks.append((match.start(), text))
+            blocks.append((match.start(), text, "span"))
     return sorted(blocks, key=lambda item: item[0])
 
 def extract_section_codes(html, pattern):
@@ -82,11 +86,15 @@ def extract_section_codes(html, pattern):
     active_start = min(active_positions) if active_positions else 0
     active, expired = set(), set()
     regex = re.compile(pattern)
-    for position, block in code_blocks(html):
+    for position, block, tag in code_blocks(html):
         target = expired if position >= expired_start else active
         if position < active_start and target is active:
             continue
-        candidates = regex.findall(block)
+        if tag in ("li", "td"):
+            first = re.match(r"^[^A-Za-z0-9]*([A-Za-z0-9_]{5,28})", block)
+            candidates = [first.group(1)] if first else []
+        else:
+            candidates = regex.findall(block)
         for candidate in candidates:
             code = candidate.strip()
             if code.lower() in STOPWORDS or code.isdigit():
