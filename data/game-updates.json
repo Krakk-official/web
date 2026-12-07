@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:04:52.654464+00:00",
+  "generatedAt": "2026-12-07T15:05:10.583573+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -19,7 +19,7 @@
       "game": "ML",
       "name": "MLBB",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "game": "PUBG",
@@ -60,9 +60,9 @@
     },
     {
       "game": "ML",
-      "title": "2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Leg…",
-      "summary": "Home News Games Esports About Us Back aaa bbbbb --> Join Us Address:上海市闵行区万源路2138号泓茂中心11层(工作日10点-19点） Email:HR@MOONTON.COM --> News ALL --> 2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Leg…",
-      "date": "2026-11-23T00:00:00+00:00",
+      "title": "MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026",
+      "summary": "Team Avatar has arrived in the Land of Dawn! Mobile Legends: Bang Bang (MLBB) has joined forces with global entertainment brand Nickelodeon to bring its beloved animated series, Avatar: The Last Airbender, to MLBB Friend Fest 2026.",
+      "date": "2026-12-04T00:00:00+00:00",
       "url": "https://en.moonton.com/news/402.html",
       "source": "MOONTON Games — News resmi",
       "publisherUrl": "https://en.moonton.com/news/index.html",
@@ -70,9 +70,9 @@
     },
     {
       "game": "ML",
-      "title": "2026/11/19 Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026 Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming…",
-      "summary": "2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Legends: Bang Bang (MLBB) has joined forces with global entertainment brand Nickelodeon to bring its beloved animated series, Avatar: The Last …",
-      "date": "2026-11-16T00:00:00+00:00",
+      "title": "Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026",
+      "summary": "Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming company, MOONTON Games, has won the Esports Mobile Game of the Year at the Esports Awards 2026 in Miami, United States. The victory adds to MLBB's growing collection of international accolades, reinforcing its standing as one of the world's leading esports titles.",
+      "date": "2026-11-19T00:00:00+00:00",
       "url": "https://en.moonton.com/news/400.html",
       "source": "MOONTON Games — News resmi",
       "publisherUrl": "https://en.moonton.com/news/index.html",
@@ -80,8 +80,8 @@
     },
     {
       "game": "ML",
-      "title": "2026/11/16 DREAMMAX lead the Americas onto the world stage as the M8 World Championship heads to Europe DREAMMAX defeated Mexico's LYON 4-1 to claim the 2026 Mobile Legends: Bang B…",
-      "summary": "2026/11/23 Get Fired Up! FAIRY TAIL casts its magic on Magic Chess: Go Go's first anime collaboration Get fired up! The guild is embarking on a new adventure as Magic Chess: Go Go (MCGG) teams up with the beloved Japanese anime series, FAIRY TAIL, for its first anime collaboration! View More 2026/11/19 Mobile Legends: …",
+      "title": "DREAMMAX defeated Mexico's LYON 4-1 to claim the 2026 Mobile Legends: Bang Bang Americas Championship Tour (MCT AMER) title, securing their return to the M Series World Championshi…",
+      "summary": "DREAMMAX lead the Americas onto the world stage as the M8 World Championship heads to Europe",
       "date": "2026-11-16T00:00:00+00:00",
       "url": "https://en.moonton.com/news/399.html",
       "source": "MOONTON Games — News resmi",
@@ -90,10 +90,20 @@
     },
     {
       "game": "ML",
-      "title": "2026/11/16 Toshiba TV joins the inaugural MLBB SEA Championship Tour as Official Premium Partner; Group Draw launches 12 teams' road to the M8 World Championship Toshiba TV has joi…",
-      "summary": "2026/11/19 Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026 Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming company, MOONTON Games, has won the Esports Mobile Game of the Year at the Esports Awards 2026 in Miami, United States. The victory adds to…",
-      "date": "2026-11-09T00:00:00+00:00",
+      "title": "Toshiba TV joins the inaugural MLBB SEA Championship Tour as Official Premium Partner; Group Draw launches 12 teams' road to the M8 World Championship",
+      "summary": "Toshiba TV has joined the inaugural Mobile Legends: Bang Bang Southeast Asia Championship Tour (MCT SEA) as an Official Premium Partner, bringing entertainment technology closer to one of the region's most passionate esports communities. The partnership is announced alongside the MCT SEA Group Draw, which sets the stage for twelve of the region's top non-franchise contenders from 11 Southeast Asian markets to compete for a chance to \"Break Into The World.\"",
+      "date": "2026-11-16T00:00:00+00:00",
       "url": "https://en.moonton.com/news/398.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
+      "title": "Bigetron by Vitality (BTR) defeated Natus Vincere (NAVI) 4-3 in a thrilling seven-game Grand Finals to claim their second consecutive Mobile Legends: Bang Bang Professional League …",
+      "summary": "Bigetron by Vitality joins MPL Indonesia's elite with historic title defence and sets its sights on the M8 World Championship",
+      "date": "2026-11-09T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/397.html",
       "source": "MOONTON Games — News resmi",
       "publisherUrl": "https://en.moonton.com/news/index.html",
       "label": "PENGUMUMAN RESMI MOONTON"
