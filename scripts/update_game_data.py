@@ -134,7 +134,7 @@ def parse_moonton_news(html_data):
     html_text = html_data.decode("utf-8", errors="replace") if isinstance(html_data, bytes) else str(html_data)
     results = []
     pattern = re.compile(
-        r'<a\\b[^>]*href=["\\'](?P<href>(?:https://en\\.moonton\\.com)?/news/\\d+\\.html)["\\'][^>]*>(?P<body>.*?)</a>',
+        r"""<a\b[^>]*href=["'](?P<href>(?:https://en\.moonton\.com)?/news/\d+\.html)["'][^>]*>(?P<body>.*?)</a>""",
         re.I | re.S
     )
     for match in pattern.finditer(html_text):
@@ -142,7 +142,7 @@ def parse_moonton_news(html_data):
         if "mobile legends" not in title.lower() and "mlbb" not in title.lower():
             continue
         context = html_text[max(0, match.start() - 2600):min(len(html_text), match.end() + 1400)]
-        dates = re.findall(r"20\\d{2}/\\d{2}/\\d{2}", context)
+        dates = re.findall(r"20\d{2}/\d{2}/\d{2}", context)
         if not dates:
             continue
         try:
