@@ -71,6 +71,22 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(added, 0)
         self.assertEqual(payload["items"], [])
 
+
+    def test_conflicting_active_and_expired_sources_remain_doubtful(self):
+        payload = {"items": [{"game": "FF", "code": "ABCD1234EF56", "status": "ragu", "verified": 0}]}
+        reports = {
+            ("FF", ""): {
+                "ABCD1234EF56": {
+                    "active": {"rival.co.id", "surabayainside.com"},
+                    "expired": {"FFAPKDownload"},
+                    "sourceUrls": ["https://example.com/a", "https://example.com/b"]
+                }
+            }
+        }
+        scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(payload["items"][0]["status"], "ragu")
+        self.assertIn("kedaluwarsa", payload["items"][0]["statusNote"])
+
     def test_new_candidate_stays_unverified_with_two_sources(self):
         payload = {"items": []}
         reports = {
