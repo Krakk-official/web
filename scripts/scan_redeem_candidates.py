@@ -32,7 +32,7 @@ STOPWORDS = {
 }
 
 SOURCES = [
-    {"game": "FF", "name": "Google News FF", "type": "google_news", "query": "Free Fire redeem codes today when:7d", "allowedDomains": ["rival.co.id", "surabayainside.com", "viv.co.id", "journalarta.com", "gadgetbridge.com", "gadgetsnow.indiatimes.com", "gizbot.com", "sundayguardianlive.com", "as.com", "meristation.com"], "pattern": r"\b[A-Z0-9]{12}\b", "maxArticles": 8},
+    {"game": "FF", "name": "Google News FF", "type": "google_news", "query": "Free Fire redeem codes today when:7d", "allowedDomains": ["rival.co.id", "surabayainside.com", "viv.co.id", "journalarta.com", "duniagames.co.id", "medcom.id", "tribunnews.com", "androidponsel.com", "infotoday.id", "gadgetbridge.com", "gadgetsnow.indiatimes.com", "gizbot.com", "sundayguardianlive.com", "as.com", "meristation.com"], "pattern": r"\b[A-Z0-9]{12}\b", "maxArticles": 8},
     {"game": "FF", "name": "rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "FF", "name": "surabayainside.com", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "ML", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
@@ -208,6 +208,12 @@ def scan_google_news(source, reports, errors, fetcher, now):
         if not page_date or (now - page_date).total_seconds() > 14 * 86400:
             continue
         active, expired = extract_section_codes(article_html, source["pattern"])
+        description = clean_text(item.findtext("description") or "")
+        description_codes = {
+            code for code in re.compile(source["pattern"]).findall(description)
+            if code.lower() not in STOPWORDS and not code.isdigit()
+        }
+        active.update(description_codes)
         key = (source["game"], source.get("experience", ""))
         bucket = reports.setdefault(key, {})
         for code in active:
