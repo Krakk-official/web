@@ -1,5 +1,8 @@
+import http.client
+import io
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -7,6 +10,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import update_game_data as updater
 
 class FeedParserTests(unittest.TestCase):
+    def test_fetch_retries_truncated_http_response(self):
+        with patch.object(
+            updater.urllib.request,
+            "urlopen",
+            side_effect=[http.client.IncompleteRead(b"partial"), io.BytesIO(b"complete")]
+        ) as mocked, patch.object(updater.time, "sleep"):
+            self.assertEqual(updater.fetch("https://example.com/feed"), b"complete")
+            self.assertEqual(mocked.call_count, 2)
+
     def test_accepts_official_publisher_domain(self):
         xml = b"""<rss><channel><item><title>Official patch</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><source url="https://www.pubgmobile.com/">PUBG MOBILE</source></item></channel></rss>"""
         items = updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",))
