@@ -52,7 +52,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         <h2>How to redeem</h2><li>Traveler Guide</li>
         <h2>Expired codes</h2><table><tr><td>OLD123456789</td><td>Expired reward</td></tr></table>
         """
-        active, expired = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9]{5,20}\\b")
+        active, expired = scanner.extract_section_codes(html, r"(?i)\b[a-z0-9]{5,20}\b")
         self.assertEqual(active, {"NS4DU8AAGXBP"})
         self.assertEqual(expired, {"OLD123456789"})
 
@@ -69,7 +69,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         <h2>Older codes, probably expired</h2>
         <li><code>ABCD1234EF56</code></li>
         """
-        active, expired = scanner.extract_section_codes(html, r"\\b[A-Z0-9]{12}\\b")
+        active, expired = scanner.extract_section_codes(html, r"\b[A-Z0-9]{12}\b")
         self.assertEqual(active, set())
         self.assertEqual(expired, {"ABCD1234EF56"})
 
