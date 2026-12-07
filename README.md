@@ -13,6 +13,12 @@ AL345 adalah website statis berbasis GitHub Pages. Tidak menggunakan Supabase at
 - Data yang diperbarui mencakup berita game, status kode redeem, tren Roblox, dan daftar pantauan lima pengalaman Roblox.
 - Ringkasan versi/banner/event Genshin pada game-spotlight.json masih dikurasi dari pengumuman resmi; kartu spotlight ini belum sepenuhnya otomatis. Berita Genshin di feed GAME UPDATE tetap diperbarui otomatis.
 
+## Aplikasi dan akses offline
+
+- AL345 menyediakan manifest PWA agar browser yang mendukung dapat memasangnya sebagai aplikasi.
+- Service worker menyimpan halaman utama, halaman informasi, ikon, dan salinan data publik terakhir yang berhasil dimuat.
+- Saat offline, data yang tersedia adalah salinan terakhir di perangkat dan mungkin tidak mencerminkan pembaruan terbaru. Sambungkan kembali ke internet untuk mengambil data baru.
+
 ## Aturan kode redeem
 
 - Kode dari daftar komunitas/media ditampilkan sebagai **DIRAGUKAN / BELUM TERVERIFIKASI**.
