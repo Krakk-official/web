@@ -8,6 +8,7 @@ on:
       - "scripts/update_redeem_codes.py"
       - "tests/test_update_game_data.py"
       - "tests/test_update_redeem_codes.py"
+      - "tests/test_site_script.py"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
@@ -33,6 +34,11 @@ jobs:
 
       - name: Uji parser feed otomatis
         run: python -m unittest discover -s tests -v
+
+      - name: Sinkronkan repository terbaru sebelum mengambil data
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
 
       - name: Perbarui status kedaluwarsa kode redeem
         run: python scripts/update_redeem_codes.py
