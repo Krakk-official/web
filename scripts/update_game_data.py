@@ -26,10 +26,10 @@ SOURCES = [
      ("mobilelegends.com",)),
     ("PUBG Mobile", "PUBG", '"PUBG MOBILE" site:pubgmobile.com',
      ("pubgmobile.com",)),
-    ("Genshin Impact", "GENSHIN", '"Genshin Impact" site:hoyoverse.com/en-us/news',
-     ("hoyoverse.com",)),
-    ("Honkai Star Rail", "HSR", '"Honkai: Star Rail" site:hoyoverse.com/en-us/news',
-     ("hoyoverse.com",)),
+    ("Genshin Impact", "GENSHIN", '"Genshin Impact" (site:hoyoverse.com OR site:hoyolab.com)',
+     ("hoyoverse.com", "hoyolab.com")),
+    ("Honkai Star Rail", "HSR", '"Honkai: Star Rail" (site:hoyoverse.com OR site:hoyolab.com)',
+     ("hoyoverse.com", "hoyolab.com")),
 ]
 
 def fetch(url):
@@ -91,6 +91,11 @@ def parse_google_news_feed(xml_data, game, domains):
                 break
         if not title or not link.startswith("https://") or not allowed_publisher(publisher_url, domains):
             continue
+        publisher_host = (urlparse(publisher_url).hostname or "").lower()
+        if publisher_host.endswith("hoyolab.com"):
+            expected = "genshin impact" if game == "GENSHIN" else "honkai"
+            if expected not in publisher_name.lower():
+                continue
         if not iso_date(pub_date):
             continue
         results.append({
