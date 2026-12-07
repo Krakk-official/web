@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-07T15:41:42.437854+00:00",
+  "generatedAt": "2026-12-07T15:43:12.312098+00:00",
   "successfulSources": [
     "Free Fire",
-    "MLBB",
     "PUBG Mobile",
     "Genshin Impact",
     "Honkai Star Rail",
@@ -18,8 +17,9 @@
     {
       "game": "ML",
       "name": "MLBB",
-      "status": "ok",
-      "count": 5
+      "status": "error",
+      "count": 0,
+      "message": "IncompleteRead(25398 bytes read)"
     },
     {
       "game": "PUBG",
@@ -46,7 +46,9 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "MLBB: IncompleteRead: IncompleteRead(25398 bytes read)"
+  ],
   "items": [
     {
       "game": "FF",
