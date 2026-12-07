@@ -1,0 +1,25 @@
+import sys
+import unittest
+from pathlib import Path
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import update_game_data as updater
+
+class FeedParserTests(unittest.TestCase):
+    def test_accepts_official_publisher_domain(self):
+        xml = b"""<rss><channel><item><title>Official patch</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><source url="https://www.pubgmobile.com/">PUBG MOBILE</source></item></channel></rss>"""
+        items = updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["game"], "PUBG")
+
+    def test_rejects_unofficial_publisher_domain(self):
+        xml = b"""<rss><channel><item><title>Fake patch</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><source url="https://fake-pubgmobile.com/">Fake publisher</source></item></channel></rss>"""
+        self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
+
+    def test_rejects_missing_publisher(self):
+        xml = b"""<rss><channel><item><title>Unknown</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>"""
+        self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
+
+if __name__ == "__main__":
+    unittest.main()
