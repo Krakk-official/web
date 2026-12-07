@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T15:15:39.581194+00:00",
-  "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat yang diumumkan.",
+  "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat resmi yang diumumkan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://www.mobilelegends.com/",
@@ -858,19 +858,20 @@
       "game": "PUBG",
       "code": "CMCKZBZBAW",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
+      "status": "exp",
       "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
+      "checkedAt": "7 Des 2026 — tenggat resmi ditelusuri",
       "lastReportedAt": "2026-12-07T15:15:39.580705+00:00",
-      "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
+      "source": "Pengumuman resmi PUBG MOBILE di YouTube (10 Agustus 2023)",
+      "sourceUrl": "https://www.youtube.com/watch?v=yjoFNBOho0w",
       "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "statusNote": "Pengumuman resmi menyebut kode berlaku sampai 26 September 2023; kode sudah melewati tenggat tersebut.",
+      "expiresAt": "2023-09-26T23:59:00Z"
     },
     {
       "game": "PUBG",
       "code": "PUBGMBRAUC",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "reward": "PMNC Brazil Championship Outfit (kode regional Brazil).",
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
@@ -878,12 +879,12 @@
       "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
       "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "statusNote": "Kode dilaporkan untuk promosi wilayah Brazil; tidak dijamin berlaku untuk akun/server Indonesia."
     },
     {
       "game": "PUBG",
       "code": "KurbanBayrami26",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "reward": "Hadiah event Kurban Bayramı untuk wilayah Türkiye (detail belum dipastikan).",
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
@@ -891,12 +892,12 @@
       "source": "BuffBuff + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
       "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "statusNote": "Kode regional Türkiye dan kemungkinan berasal dari event lama; belum diuji dan tidak dijamin aktif."
     },
     {
       "game": "PUBG",
       "code": "PGMB20",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "reward": "3.000 Silver Fragments (dilaporkan; belum diuji AL345).",
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
@@ -904,62 +905,7 @@
       "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
       "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "PUBG",
-      "code": "Brazil",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:15:39.580705+00:00",
-      "source": "BuffBuff + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "ROBLOX",
-      "code": "Choose",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:15:39.580705+00:00",
-      "source": "GuildMeta + RBXScoop; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
-      "experience": "Blox Fruits"
-    },
-    {
-      "game": "ROBLOX",
-      "code": "Scroll",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:15:39.580705+00:00",
-      "source": "GuildMeta + RBXScoop; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
-      "experience": "Grow a Garden"
-    },
-    {
-      "game": "ROBLOX",
-      "code": "Press",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:15:39.580705+00:00",
-      "source": "Codblox + RBXScoop; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
-      "experience": "Blade Ball"
+      "statusNote": "Kode dilaporkan beberapa pelacak, tetapi kuota/region dan status klaim akun tidak dapat dipastikan."
     }
   ],
   "codeScan": {
