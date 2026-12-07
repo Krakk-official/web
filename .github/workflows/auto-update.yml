@@ -65,4 +65,4 @@ jobs:
           else
             echo "Tidak ada perubahan data."
           fi
-          exit "$UPDATE_EXIT"
+          exit "${UPDATE_EXIT:-0}"
