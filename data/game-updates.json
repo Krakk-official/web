@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:30:23.396489+00:00",
+  "generatedAt": "2026-12-07T18:56:48.629787+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "HSR",
@@ -129,16 +129,6 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
-      "game": "GENSHIN",
-      "title": "Adegan Animasi \"Gerbang Langit\" - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-11-15T16:54:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oa3hBU1lIOExNRXZGSmt5X3duM0NiQlFQTHFpcWxIZ3YzMzJaRmI4RXB1aDhMZjE1Q2E5cVotbjd3SVdyLWlFR0tYNG16TjRyQ3FmdDVia1M4QVc2UW00Xw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
       "game": "HSR",
       "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
       "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
@@ -157,6 +147,36 @@
       "source": "Google News index • www.hoyoverse.com",
       "publisherUrl": "https://www.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Be Part of What’s Next for 2D on Roblox",
+      "summary": "Hi Creators, At RDC, we shared our plans to make 2D games easier to build on Roblox. Today, many of those tools are now in Studio, either fully released or in Studio Beta. We expect all these tools to be released in ea…",
+      "date": "2026-12-07T18:47:25.730000+00:00",
+      "url": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management",
+      "summary": "Hi Creators, When something breaks in your game, you usually find out from player complaints, with no way to see what happened on their device. Until now, you had to reproduce the issue yourself, or ask players to send…",
+      "date": "2026-12-07T18:24:23.945000+00:00",
+      "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Require-by-String Aliases Now Available",
+      "summary": "Hi Creators, We’re adding support for require-by-string aliases in Roblox. You can now give commonly used folders or packages a short name like @Shared or @Packages and require them from anywhere beneath that folder, …",
+      "date": "2026-12-07T18:50:37.916000+00:00",
+      "url": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
     },
     {
       "game": "ROBLOX",
@@ -224,36 +244,6 @@
       "summary": "Hi Creators, We’re launching MarketplaceService:PromptVIPServerPurchase(), which lets you offer private servers to players at the moment they want one, without them leaving your game. Starting today, you can trigger a…",
       "date": "2026-12-07T09:47:23.699000+00:00",
       "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Create Expansive, Immersive Worlds: Signed Distance Fields, Virtual Texturing, and Projected Decals",
-      "summary": "Key Takeaways Signed Distance Fields, Virtual Texturing, and Projected Decals for Terrain are now in Early Access. These updates give you smoother terrain, sharper materials at far distances, and decals that follow terr…",
-      "date": "2026-12-07T11:36:32.236000+00:00",
-      "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] Next Generation Physics Solver: A More Stable Foundation for Physics",
-      "summary": "Hello Creators, After years of development, we’re thrilled to release the Next Generation Physics Solver into Studio Beta! This ground-up replacement for Roblox’s existing solver is built for stability and robustness,…",
-      "date": "2026-12-07T14:08:45.205000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-next-generation-physics-solver-a-more-stable-foundation-for-physics/5012672",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] AnimatedImage: Bring Your 2D Animations to Roblox",
-      "summary": "Hi Creators, At RDC this year, we announced that new capabilities and tools to supercharge building 2D games were coming to the platform. Today, we’re launching our Studio Beta for our new 2D image animation ecosystem…",
-      "date": "2026-12-07T15:49:49.833000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
