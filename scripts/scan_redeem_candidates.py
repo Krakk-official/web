@@ -29,6 +29,11 @@ STOPWORDS = {
 }
 
 SOURCES = [
+    {"game": "GENSHIN", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/genshin-impact/codes/", "pattern": r"(?i)\b[a-z0-9]{5,20}\b", "requireFreshness": True, "minSources": 1},
+    {"game": "HSR", "name": "HSRaha", "url": "https://hsraha.org/codes/", "pattern": r"(?i)\b[a-z0-9]{5,20}\b", "requireFreshness": True},
+    {"game": "HSR", "name": "GuildMeta", "url": "https://guildmeta.com/honkai-star-rail/codes", "pattern": r"(?i)\b[a-z0-9]{5,20}\b", "requireFreshness": True},
+    {"game": "HSR", "name": "GachaFeed", "url": "https://gachafeed.moe/hsr/codes/", "pattern": r"(?i)\b[a-z0-9]{5,20}\b", "requireFreshness": True},
+    {"game": "HSR", "name": "GachaKits", "url": "https://gachakits.com/hsr/codes", "pattern": r"(?i)\b[a-z0-9]{5,20}\b", "requireFreshness": True},
     {"game": "FF", "name": "rival.co.id", "url": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "FF", "name": "surabayainside.com", "url": "https://www.surabayainside.com/47655/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-belum-ada-kode-baru-dari-garena-ini-daftar-yang-masih-bisa-dicoba", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True},
     {"game": "FF", "name": "FFAPKDownload", "url": "https://ffapkdownload.com/codes/", "pattern": r"\b[A-Z0-9]{12}\b", "requireFreshness": True, "minSources": 1},
