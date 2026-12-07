@@ -24,10 +24,16 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Ambil berita Genshin dan Roblox
-        run: python scripts/update_game_data.py
+      - name: Ambil berita dari sumber yang dikonfigurasi
+        run: |
+          set +e
+          python scripts/update_game_data.py
+          UPDATE_EXIT=$?
+          set -e
+          echo "UPDATE_EXIT=$UPDATE_EXIT" >> "$GITHUB_ENV"
 
       - name: Simpan data terbaru ke GitHub
+        if: always()
         run: |
           if [[ -n "$(git status --porcelain data/game-updates.json)" ]]; then
             git config user.name "github-actions[bot]"
@@ -38,3 +44,4 @@ jobs:
           else
             echo "Tidak ada perubahan data."
           fi
+          exit "$UPDATE_EXIT"
