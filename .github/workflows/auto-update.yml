@@ -65,8 +65,25 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/
             git commit -m "chore: refresh AL345 game updates"
-            git pull --rebase origin main
-            git push
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "Konflik saat menyelaraskan data; hentikan percobaan push."
+                break
+              fi
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              echo "Push bersamaan terdeteksi; mencoba ulang ($attempt/5)."
+              sleep $((attempt * 2))
+            done
+            if [[ "$pushed" -ne 1 ]]; then
+              echo "Gagal menyimpan data setelah 5 percobaan."
+              exit 1
+            fi
           else
             echo "Tidak ada perubahan data."
           fi
