@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-07T13:35:15.670951+00:00",
+  "generatedAt": "2026-12-07T13:36:09.391658+00:00",
   "successfulSources": [
     "Free Fire",
-    "MLBB",
     "PUBG Mobile",
+    "Genshin Impact",
+    "Honkai Star Rail",
     "Roblox"
   ],
   "sourceStatus": [
@@ -16,8 +17,9 @@
     {
       "game": "ML",
       "name": "MLBB",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "HTTP Error 429: Too Many Requests"
     },
     {
       "game": "PUBG",
@@ -28,16 +30,14 @@
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+      "status": "ok",
+      "count": 1
     },
     {
       "game": "HSR",
       "name": "Honkai Star Rail",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+      "status": "ok",
+      "count": 5
     },
     {
       "game": "ROBLOX",
@@ -47,8 +47,7 @@
     }
   ],
   "sourceErrors": [
-    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir",
-    "Honkai Star Rail: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+    "MLBB: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "items": [
     {
@@ -89,6 +88,66 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlF5amdhSXFYQ0k5Q0czXzEtT3ZLNHc3amVSSVRlNUFjOFZ0R2xtRmk3cW5mTGlySU4wYkJlcVFRQ3VPd1V1dWlvNXFnbUxIYTFEY0NlaWx4MlJWc1FDamtXRVU2aXJSMm13eVdvMlN0M1NuWno2aGtOUDRKLXU1emF6MTBGWlRxZEF4ZDBGTnY0OFBsZTFEQ2t2eVhhNWIyT3FNSVZSdy1Day04Qk9tbFN1YVdDVnB6TFE?oc=5",
       "source": "Google News index • Pubgmobile",
       "publisherUrl": "https://www.pubgmobile.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Adegan Animasi \"Gerbang Langit\" - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-11-15T16:54:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oa3hBU1lIOExNRXZGSmt5X3duM0NiQlFQTHFpcWxIZ3YzMzJaRmI4RXB1aDhMZjE1Q2E5cVotbjd3SVdyLWlFR0tYNG16TjRyQ3FmdDVia1M4QVc2UW00Xw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
+      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
+      "date": "2026-11-10T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHbHN3Q3pkRHdCMVdlT3dEV3JqYjdhc1paU3lrQ1RsUko3YjRmalJ6a0xiR2RleUlHVFFtMFRmLVcwMFFxTnJfemtRLUNRLWJIOGlrckJR?oc=5",
+      "source": "Google News index • Honkai: Star Rail",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Situs Resmi Honkai: Star Rail | Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
+      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
+      "date": "2026-11-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwdkEyUkhFWnZiUGJBS1hSMWtfVVREU2dxQUxLVjNBNzdIZnJsNEVXdVpFSmtfUW1qTFdjY094a012eGRfMnM2VzQ0em9QXzhjVGJPdDNB?oc=5",
+      "source": "Google News index • Honkai: Star Rail",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Situs Resmi Honkai: Star Rail | Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
+      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
+      "date": "2026-11-11T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Yndxbjg0ZU1Ndi1ka3oxU294eENSR29nOEpULV9RTHF3STd5RTU2M2lNc0JYeWVXUEtHRlVxYUFCQ1FjSHppVWRGWVVwR29DSWVzUUVB?oc=5",
+      "source": "Google News index • Honkai: Star Rail",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Honkai: Star Rail Versi 4.7 \"Kini, Sematkan Tawa pada Seluruh Bintang\" akan Dirilis pada 11 November - www.hoyoverse.com",
+      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
+      "date": "2026-11-10T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzNnAzbHdlaWtFOHpZd2lqWk12c1YxeHN1VVpOQXVITllkWWt5TC10RGQ5ZlJHQlQzWUNZTUhDTlp2LUlMV0hpNE5sSHF5dUVIdVFHLVNB?oc=5",
+      "source": "Google News index • www.hoyoverse.com",
+      "publisherUrl": "https://www.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Situs Resmi Honkai: Star Rail | Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
+      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
+      "date": "2026-11-11T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15UUgyRUJVcktBNXVQUWpEM1hUMzVDaFI3SnV2S3lmRUd5c3ZGR0UyT0xUbVJuOTlBSU9ubnFJYm9QRjJfNUgzRU9VbmZTdjlWNGdnS3V3?oc=5",
+      "source": "Google News index • Honkai: Star Rail",
+      "publisherUrl": "https://hsr.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
     },
     {
