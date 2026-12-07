@@ -2,6 +2,8 @@
 """AL345 public game-news updater. No redeem codes are inferred or generated."""
 import json
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -34,8 +36,22 @@ SOURCES = [
 
 def fetch(url):
     request = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return response.read()
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return response.read()
+        except urllib.error.HTTPError as exc:
+            retryable = exc.code == 429 or exc.code in (500, 502, 503, 504)
+            if not retryable or attempt == 3:
+                raise
+            retry_after = exc.headers.get("Retry-After", "")
+            try:
+                delay = min(max(int(retry_after), 2), 30)
+            except (TypeError, ValueError):
+                delay = 2 ** (attempt + 1)
+            print("HTTP", exc.code, "- ulangi dalam", delay, "detik:", url)
+            time.sleep(delay)
+    raise RuntimeError("fetch retry exhausted")
 
 def clean_html(value, limit=260):
     value = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", value or "", flags=re.I | re.S)
