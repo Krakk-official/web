@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:06:00+00:00",
+  "generatedAt": "2026-12-07T15:12:52.388222+00:00",
   "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat dari laporan komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat yang diumumkan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
@@ -687,10 +687,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "Pocket Gamer + Dexerto + BuffBuff; laporan kode komunitas, reward/kuota belum dipastikan",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "statusNote": "Kode dilaporkan beberapa pelacak, tetapi tidak ada daftar aktif resmi MOONTON. Hadiah Diamond/Scroll berbeda antar sumber; belum diuji dan kuota dapat habis."
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "ML",
@@ -699,10 +701,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "Pocket Gamer + Dexerto + BuffBuff; laporan kode komunitas, reward/kuota belum dipastikan",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "statusNote": "Kode dilaporkan beberapa pelacak, tetapi tidak ada daftar aktif resmi MOONTON. Hadiah Diamond/Scroll berbeda antar sumber; belum diuji dan kuota dapat habis."
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "ML",
@@ -711,10 +715,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "Pocket Gamer + Dexerto + BuffBuff; laporan kode komunitas, reward/kuota belum dipastikan",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "statusNote": "Kode dilaporkan beberapa pelacak, tetapi tidak ada daftar aktif resmi MOONTON. Hadiah Diamond/Scroll berbeda antar sumber; belum diuji dan kuota dapat habis."
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "ML",
@@ -735,10 +741,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "PUBG",
@@ -747,10 +755,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "PUBG",
@@ -759,10 +769,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "PUBG",
@@ -807,10 +819,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "PUBG",
@@ -819,10 +833,12 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
     {
       "game": "PUBG",
@@ -831,10 +847,182 @@
       "experience": "",
       "status": "ragu",
       "verified": 0,
-      "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diuji AL345",
-      "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diuji AL345",
+      "checkedAt": "7 Dec 2026 UTC",
+      "source": "Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diuji AL345."
+      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
+      "sourceCount": 2,
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
+    },
+    {
+      "game": "ML",
+      "code": "Everness",
+      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Dec 2026 UTC",
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
+      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
+      "sourceCount": 2,
+      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+    },
+    {
+      "game": "ML",
+      "code": "Valorant",
+      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Dec 2026 UTC",
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
+      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
+      "sourceCount": 2,
+      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+    },
+    {
+      "game": "ML",
+      "code": "Neverness",
+      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Dec 2026 UTC",
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
+      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
+      "sourceCount": 2,
+      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+    },
+    {
+      "game": "PUBG",
+      "code": "CMCKZBZBAW",
+      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Dec 2026 UTC",
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
+      "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
+      "sourceCount": 3,
+      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+    },
+    {
+      "game": "PUBG",
+      "code": "PUBGMBRAUC",
+      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Dec 2026 UTC",
+      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
+      "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
+      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
+      "sourceCount": 3,
+      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
     }
-  ]
+  ],
+  "codeScan": {
+    "checkedAt": "2026-12-07T15:12:52.387553+00:00",
+    "sources": [
+      {
+        "game": "ML",
+        "experience": "",
+        "source": "Pocket Gamer",
+        "status": "ok",
+        "activeCandidates": 16,
+        "expiredCandidates": 0
+      },
+      {
+        "game": "ML",
+        "experience": "",
+        "source": "Dexerto",
+        "status": "ok",
+        "activeCandidates": 17,
+        "expiredCandidates": 26
+      },
+      {
+        "game": "ML",
+        "experience": "",
+        "source": "BuffBuff",
+        "status": "ok",
+        "activeCandidates": 119,
+        "expiredCandidates": 0
+      },
+      {
+        "game": "PUBG",
+        "experience": "",
+        "source": "PUBGMLiteGuide",
+        "status": "ok",
+        "activeCandidates": 11,
+        "expiredCandidates": 0
+      },
+      {
+        "game": "PUBG",
+        "experience": "",
+        "source": "Mobile Gamesror",
+        "status": "ok",
+        "activeCandidates": 108,
+        "expiredCandidates": 0
+      },
+      {
+        "game": "PUBG",
+        "experience": "",
+        "source": "BuffBuff",
+        "status": "ok",
+        "activeCandidates": 12,
+        "expiredCandidates": 0
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Blox Fruits",
+        "source": "RBXScoop",
+        "status": "ok",
+        "activeCandidates": 0,
+        "expiredCandidates": 80
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Blox Fruits",
+        "source": "GuildMeta",
+        "status": "ok",
+        "activeCandidates": 45,
+        "expiredCandidates": 103
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Grow a Garden",
+        "source": "RBXScoop",
+        "status": "ok",
+        "activeCandidates": 0,
+        "expiredCandidates": 39
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Grow a Garden",
+        "source": "GuildMeta",
+        "status": "ok",
+        "activeCandidates": 15,
+        "expiredCandidates": 47
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Blade Ball",
+        "source": "RBXScoop",
+        "status": "ok",
+        "activeCandidates": 2,
+        "expiredCandidates": 37
+      },
+      {
+        "game": "ROBLOX",
+        "experience": "Blade Ball",
+        "source": "Codblox",
+        "status": "ok",
+        "activeCandidates": 0,
+        "expiredCandidates": 1
+      }
+    ],
+    "errors": [],
+    "newCandidates": 5,
+    "updatedCandidates": 9,
+    "rule": "Kode baru hanya ditambahkan bila muncul di minimal dua sumber; semua kandidat tetap BELUM TERVERIFIKASI."
+  }
 }
