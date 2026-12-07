@@ -1,0 +1,177 @@
+{
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "note": "Status aktif tidak ditentukan hanya dari daftar pihak ketiga. Kode berlabel BELUM TERVERIFIKASI harus dicoba di halaman resmi; kode live-stream di bawah sudah melewati tenggat resmi.",
+  "redeemPages": {
+    "FF": "https://reward.ff.garena.com/",
+    "ML": "https://www.mobilelegends.com/",
+    "PUBG": "https://www.pubgmobile.com/redeem/",
+    "ROBLOX": "https://www.roblox.com/redeem",
+    "GENSHIN": "https://genshin.hoyoverse.com/gift",
+    "HSR": "https://hsr.hoyoverse.com/gift"
+  },
+  "items": [
+    {
+      "game": "GENSHIN",
+      "code": "THEWORLDSHELOVES",
+      "reward": "100 Primogem + 10 Mystic Enhancement Ore",
+      "status": "exp",
+      "verified": 0,
+      "checkedAt": "7 Des 2026",
+      "expiresAt": "2026-12-07T04:00:00Z",
+      "source": "Program khusus resmi Genshin Impact Versi 7.3",
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "CRYOARCHONAFS",
+      "reward": "100 Primogem + 5 Hero's Wit",
+      "status": "exp",
+      "verified": 0,
+      "checkedAt": "7 Des 2026",
+      "expiresAt": "2026-12-07T04:00:00Z",
+      "source": "Program khusus resmi Genshin Impact Versi 7.3",
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "THEHEADMAID",
+      "reward": "100 Primogem + 50.000 Mora",
+      "status": "exp",
+      "verified": 0,
+      "checkedAt": "7 Des 2026",
+      "expiresAt": "2026-12-07T04:00:00Z",
+      "source": "Program khusus resmi Genshin Impact Versi 7.3",
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "AZHGG7H2ZQZS",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "POYMANSXF877",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "QYJWFB784MFL",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "CDOF4X83H7X2",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "PJ2KEBRAYSRM",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "KHTQ9H12ZRJO",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "BDDXLL2RKD9S",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "GENSHIN",
+      "code": "GENSHINGIFT",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47663595"
+    },
+    {
+      "game": "HSR",
+      "code": "NS4DU8AAGXBP",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47496131"
+    },
+    {
+      "game": "HSR",
+      "code": "AEONAHA",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47496131"
+    },
+    {
+      "game": "HSR",
+      "code": "PEARLAPPRAISE",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47496131"
+    },
+    {
+      "game": "HSR",
+      "code": "DSLSPNBREASP",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47496131"
+    },
+    {
+      "game": "HSR",
+      "code": "STARRAILGIFT",
+      "reward": "Hadiah dan masa berlaku belum dikonfirmasi oleh AL345. Periksa di halaman penukaran resmi.",
+      "status": "ragu",
+      "verified": 0,
+      "checkedAt": "7 Des 2026 — laporan komunitas, belum diuji",
+      "source": "Daftar komunitas HoYoLAB; bukan konfirmasi status aktif",
+      "sourceUrl": "https://www.hoyolab.com/article/47496131"
+    }
+  ]
+}
