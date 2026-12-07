@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:00:00Z",
+  "generatedAt": "2026-12-07T14:27:16.987561+00:00",
   "note": "Status aktif tidak ditentukan hanya dari daftar pihak ketiga. Kode berlabel BELUM TERVERIFIKASI harus dicoba di halaman resmi; kode live-stream di bawah sudah melewati tenggat resmi.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
@@ -19,7 +19,8 @@
       "checkedAt": "7 Des 2026",
       "expiresAt": "2026-12-07T04:00:00Z",
       "source": "Program khusus resmi Genshin Impact Versi 7.3",
-      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+      "statusNote": "Melewati batas waktu yang diumumkan; bukan hasil uji penukaran."
     },
     {
       "game": "GENSHIN",
@@ -30,7 +31,8 @@
       "checkedAt": "7 Des 2026",
       "expiresAt": "2026-12-07T04:00:00Z",
       "source": "Program khusus resmi Genshin Impact Versi 7.3",
-      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+      "statusNote": "Melewati batas waktu yang diumumkan; bukan hasil uji penukaran."
     },
     {
       "game": "GENSHIN",
@@ -41,7 +43,8 @@
       "checkedAt": "7 Des 2026",
       "expiresAt": "2026-12-07T04:00:00Z",
       "source": "Program khusus resmi Genshin Impact Versi 7.3",
-      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY"
+      "sourceUrl": "https://www.youtube.com/watch?v=BiRyA5HAvFY",
+      "statusNote": "Melewati batas waktu yang diumumkan; bukan hasil uji penukaran."
     },
     {
       "game": "GENSHIN",

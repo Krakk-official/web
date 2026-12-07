@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-07T14:25:18.228498+00:00",
+  "generatedAt": "2026-12-07T14:27:24.086332+00:00",
   "successfulSources": [
     "Free Fire",
-    "MLBB",
     "PUBG Mobile",
     "Genshin Impact",
     "Honkai Star Rail",
@@ -18,8 +17,9 @@
     {
       "game": "ML",
       "name": "MLBB",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
     },
     {
       "game": "PUBG",
@@ -37,7 +37,7 @@
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "game": "ROBLOX",
@@ -46,7 +46,9 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "MLBB: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+  ],
   "items": [
     {
       "game": "FF",
@@ -114,16 +116,6 @@
       "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
       "date": "2026-11-10T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzNnAzbHdlaWtFOHpZd2lqWk12c1YxeHN1VVpOQXVITllkWWt5TC10RGQ5ZlJHQlQzWUNZTUhDTlp2LUlMV0hpNE5sSHF5dUVIdVFHLVNB?oc=5",
-      "source": "Google News index • www.hoyoverse.com",
-      "publisherUrl": "https://www.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "HSR",
-      "title": "\"Honkai: Star Rail\" Versi 4.5 \"Pertaruhan di Astropolis\" Segera Dirilis - www.hoyoverse.com",
-      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
-      "date": "2026-08-25T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTczFJZkd2Ymh3dFBERFlwTzBrSUNUOWFKeVg3U3JyQzBaVTFKS210dkVQeXcxVXRLQm9qaTN5a0I4eTJEQllGUnZ2SFRjNzZmWkJtNnZn?oc=5",
       "source": "Google News index • www.hoyoverse.com",
       "publisherUrl": "https://www.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
