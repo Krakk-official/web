@@ -88,6 +88,14 @@ class SiteScriptTests(unittest.TestCase):
         self.assertTrue((ROOT / "sw.js").is_file())
         self.assertTrue((ROOT / "icon.svg").is_file())
 
+    def test_offline_navigation_keeps_each_cached_page(self):
+        worker = (ROOT / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('cache.put(request,response.clone())', worker)
+        self.assertIn('caches.match(request,{ignoreSearch:true})', worker)
+        self.assertIn('"./about.html"', worker)
+        self.assertIn('"./privacy.html"', worker)
+        self.assertIn('"./disclaimer.html"', worker)
+
     def test_event_status_uses_jakarta_local_date(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('timeZone:"Asia/Jakarta"', html)
