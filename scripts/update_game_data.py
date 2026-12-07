@@ -138,20 +138,39 @@ def parse_moonton_news(html_data):
         re.I | re.S
     )
     for match in pattern.finditer(html_text):
-        title = clean_html(match.group("body"), 180)
+        body = match.group("body")
+        parts = [
+            clean_html(part, 500)
+            for part in re.split(r"</(?:div|p|h[1-6]|span|li)>", body, flags=re.I)
+        ]
+        parts = [part for part in parts if part]
+        date_index = next((i for i, part in enumerate(parts) if re.search(r"20\d{2}/\d{2}/\d{2}", part)), None)
+        if date_index is not None:
+            date_match = re.search(r"20\d{2}/\d{2}/\d{2}", parts[date_index])
+            date_text = date_match.group(0)
+            title_parts = [re.sub(r"^20\d{2}/\d{2}/\d{2}\s*", "", part).strip() for part in parts[date_index:]]
+            title_parts = [part for part in title_parts if part]
+            title = next((part for part in title_parts if "mobile legends" in part.lower() or "mlbb" in part.lower()), "")
+            summary = next((part for part in title_parts if part and part != title), "")
+        else:
+            context = html_text[max(0, match.start() - 2600):min(len(html_text), match.end() + 1400)]
+            date_matches = list(re.finditer(r"20\d{2}/\d{2}/\d{2}", context))
+            if not date_matches:
+                continue
+            anchor_offset = match.start() - max(0, match.start() - 2600)
+            nearest = min(date_matches, key=lambda item: abs(item.start() - anchor_offset))
+            date_text = nearest.group(0)
+            title = clean_html(body, 500)
+            summary = ""
+        title = clean_html(title, 180)
         if "mobile legends" not in title.lower() and "mlbb" not in title.lower():
             continue
-        context = html_text[max(0, match.start() - 2600):min(len(html_text), match.end() + 1400)]
-        dates = re.findall(r"20\d{2}/\d{2}/\d{2}", context)
-        if not dates:
-            continue
         try:
-            published = datetime.strptime(dates[-1], "%Y/%m/%d").replace(tzinfo=timezone.utc)
+            published = datetime.strptime(date_text, "%Y/%m/%d").replace(tzinfo=timezone.utc)
         except ValueError:
             continue
         href = match.group("href")
         url = href if href.startswith("https://") else "https://en.moonton.com" + href
-        summary = clean_html(context, 320)
         results.append({
             "game": "ML", "title": title,
             "summary": summary or "Pengumuman resmi MOONTON Games untuk Mobile Legends: Bang Bang.",
@@ -168,7 +187,6 @@ def parse_moonton_news(html_data):
     if not unique:
         raise RuntimeError("halaman resmi MOONTON tidak memuat artikel MLBB dalam 90 hari terakhir")
     return sorted(unique.values(), key=lambda item: item["date"], reverse=True)[:8]
-
 
 def moonton_news():
     page = fetch("https://en.moonton.com/news/index.html")
