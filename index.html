@@ -173,7 +173,7 @@ async function loadAutoGameUpdates(){
     {key:"HSR",label:"🚄 HONKAI STAR RAIL"}
   ];
   try{
-    const response=await fetch("data/game-updates.json? t=".replace(" ","")+Date.now(),{cache:"no-store"});
+    const response=await fetch("data/game-updates.json?t="+Date.now(),{cache:"no-store"});
     if(!response.ok) throw new Error("HTTP "+response.status);
     const payload=await response.json();
     const items=Array.isArray(payload.items)?payload.items:[];
