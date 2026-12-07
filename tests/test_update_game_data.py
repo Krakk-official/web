@@ -23,6 +23,11 @@ class FeedParserTests(unittest.TestCase):
         ids = {str(row.get("universeId") or row.get("universe_id")) for row in rows}
         self.assertEqual(ids, {"123", "789"})
 
+    def test_roblox_watchlist_has_five_named_experiences(self):
+        names = {item["name"] for item in updater.ROBLOX_WATCHLIST}
+        self.assertEqual(names, {"Blox Fruits", "Grow a Garden", "Blade Ball", "Brookhaven RP", "Pet Simulator 99"})
+        self.assertEqual(len(updater.ROBLOX_WATCHLIST), 5)
+
     def test_rejects_missing_publisher(self):
         xml = b"""<rss><channel><item><title>Unknown</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>"""
         self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
