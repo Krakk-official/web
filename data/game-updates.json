@@ -1,14 +1,56 @@
 {
-  "generatedAt": "2026-12-07T13:33:28.114362+00:00",
+  "generatedAt": "2026-12-07T13:35:00.716645+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
-    "PUBG Mobile",
-    "Genshin Impact",
-    "Honkai Star Rail",
     "Roblox"
   ],
-  "sourceErrors": [],
+  "sourceStatus": [
+    {
+      "game": "FF",
+      "name": "Free Fire",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "game": "ML",
+      "name": "MLBB",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "game": "PUBG",
+      "name": "PUBG Mobile",
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+    },
+    {
+      "game": "GENSHIN",
+      "name": "Genshin Impact",
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+    },
+    {
+      "game": "HSR",
+      "name": "Honkai Star Rail",
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+    },
+    {
+      "game": "ROBLOX",
+      "name": "Roblox",
+      "status": "ok",
+      "count": 10
+    }
+  ],
+  "sourceErrors": [
+    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir",
+    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir",
+    "Honkai Star Rail: RuntimeError: tidak ada artikel dari domain resmi dalam 180 hari terakhir"
+  ],
   "items": [
     {
       "game": "FF",
@@ -116,6 +158,26 @@
       "summary": "Key Takeaways Signed Distance Fields, Virtual Texturing, and Projected Decals for Terrain are now in Early Access. These updates give you smoother terrain, sharper materials at far distances, and decals that follow terr…",
       "date": "2026-12-07T11:36:32.236000+00:00",
       "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Studio Beta] Next Generation Physics Solver: A More Stable Foundation for Physics",
+      "summary": "Hello Creators, After years of development, we’re thrilled to release the Next Generation Physics Solver into Studio Beta! This ground-up replacement for Roblox’s existing solver is built for stability and robustness,…",
+      "date": "2026-12-07T06:00:06.507000+00:00",
+      "url": "https://devforum.roblox.com/t/studio-beta-next-generation-physics-solver-a-more-stable-foundation-for-physics/5012672",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Studio Beta] AnimatedImage: Bring Your 2D Animations to Roblox",
+      "summary": "Hi Creators, At RDC this year, we announced that new capabilities and tools to supercharge building 2D games were coming to the platform. Today, we’re launching our Studio Beta for our new 2D image animation ecosystem…",
+      "date": "2026-12-06T04:58:56+00:00",
+      "url": "https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
