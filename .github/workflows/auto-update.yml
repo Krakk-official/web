@@ -28,6 +28,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Uji parser feed otomatis
+        run: python -m unittest discover -s tests -v
+
       - name: Ambil berita dari sumber yang dikonfigurasi
         run: |
           set +e
