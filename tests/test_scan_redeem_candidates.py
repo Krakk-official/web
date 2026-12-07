@@ -1,0 +1,45 @@
+import sys
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import scan_redeem_candidates as scanner
+
+class RedeemCandidateScannerTests(unittest.TestCase):
+    def test_separates_active_and_expired_codes(self):
+        html = """
+        <h2>Working codes</h2><ul><li><code>se237hey1</code></li><li><strong>k0m3fvyza</strong></li></ul>
+        <h2>Expired codes</h2><ul><li><code>fa79ta3xz</code></li></ul>
+        """
+        active, expired = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9]{8,16}\\b")
+        self.assertIn("se237hey1", active)
+        self.assertIn("k0m3fvyza", active)
+        self.assertIn("fa79ta3xz", expired)
+        self.assertNotIn("fa79ta3xz", active)
+
+    def test_requires_two_sources_before_adding_candidate(self):
+        payload = {"items": []}
+        reports = {
+            ("ML", ""): {
+                "se237hey1": {"active": {"Pocket Gamer"}, "expired": set(), "sourceUrls": ["https://example.com"]}
+            }
+        }
+        added, _ = scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(added, 0)
+        self.assertEqual(payload["items"], [])
+
+    def test_new_candidate_stays_unverified_with_two_sources(self):
+        payload = {"items": []}
+        reports = {
+            ("ML", ""): {
+                "se237hey1": {"active": {"Pocket Gamer", "Dexerto"}, "expired": set(), "sourceUrls": ["https://example.com/a", "https://example.com/b"]}
+            }
+        }
+        added, _ = scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(added, 1)
+        self.assertEqual(payload["items"][0]["status"], "ragu")
+        self.assertEqual(payload["items"][0]["verified"], 0)
+
+if __name__ == "__main__":
+    unittest.main()
