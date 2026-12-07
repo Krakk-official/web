@@ -137,7 +137,7 @@ def indexed_news(game, query, domains):
         if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
     ]
     if not items:
-        raise RuntimeError("tidak ada artikel dari domain resmi dalam 180 hari terakhir")
+        raise RuntimeError("tidak ada artikel dari domain resmi dalam 90 hari terakhir")
     return items
 
 def roblox_items():
@@ -165,7 +165,7 @@ def roblox_items():
         if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
     ]
     if not results:
-        raise RuntimeError("Roblox tidak mengembalikan item dalam 180 hari terakhir")
+        raise RuntimeError("Roblox tidak mengembalikan item dalam 90 hari terakhir")
     return results[:10]
 
 def extract_roblox_games(node):
