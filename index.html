@@ -96,15 +96,22 @@ async function loadAutoGameUpdates(){
     const items=Array.isArray(payload.items)?payload.items:[];
     const errors=Array.isArray(payload.sourceErrors)?payload.sourceErrors:[];
     const successes=Array.isArray(payload.successfulSources)?payload.successfulSources:[];
+    const sourceStatus=Array.isArray(payload.sourceStatus)?payload.sourceStatus:[];
     target.textContent="";
     let rendered=0;
     groups.forEach(group=>{
       const groupItems=items.filter(item=>item.game===group.key);
-      if(!groupItems.length)return;
+      const source=sourceStatus.find(item=>item.game===group.key);
       const heading=document.createElement("h3");
       heading.style.cssText="margin:14px 0 10px;color:#ffcc00";
       heading.textContent=group.label;
       target.appendChild(heading);
+      if(!groupItems.length){
+        const empty=document.createElement("p");
+        empty.className="meta";
+        empty.textContent=source&&source.status==="ok"?"Sumber terhubung; belum ada artikel terbaru untuk ditampilkan.":"Belum ada berita terbaru yang lolos verifikasi sumber.";
+        target.appendChild(empty);
+      }
       groupItems.forEach(item=>{
         const card=document.createElement("div");card.className="update-card";
         const label=document.createElement("span");label.className="update-label";label.textContent=item.label||"UPDATE TERBARU";card.appendChild(label);
@@ -119,7 +126,7 @@ async function loadAutoGameUpdates(){
     });
     if(rendered)document.getElementById("staticUpdateFallback").style.display="none";
     const generated=payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"}):"waktu tidak tersedia";
-    const summary="Feed terakhir diproses: "+generated+" WIB. Sumber berhasil: "+(successes.join(", ")||"tidak ada")+".";
+    const summary="Feed terakhir diproses: "+generated+" WIB. Sumber dengan artikel terbaru: "+(successes.join(", ")||"tidak ada")+".";
     status.textContent=errors.length?summary+" PERINGATAN: "+errors.join(" | "):summary;
     if(!rendered)status.textContent+=" Belum ada artikel yang dapat ditampilkan.";
   }catch(error){
