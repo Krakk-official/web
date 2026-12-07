@@ -24,7 +24,8 @@ STOPWORDS = {
     "beli", "stat", "reset", "boost", "cosmetic", "uncommon", "pack",
     "choose", "scroll", "press", "enter", "tap", "claim", "click", "open",
     "start", "select", "settings", "button", "menu", "step", "player",
-    "brazil", "turkiye", "turkey", "global", "regional", "region", "server"
+    "brazil", "turkiye", "turkey", "global", "regional", "region", "server",
+    "anime", "fisch", "simulator", "pets", "pet"
 }
 
 SOURCES = [
@@ -42,8 +43,6 @@ SOURCES = [
     {"game": "ROBLOX", "experience": "Grow a Garden", "name": "GuildMeta", "url": "https://guildmeta.com/roblox/grow-a-garden-codes", "pattern": r"(?i)\b[a-z0-9_]{6,20}\b"},
     {"game": "ROBLOX", "experience": "Blade Ball", "name": "RBXScoop", "url": "https://rbxscoop.com/blade-ball/codes/", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
     {"game": "ROBLOX", "experience": "Blade Ball", "name": "Codblox", "url": "https://codblox.com/en/codes/blade-ball", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
-    {"game": "ROBLOX", "experience": "Pet Simulator 99", "name": "RBX Radar", "url": "https://rbxradar.com/codes/pet-simulator-99", "pattern": r"(?i)\b[a-z0-9_-]{5,24}\b", "requireFreshness": True},
-    {"game": "ROBLOX", "experience": "Pet Simulator 99", "name": "BloxArchive", "url": "https://bloxarchive.com/pet-simulator-99-codes", "pattern": r"(?i)\b[a-z0-9_-]{5,24}\b", "requireFreshness": True},
 ]
 
 def clean_text(value):
