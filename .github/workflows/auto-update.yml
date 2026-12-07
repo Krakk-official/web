@@ -9,6 +9,7 @@ on:
       - "tests/test_update_game_data.py"
       - "tests/test_update_redeem_codes.py"
       - "tests/test_site_script.py"
+      - "index.html"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
