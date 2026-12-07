@@ -54,6 +54,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         <title>Free Fire redeem codes</title>
         <link>https://news.google.com/rss/articles/example</link>
         <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
+        <description>&lt;code&gt;ABCD1234EF56&lt;/code&gt;</description>
         <source url="https://www.rival.co.id">Rival</source>
         </item></channel></rss>"""
         source = {
@@ -65,7 +66,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         def fake_fetch(url):
             if "news.google.com/rss/search" in url:
                 return rss
-            return "<h2>Working codes</h2><li><code>ABCD1234EF56</code></li>"
+            return "<h2>Working codes</h2>"
         reports = {}
         errors = []
         status = scanner.scan_google_news(source, reports, errors, fake_fetch, datetime(2026, 12, 7, 12, tzinfo=timezone.utc))
