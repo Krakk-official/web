@@ -72,6 +72,22 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(payload["items"], [])
 
 
+
+    def test_single_trusted_tracker_adds_candidate_as_unverified(self):
+        payload = {"items": []}
+        reports = {
+            ("FF", ""): {
+                "ABCD1234EF56": {
+                    "active": {"FFAPKDownload"}, "expired": set(),
+                    "sourceUrls": ["https://ffapkdownload.com/codes/"], "minSources": 1
+                }
+            }
+        }
+        added, _ = scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertEqual(added, 1)
+        self.assertEqual(payload["items"][0]["status"], "ragu")
+        self.assertEqual(payload["items"][0]["sourceCount"], 1)
+
     def test_conflicting_active_and_expired_sources_remain_doubtful(self):
         payload = {"items": [{"game": "FF", "code": "ABCD1234EF56", "status": "ragu", "verified": 0}]}
         reports = {
