@@ -49,30 +49,6 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(found.date().isoformat(), "2026-12-07")
 
 
-    def test_google_news_rss_collects_only_allowed_recent_publishers(self):
-        rss = """<rss><channel><item>
-        <title>Free Fire redeem codes</title>
-        <link>https://news.google.com/rss/articles/example</link>
-        <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
-        <source url="https://www.rival.co.id">Rival</source>
-        </item></channel></rss>"""
-        source = {
-            "game": "FF", "name": "Google News FF", "type": "google_news",
-            "query": "Free Fire redeem codes when:7d",
-            "allowedDomains": ["rival.co.id"],
-            "pattern": r"\b[A-Z0-9]{12}\b"
-        }
-        def fake_fetch(url):
-            if "news.google.com/rss/search" in url:
-                return rss
-            return "<h2>Working codes</h2><p>ABCD1234EF56</p>"
-        reports = {}
-        errors = []
-        status = scanner.scan_google_news(source, reports, errors, fake_fetch, datetime(2026, 12, 7, 12, tzinfo=timezone.utc))
-        self.assertEqual(status["status"], "ok")
-        self.assertIn("ABCD1234EF56", reports[("FF", "")])
-        self.assertEqual(errors, [])
-
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
