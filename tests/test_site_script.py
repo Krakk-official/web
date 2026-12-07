@@ -35,6 +35,13 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('String(d.experience||"").toLowerCase().includes(q)', html)
         self.assertIn('Cari kode / game / hadiah', html)
 
+
+    def test_official_redemption_links_are_correct(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
+        self.assertIn("https://hsr.hoyoverse.com/gift", html)
+        self.assertIn("roblox.com/redeem hanya untuk gift card", html)
+
     def test_dynamic_data_sources_are_connected(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
