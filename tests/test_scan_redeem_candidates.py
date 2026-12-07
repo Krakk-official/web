@@ -33,6 +33,15 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertNotIn("Honkai", active)
         self.assertIn("fa79ta3xz", expired)
 
+
+    def test_filters_instruction_words_and_regions(self):
+        html = """
+        <h2>Working codes</h2>
+        <li>Choose</li><li>Brazil</li><li>SUB2CAPTAINMAUI</li>
+        """
+        active, _ = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9_]{5,24}\\b")
+        self.assertEqual(active, {"SUB2CAPTAINMAUI"})
+
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
