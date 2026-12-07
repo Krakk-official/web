@@ -79,7 +79,7 @@ def code_blocks(html):
 
 def heading_positions(html, markers):
     positions = []
-    for match in re.finditer(r"<h[1-6]\\b[^>]*>(.*?)</h[1-6]>", html, flags=re.I | re.S):
+    for match in re.finditer(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", html, flags=re.I | re.S):
         heading = clean_text(match.group(1)).lower()
         if any(marker in heading for marker in markers):
             positions.append(match.start())
