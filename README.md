@@ -1,0 +1,42 @@
+# AL345 — Gaming Tools
+
+**Website:** https://krakk-official.github.io/web/  
+**Repository:** https://github.com/krakk-official/web
+
+AL345 adalah website statis berbasis GitHub Pages. Tidak menggunakan Supabase atau database eksternal.
+
+## Pembaruan otomatis
+
+- GitHub Actions berjalan setiap 6 jam.
+- Pembaruan dapat dijalankan manual melalui **GitHub → Actions → AL345 Auto Update → Run workflow**.
+- Tes parser dijalankan sebelum data disimpan.
+- Data yang diperbarui mencakup berita game, status kode redeem, tren Roblox, dan daftar pantauan lima pengalaman Roblox.
+
+## Aturan kode redeem
+
+- Kode dari daftar komunitas/media ditampilkan sebagai **DIRAGUKAN / BELUM TERVERIFIKASI**.
+- Sebagian besar kandidat baru harus ditemukan pada minimal dua sumber. Dua pemantau tunggal yang masih segar hanya boleh menambahkan kandidat dengan status diragukan.
+- Kode tidak otomatis diberi status AKTIF hanya karena tercantum di situs lain.
+- Kode ditandai kedaluwarsa bila ada tenggat yang dapat diperiksa atau bukti sumber yang cukup.
+- AL345 tidak masuk ke akun game dan tidak mengirim kode untuk diuji. Keberhasilan penukaran tetap bergantung pada akun, server, kuota, dan masa berlaku.
+
+## Data Roblox
+
+Daftar pantauan: Blox Fruits, Grow a Garden, Blade Ball, Brookhaven RP, dan Pet Simulator 99.
+
+Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu pembaruan pengalaman. Data ini **bukan** feed event dalam game secara langsung. API event untuk pengalaman milik developer lain dapat memerlukan izin atau kunci API dari pemiliknya.
+
+## Batasan sumber
+
+- Sumber yang memerlukan login, API berizin, atau akses privat seperti sebagian grup Facebook, Discord, dan TikTok tidak dianggap otomatis terhubung.
+- Kode yang belum bisa dikonfirmasi melalui sumber yang layak tetap diberi label diragukan.
+- Tidak ada jaminan semua kode yang beredar dapat ditemukan atau berhasil ditukar.
+
+## Struktur data
+
+- data/game-updates.json — berita dan pembaruan game.
+- data/roblox-trending.json — daftar Roblox populer.
+- data/roblox-watchlist.json — statistik lima pengalaman Roblox.
+- data/redeem-codes.json — kode redeem dan bukti sumber.
+- scripts/ — pembaruan data otomatis.
+- tests/ — tes parser dan aturan penyaringan.
