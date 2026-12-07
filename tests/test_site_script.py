@@ -37,11 +37,20 @@ class SiteScriptTests(unittest.TestCase):
 
 
 
-    def test_admin_panel_is_labeled_local_and_explains_global_data_file(self):
+    def test_public_page_does_not_expose_fake_local_admin_panel(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("ADMIN LOKAL", html)
-        self.assertIn("data/redeem-codes.json harus diperbarui", html)
-        self.assertIn("PIN 345 bukan pengamanan server", html)
+        self.assertNotIn('id="adminLogin"', html)
+        self.assertNotIn('id="adminPanel"', html)
+        self.assertNotIn('onclick="openAdmin()"', html)
+        self.assertIn("Bukan situs resmi Garena", html)
+
+    def test_modern_responsive_homepage_is_present(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("NEXT-GEN GAMING HUB", html)
+        self.assertIn("Satu tempat.", html)
+        self.assertIn("5 ROBLOX", html)
+        self.assertIn("@media(max-width:680px)", html)
+        self.assertIn("prefers-reduced-motion", html)
 
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
