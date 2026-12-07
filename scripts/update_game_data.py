@@ -6,6 +6,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -167,6 +168,112 @@ def roblox_items():
         raise RuntimeError("Roblox tidak mengembalikan item dalam 180 hari terakhir")
     return results[:10]
 
+def extract_roblox_games(node):
+    """Recursively extract chart rows; Roblox's public Discover response can nest them."""
+    found = []
+    if isinstance(node, dict):
+        universe_id = node.get("universeId") or node.get("universe_id")
+        if universe_id:
+            found.append(node)
+        for value in node.values():
+            found.extend(extract_roblox_games(value))
+    elif isinstance(node, list):
+        for value in node:
+            found.extend(extract_roblox_games(value))
+    return found
+
+def roblox_trending_items():
+    session_id = uuid.uuid4().hex
+    base = "https://apis.roblox.com/explore-api/v1/"
+    params = urllib.parse.urlencode({
+        "sessionId": session_id, "device": "computer", "country": "all"
+    })
+    sorts_payload = json.loads(fetch(base + "get-sorts?" + params).decode("utf-8"))
+    sorts = sorts_payload.get("sorts", [])
+    wanted = {"top-trending", "up-and-coming"}
+    selected = [
+        row for row in sorts
+        if (row.get("sortId") or row.get("token")) in wanted
+    ]
+    if not selected:
+        raise RuntimeError("Roblox Discover tidak mengembalikan chart Top Trending/Up-and-Coming")
+
+    candidates = []
+    for sort in selected:
+        sort_id = sort.get("sortId") or sort.get("token")
+        query = urllib.parse.urlencode({
+            "sessionId": session_id, "sortId": sort_id,
+            "device": "computer", "country": "all", "maxRows": 50
+        })
+        payload = json.loads(fetch(base + "get-sort-content?" + query).decode("utf-8"))
+        candidates.extend(extract_roblox_games(payload))
+
+    unique = {}
+    for row in candidates:
+        uid = row.get("universeId") or row.get("universe_id")
+        if uid:
+            unique[str(uid)] = row
+    if not unique:
+        raise RuntimeError("Chart Roblox tidak berisi universeId game")
+
+    ids = list(unique.keys())[:50]
+    stats_url = "https://games.roblox.com/v1/games?" + urllib.parse.urlencode({
+        "universeIds": ",".join(ids)
+    })
+    stats_payload = json.loads(fetch(stats_url).decode("utf-8"))
+    stats = stats_payload.get("data", [])
+    if not stats:
+        raise RuntimeError("Roblox tidak mengembalikan detail game untuk chart")
+    results = []
+    for game in stats:
+        uid = str(game.get("id", ""))
+        source_row = unique.get(uid, {})
+        place_id = game.get("rootPlaceId")
+        if not game.get("name") or not place_id:
+            continue
+        results.append({
+            "name": game["name"],
+            "universeId": uid,
+            "playing": int(game.get("playing") or source_row.get("playerCount") or 0),
+            "visits": int(game.get("visits") or 0),
+            "genre": game.get("genre") or source_row.get("genreL1") or "Tidak tersedia",
+            "url": "https://www.roblox.com/games/" + str(place_id),
+            "source": "Roblox Discover public chart",
+            "sort": source_row.get("sortId") or "Top Trending / Up-and-Coming"
+        })
+    results.sort(key=lambda item: item["playing"], reverse=True)
+    if not results:
+        raise RuntimeError("Tidak ada game Roblox yang memiliki data publik lengkap")
+    return results[:15]
+
+def update_roblox_trending():
+    path = ROOT / "data" / "roblox-trending.json"
+    previous = {"items": []}
+    if path.exists():
+        try:
+            previous = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    try:
+        items = roblox_trending_items()
+        payload = {
+            "updatedAt": datetime.now(timezone.utc).isoformat(),
+            "source": "Roblox Discover public chart API",
+            "sourceError": "",
+            "items": items
+        }
+        print("Roblox trending: " + str(len(items)) + " game")
+    except Exception as exc:
+        payload = {
+            "updatedAt": datetime.now(timezone.utc).isoformat(),
+            "source": "Roblox Discover public chart API",
+            "sourceError": type(exc).__name__ + ": " + str(exc),
+            "items": previous.get("items", [])
+        }
+        print("PERINGATAN Roblox trending: " + payload["sourceError"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+
 def main():
     old = {"items": []}
     if OUTPUT.exists():
@@ -229,6 +336,7 @@ def main():
     OUTPUT.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Sumber berhasil:", ", ".join(successes) or "tidak ada")
     print("Total data tersimpan:", len(output["items"]))
+    update_roblox_trending()
     if errors:
         raise SystemExit("Sumber gagal: " + " | ".join(errors))
 
