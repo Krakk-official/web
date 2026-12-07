@@ -1,0 +1,32 @@
+import re
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+class SiteScriptTests(unittest.TestCase):
+    def test_main_script_has_valid_javascript_syntax(self):
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node.js is not installed in this environment")
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        match = re.search(r"<script>(.*?)</script>", html, re.S)
+        self.assertIsNotNone(match, "index.html must contain its application script")
+        with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as handle:
+            handle.write(match.group(1))
+            handle.flush()
+            result = subprocess.run([node, "--check", handle.name], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_dynamic_data_sources_are_connected(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('fetch("data/redeem-codes.json', html)
+        self.assertIn('fetch("data/game-spotlight.json', html)
+        self.assertIn('fetch("data/roblox-trending.json', html)
+        self.assertIn('fetch("data/game-updates.json', html)
+
+if __name__ == "__main__":
+    unittest.main()
