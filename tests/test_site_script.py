@@ -78,6 +78,21 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("iklan", privacy)
         self.assertIn("localstorage", privacy)
 
+    def test_progressive_web_app_files_and_registration_exist(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('rel="manifest"', html)
+        self.assertIn('navigator.serviceWorker.register("./sw.js")', html)
+        self.assertIn('id="installAppBtn"', html)
+        manifest = __import__("json").loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["display"], "standalone")
+        self.assertTrue((ROOT / "sw.js").is_file())
+        self.assertTrue((ROOT / "icon.svg").is_file())
+
+    def test_event_status_uses_jakarta_local_date(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('timeZone:"Asia/Jakarta"', html)
+        self.assertIn('formatToParts(new Date())', html)
+
     def test_dynamic_data_sources_are_connected(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
