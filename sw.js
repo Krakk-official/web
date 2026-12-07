@@ -28,10 +28,10 @@ self.addEventListener("fetch",event=>{
     event.respondWith((async()=>{
       try{
         const response=await fetch(request);
-        if(response.ok){const cache=await caches.open(CACHE_NAME);await cache.put(new URL("./",self.registration.scope),response.clone());}
+        if(response.ok){const cache=await caches.open(CACHE_NAME);await cache.put(request,response.clone());}
         return response;
       }catch(error){
-        return (await caches.match(new URL("./",self.registration.scope)))||Response.error();
+        return (await caches.match(request,{ignoreSearch:true}))||(await caches.match(new URL("./",self.registration.scope)))||Response.error();
       }
     })());
     return;
