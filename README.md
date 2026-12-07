@@ -35,7 +35,7 @@ Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu
 
 ## Panel pengelolaan
 
-Tidak ada panel admin web yang mengubah data publik. Tombol STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global disimpan melalui commit ke repository, dan workflow otomatis memperbarui file data.
+Tidak ada panel admin web yang mengubah data publik. Tautan STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global disimpan melalui commit ke repository, dan workflow otomatis memperbarui file data.
 
 ## Struktur data
 
