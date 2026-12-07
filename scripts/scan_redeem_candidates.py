@@ -100,6 +100,48 @@ def code_blocks(html):
             blocks.append((match.start(), text, "span"))
     return sorted(blocks, key=lambda item: item[0])
 
+def extract_page_date(html, now=None):
+    """Find the latest non-future date on a code page for freshness checks."""
+    now = now or datetime.now(timezone.utc)
+    text = clean_text(html)
+    candidates = []
+    months = {
+        "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+        "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7,
+        "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+        "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12,
+        "december": 12, "januari": 1, "februari": 2, "maret": 3, "april": 4,
+        "mei": 5, "juni": 6, "juli": 7, "agustus": 8, "september": 9,
+        "oktober": 10, "november": 11, "desember": 12
+    }
+    for match in re.finditer(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", text):
+        try:
+            candidates.append(datetime(int(match.group(1)), int(match.group(2)), int(match.group(3)), tzinfo=timezone.utc))
+        except ValueError:
+            pass
+    for match in re.finditer(r"\b(\d{1,2})[-/](\d{1,2})[-/](20\d{2})\b", text):
+        try:
+            candidates.append(datetime(int(match.group(3)), int(match.group(2)), int(match.group(1)), tzinfo=timezone.utc))
+        except ValueError:
+            pass
+    for match in re.finditer(r"\b([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(20\d{2})\b", text, re.I):
+        month = months.get(match.group(1).lower())
+        if month:
+            try:
+                candidates.append(datetime(int(match.group(3)), month, int(match.group(2)), tzinfo=timezone.utc))
+            except ValueError:
+                pass
+    for match in re.finditer(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b", text, re.I):
+        month = months.get(match.group(2).lower())
+        if month:
+            try:
+                candidates.append(datetime(int(match.group(3)), month, int(match.group(1)), tzinfo=timezone.utc))
+            except ValueError:
+                pass
+    candidates = [date for date in candidates if date <= now + timedelta(days=1)]
+    return max(candidates) if candidates else None
+
+
 def heading_entries(html):
     entries = []
     for match in re.finditer(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", html, flags=re.I | re.S):
