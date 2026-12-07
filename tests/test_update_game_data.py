@@ -23,6 +23,20 @@ class FeedParserTests(unittest.TestCase):
         ids = {str(row.get("universeId") or row.get("universe_id")) for row in rows}
         self.assertEqual(ids, {"123", "789"})
 
+
+    def test_parses_official_moonton_mlbb_news(self):
+        html = b"""<html><div class="news"><span>2026/12/04</span><a href="/news/402.html">MOONTON Games brings another Nickelodeon classic to MLBB as Avatar headlines Friend Fest 2026</a></div></html>"""
+        items = updater.parse_moonton_news(html)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["game"], "ML")
+        self.assertEqual(items[0]["url"], "https://en.moonton.com/news/402.html")
+        self.assertEqual(items[0]["date"], "2026-12-04T00:00:00+00:00")
+
+    def test_ignores_non_mlbb_moonton_news(self):
+        html = b"""<html><div><span>2026/12/04</span><a href="/news/401.html">MOONTON announces Magic Chess Go Go collaboration</a></div></html>"""
+        with self.assertRaises(RuntimeError):
+            updater.parse_moonton_news(html)
+
     def test_roblox_watchlist_has_five_named_experiences(self):
         names = {item["name"] for item in updater.ROBLOX_WATCHLIST}
         self.assertEqual(names, {"Blox Fruits", "Grow a Garden", "Blade Ball", "Brookhaven RP", "Pet Simulator 99"})
