@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-07T14:57:42.338440+00:00",
+  "generatedAt": "2026-12-07T15:04:23.370972+00:00",
   "successfulSources": [
     "Free Fire",
+    "MLBB",
     "PUBG Mobile",
     "Genshin Impact",
     "Honkai Star Rail",
@@ -17,9 +18,8 @@
     {
       "game": "ML",
       "name": "MLBB",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+      "status": "ok",
+      "count": 4
     },
     {
       "game": "PUBG",
@@ -46,9 +46,7 @@
       "count": 10
     }
   ],
-  "sourceErrors": [
-    "MLBB: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
-  ],
+  "sourceErrors": [],
   "items": [
     {
       "game": "FF",
@@ -59,6 +57,46 @@
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Leg…",
+      "summary": "Home News Games Esports About Us Back aaa bbbbb --> Join Us Address:上海市闵行区万源路2138号泓茂中心11层(工作日10点-19点） Email:HR@MOONTON.COM --> News ALL --> 2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Leg…",
+      "date": "2026-11-23T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/402.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
+      "title": "2026/11/19 Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026 Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming…",
+      "summary": "2026/12/04 MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026 Team Avatar has arrived in the Land of Dawn! Mobile Legends: Bang Bang (MLBB) has joined forces with global entertainment brand Nickelodeon to bring its beloved animated series, Avatar: The Last …",
+      "date": "2026-11-16T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/400.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
+      "title": "2026/11/16 DREAMMAX lead the Americas onto the world stage as the M8 World Championship heads to Europe DREAMMAX defeated Mexico's LYON 4-1 to claim the 2026 Mobile Legends: Bang B…",
+      "summary": "2026/11/23 Get Fired Up! FAIRY TAIL casts its magic on Magic Chess: Go Go's first anime collaboration Get fired up! The guild is embarking on a new adventure as Magic Chess: Go Go (MCGG) teams up with the beloved Japanese anime series, FAIRY TAIL, for its first anime collaboration! View More 2026/11/19 Mobile Legends: …",
+      "date": "2026-11-16T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/399.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
+      "title": "2026/11/16 Toshiba TV joins the inaugural MLBB SEA Championship Tour as Official Premium Partner; Group Draw launches 12 teams' road to the M8 World Championship Toshiba TV has joi…",
+      "summary": "2026/11/19 Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026 Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming company, MOONTON Games, has won the Esports Mobile Game of the Year at the Esports Awards 2026 in Miami, United States. The victory adds to…",
+      "date": "2026-11-09T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/398.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
       "game": "PUBG",
