@@ -43,6 +43,19 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(active, {"SUB2CAPTAINMAUI"})
 
 
+
+    def test_reads_only_code_list_headings_and_first_table_column(self):
+        html = """
+        <h2>Intro</h2><li>AppSpy</li>
+        <h2>Active redemption codes</h2>
+        <table><tr><td>NS4DU8AAGXBP</td><td>50 Stellar Jade</td></tr></table>
+        <h2>How to redeem</h2><li>Traveler Guide</li>
+        <h2>Expired codes</h2><table><tr><td>OLD123456789</td><td>Expired reward</td></tr></table>
+        """
+        active, expired = scanner.extract_section_codes(html, r"(?i)\\b[a-z0-9]{5,20}\\b")
+        self.assertEqual(active, {"NS4DU8AAGXBP"})
+        self.assertEqual(expired, {"OLD123456789"})
+
     def test_extracts_recent_page_date_and_ignores_future_event_date(self):
         html = "Updated on December 7th, 2026. Event ends December 29, 2026."
         found = scanner.extract_page_date(html, datetime(2026, 12, 7, tzinfo=timezone.utc))
