@@ -174,12 +174,18 @@ def scan_google_news(source, reports, errors, fetcher, now):
     scanned = 0
     domains_seen = set()
     seen_links = set()
-    for item in root.findall(".//item"):
+    rss_items = root.findall(".//item")
+    allowed_items = 0
+    observed_domains = set()
+    for item in rss_items:
         source_node = item.find("source")
         publisher_url = source_node.attrib.get("url", "") if source_node is not None else ""
         domain = urlparse(publisher_url).netloc.lower().removeprefix("www.")
+        if domain:
+            observed_domains.add(domain)
         if not domain or not any(domain == allowed or domain.endswith("." + allowed) for allowed in source["allowedDomains"]):
             continue
+        allowed_items += 1
         link = (item.findtext("link") or "").strip()
         if not link or link in seen_links:
             continue
@@ -218,7 +224,9 @@ def scan_google_news(source, reports, errors, fetcher, now):
     return {
         "game": source["game"], "experience": source.get("experience", ""),
         "source": "Google News RSS", "status": "ok" if scanned else "empty",
-        "articlesScanned": scanned, "publishers": sorted(domains_seen)
+        "rssItems": len(rss_items), "allowedPublisherItems": allowed_items,
+        "articlesScanned": scanned, "publishers": sorted(domains_seen),
+        "observedDomains": sorted(observed_domains)[:10]
     }
 
 
