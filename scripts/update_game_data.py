@@ -129,6 +129,52 @@ def parse_google_news_feed(xml_data, game, domains):
         })
     return results[:8]
 
+def parse_moonton_news(html_data):
+    """Parse the official MOONTON newsroom without relying on Google News indexing."""
+    html_text = html_data.decode("utf-8", errors="replace") if isinstance(html_data, bytes) else str(html_data)
+    results = []
+    pattern = re.compile(
+        r'<a\\b[^>]*href=["\\'](?P<href>(?:https://en\\.moonton\\.com)?/news/\\d+\\.html)["\\'][^>]*>(?P<body>.*?)</a>',
+        re.I | re.S
+    )
+    for match in pattern.finditer(html_text):
+        title = clean_html(match.group("body"), 180)
+        if "mobile legends" not in title.lower() and "mlbb" not in title.lower():
+            continue
+        context = html_text[max(0, match.start() - 2600):min(len(html_text), match.end() + 1400)]
+        dates = re.findall(r"20\\d{2}/\\d{2}/\\d{2}", context)
+        if not dates:
+            continue
+        try:
+            published = datetime.strptime(dates[-1], "%Y/%m/%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        href = match.group("href")
+        url = href if href.startswith("https://") else "https://en.moonton.com" + href
+        summary = clean_html(context, 320)
+        results.append({
+            "game": "ML", "title": title,
+            "summary": summary or "Pengumuman resmi MOONTON Games untuk Mobile Legends: Bang Bang.",
+            "date": published.isoformat(), "url": url,
+            "source": "MOONTON Games — News resmi",
+            "publisherUrl": "https://en.moonton.com/news/index.html",
+            "label": "PENGUMUMAN RESMI MOONTON"
+        })
+    cutoff = datetime.now(timezone.utc) - timedelta(days=90)
+    unique = {}
+    for item in results:
+        if datetime.fromisoformat(item["date"]) >= cutoff:
+            unique[item["url"]] = item
+    if not unique:
+        raise RuntimeError("halaman resmi MOONTON tidak memuat artikel MLBB dalam 90 hari terakhir")
+    return sorted(unique.values(), key=lambda item: item["date"], reverse=True)[:8]
+
+
+def moonton_news():
+    page = fetch("https://en.moonton.com/news/index.html")
+    return parse_moonton_news(page)
+
+
 def indexed_news(game, query, domains):
     params = urllib.parse.urlencode({"q": query, "hl": "id", "gl": "ID", "ceid": "ID:id"})
     xml_data = fetch(GOOGLE_NEWS + params)
@@ -306,7 +352,7 @@ def update_roblox_watchlist():
         }
         print("PERINGATAN Roblox watchlist: " + result["sourceError"])
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 def update_roblox_trending():
     path = ROOT / "data" / "roblox-trending.json"
@@ -346,7 +392,7 @@ def main():
     items, errors, successes, source_status = [], [], [], []
     for name, game, query, domains in SOURCES:
         try:
-            fresh = indexed_news(game, query, domains)
+            fresh = moonton_news() if game == "ML" else indexed_news(game, query, domains)
             items.extend(fresh)
             successes.append(name)
             source_status.append({"game": game, "name": name, "status": "ok", "count": len(fresh)})
