@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh expiry labels for curated redeem codes without inventing or validating codes."""
+"""Refresh redeem-code expiry and remove expired entries from public data."""
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -9,33 +9,39 @@ DATA = ROOT / "data" / "redeem-codes.json"
 
 def refresh(payload, now=None):
     now = now or datetime.now(timezone.utc)
+    kept = []
+    removed = []
     for item in payload.get("items", []):
         expiry = item.get("expiresAt")
+        expired = item.get("status") == "exp"
         if expiry:
             try:
                 deadline = datetime.fromisoformat(expiry.replace("Z", "+00:00"))
                 if deadline.tzinfo is None:
                     deadline = deadline.replace(tzinfo=timezone.utc)
-                if deadline <= now:
-                    item["status"] = "exp"
-                    item["statusNote"] = "Melewati batas waktu yang diumumkan; bukan hasil uji penukaran."
+                expired = expired or deadline <= now
             except (TypeError, ValueError):
                 item["status"] = "ragu"
+                item["verified"] = 0
                 item["statusNote"] = "Format tanggal kedaluwarsa tidak valid; status perlu pemeriksaan manual."
-        elif item.get("status") == "aktif":
-            # Never call a code active without a dated source and a current expiry check.
+        if expired:
+            removed.append(item.get("code", ""))
+            continue
+        if item.get("status") == "aktif" and not item.get("expiresAt"):
             item["status"] = "ragu"
+            item["verified"] = 0
             item["statusNote"] = "Tidak ada tenggat resmi yang tersimpan; status aktif tidak dapat dipastikan."
+        kept.append(item)
+    payload["items"] = kept
     payload["generatedAt"] = now.astimezone(timezone.utc).isoformat()
+    payload["expiredRemoved"] = len(removed)
     return payload
 
 def main():
     payload = json.loads(DATA.read_text(encoding="utf-8"))
     refresh(payload)
     DATA.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    expired = sum(1 for item in payload.get("items", []) if item.get("status") == "exp")
-    uncertain = sum(1 for item in payload.get("items", []) if item.get("status") == "ragu")
-    print(f"Kode diproses: {len(payload.get('items', []))}; kedaluwarsa berdasarkan tenggat: {expired}; belum terverifikasi: {uncertain}")
+    print(f"Kode tersisa: {len(payload.get('items', []))}; kode expired dihapus: {payload.get('expiredRemoved', 0)}")
 
 if __name__ == "__main__":
     main()
