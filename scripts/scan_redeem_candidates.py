@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Discover community-reported redeem-code candidates; never marks them active."""
+import json
+import re
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from html import unescape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data" / "redeem-codes.json"
+HEADERS = {"User-Agent": "Mozilla/5.0 AL345-CodeWatch/1.0"}
+STOPWORDS = {
+    "active", "confirmed", "working", "codes", "reward", "copy", "free",
+    "expired", "verified", "updated", "checked", "today", "redeem",
+    "mobile", "legends", "pubg", "roblox", "blox", "fruits", "grow",
+    "garden", "blade", "ball", "code", "codes", "game", "games",
+    "experience", "diamonds", "diamond", "spin", "spins", "current"
+}
+
+SOURCES = [
+    {"game": "ML", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
+    {"game": "ML", "name": "Dexerto", "url": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
+    {"game": "ML", "name": "BuffBuff", "url": "https://buffbuff.com/id/blog/mobile-legends-bang-bang-redeem-codes", "pattern": r"(?i)\b[a-z0-9]{8,16}\b"},
+    {"game": "PUBG", "name": "PUBGMLiteGuide", "url": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/", "pattern": r"\b[A-Z0-9]{10,16}\b"},
+    {"game": "PUBG", "name": "Mobile Gamesror", "url": "https://mobile.gamesror.com/codes/pubg-mobile", "pattern": r"\b[A-Z0-9]{10,16}\b"},
+    {"game": "PUBG", "name": "BuffBuff", "url": "https://buffbuff.com/id/blog/pubg-mobile-redeem-code", "pattern": r"\b[A-Z0-9]{10,16}\b"},
+    {"game": "ROBLOX", "experience": "Blox Fruits", "name": "RBXScoop", "url": "https://rbxscoop.com/blox-fruits/codes/", "pattern": r"(?i)\b[a-z0-9_]{5,24}\b"},
+    {"game": "ROBLOX", "experience": "Blox Fruits", "name": "GuildMeta", "url": "https://guildmeta.com/roblox/blox-fruits-codes", "pattern": r"(?i)\b[a-z0-9_]{5,24}\b"},
+    {"game": "ROBLOX", "experience": "Grow a Garden", "name": "RBXScoop", "url": "https://rbxscoop.com/grow-a-garden/codes/", "pattern": r"(?i)\b[a-z0-9_]{6,20}\b"},
+    {"game": "ROBLOX", "experience": "Grow a Garden", "name": "GuildMeta", "url": "https://guildmeta.com/roblox/grow-a-garden-codes", "pattern": r"(?i)\b[a-z0-9_]{6,20}\b"},
+    {"game": "ROBLOX", "experience": "Blade Ball", "name": "RBXScoop", "url": "https://rbxscoop.com/blade-ball/codes/", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
+    {"game": "ROBLOX", "experience": "Blade Ball", "name": "Codblox", "url": "https://codblox.com/en/codes/blade-ball", "pattern": r"\b[A-Z0-9_]{5,24}\b"},
+]
+
+def clean_text(value):
+    value = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", value or "", flags=re.I | re.S)
+    value = re.sub(r"<[^>]+>", " ", value)
+    return re.sub(r"\s+", " ", unescape(value)).strip()
+
+def fetch_page(url):
+    request = urllib.request.Request(url, headers=HEADERS)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                return response.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            time.sleep(2 ** (attempt + 1))
+    raise RuntimeError("fetch retry exhausted")
+
+def code_blocks(html):
+    """Read code-like elements, table cells, and list rows with their positions."""
+    blocks = []
+    tag_pattern = re.compile(
+        r"<(?P<tag>code|strong|b|td|li)\\b[^>]*>(?P<body>.*?)</(?P=tag)>",
+        re.I | re.S
+    )
+    for match in tag_pattern.finditer(html):
+        text = clean_text(match.group("body"))
+        if text:
+            blocks.append((match.start(), text))
+    span_pattern = re.compile(
+        r"<span\\b[^>]*class=[\\"'][^\\"']*(?:code|redeem|token)[^\\"']*[\\"'][^>]*>(.*?)</span>",
+        re.I | re.S
+    )
+    for match in span_pattern.finditer(html):
+        text = clean_text(match.group(1))
+        if text:
+            blocks.append((match.start(), text))
+    return sorted(blocks, key=lambda item: item[0])
+
+def extract_section_codes(html, pattern):
+    """Return candidates split into active and expired sections."""
+    lower = html.lower()
+    expired_positions = [p for marker in ("expired codes", "expired code", "kode kedaluwarsa") if (p := lower.find(marker)) >= 0]
+    expired_start = min(expired_positions) if expired_positions else len(html)
+    active_positions = [p for marker in ("working codes", "active codes", "redeem codes", "kode redeem") if (p := lower.find(marker)) >= 0]
+    active_start = min(active_positions) if active_positions else 0
+    active, expired = set(), set()
+    regex = re.compile(pattern)
+    for position, block in code_blocks(html):
+        target = expired if position >= expired_start else active
+        if position < active_start and target is active:
+            continue
+        candidates = regex.findall(block)
+        for candidate in candidates:
+            code = candidate.strip()
+            if code.lower() in STOPWORDS or code.isdigit():
+                continue
+            if len(code) < 5 or len(code) > 28:
+                continue
+            target.add(code)
+    return active, expired
+
+def scan(sources=None, fetcher=fetch_page, now=None):
+    sources = sources or SOURCES
+    now = now or datetime.now(timezone.utc)
+    reports = {}
+    status = []
+    errors = []
+    for source in sources:
+        key = (source["game"], source.get("experience", ""))
+        try:
+            html = fetcher(source["url"])
+            active, expired = extract_section_codes(html, source["pattern"])
+            bucket = reports.setdefault(key, {})
+            for code in active:
+                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+                entry["active"].add(source["name"])
+                entry["sourceUrls"].append(source["url"])
+            for code in expired:
+                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": []})
+                entry["expired"].add(source["name"])
+                entry["sourceUrls"].append(source["url"])
+            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "activeCandidates": len(active), "expiredCandidates": len(expired)})
+        except Exception as exc:
+            message = source["name"] + ": " + type(exc).__name__ + ": " + str(exc)
+            errors.append(message)
+            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "error", "message": str(exc)})
+    return reports, status, errors
+
+def apply_reports(payload, reports, now=None):
+    now = now or datetime.now(timezone.utc)
+    checked = now.strftime("%-d %b %Y UTC")
+    items = payload.setdefault("items", [])
+    index = {(item.get("game"), item.get("experience", ""), item.get("code", "").lower()): item for item in items}
+    added = 0
+    updated = 0
+    for (game, experience), codes in reports.items():
+        for code, evidence in codes.items():
+            active_sources = sorted(evidence["active"])
+            expired_sources = sorted(evidence["expired"])
+            source_urls = list(dict.fromkeys(evidence["sourceUrls"]))
+            existing = index.get((game, experience, code.lower()))
+            if len(expired_sources) >= 2 and len(expired_sources) > len(active_sources):
+                if existing:
+                    existing["status"] = "exp"
+                    existing["verified"] = 0
+                    existing["statusNote"] = "Dua sumber kode memasukkan kode ini ke daftar kedaluwarsa; bukan hasil uji akun AL345."
+                    existing["checkedAt"] = checked
+                    updated += 1
+                continue
+            if len(active_sources) < 2:
+                continue
+            source_label = " + ".join(active_sources) + "; laporan pihak ketiga, belum diuji AL345"
+            if existing:
+                existing["source"] = source_label
+                existing["sourceUrl"] = source_urls[0]
+                existing["sourceCount"] = len(active_sources)
+                existing["lastReportedAt"] = now.isoformat()
+                existing["checkedAt"] = checked
+                if existing.get("status") != "exp":
+                    existing["status"] = "ragu"
+                    existing["verified"] = 0
+                    existing["statusNote"] = "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+                updated += 1
+            else:
+                item = {
+                    "game": game, "code": code,
+                    "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+                    "status": "ragu", "verified": 0,
+                    "checkedAt": checked, "lastReportedAt": now.isoformat(),
+                    "source": source_label, "sourceUrl": source_urls[0],
+                    "sourceCount": len(active_sources),
+                    "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
+                }
+                if experience:
+                    item["experience"] = experience
+                items.append(item)
+                index[(game, experience, code.lower())] = item
+                added += 1
+    payload["codeScan"] = {
+        "checkedAt": now.isoformat(),
+        "sources": status if (status := payload.get("_scan_status")) else [],
+        "errors": payload.get("_scan_errors", []),
+        "newCandidates": added,
+        "updatedCandidates": updated,
+        "rule": "Kode baru hanya ditambahkan bila muncul di minimal dua sumber; semua kandidat tetap BELUM TERVERIFIKASI."
+    }
+    payload.pop("_scan_status", None)
+    payload.pop("_scan_errors", None)
+    return added, updated
+
+def main():
+    try:
+        payload = json.loads(DATA.read_text(encoding="utf-8"))
+    except Exception:
+        payload = {"items": []}
+    reports, status, errors = scan()
+    payload["_scan_status"] = status
+    payload["_scan_errors"] = errors
+    added, updated = apply_reports(payload, reports)
+    payload["generatedAt"] = datetime.now(timezone.utc).isoformat()
+    DATA.parent.mkdir(parents=True, exist_ok=True)
+    DATA.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Pemindaian kode selesai. Kandidat baru:", added, "| diperbarui:", updated)
+    print("Sumber berhasil:", sum(1 for item in status if item["status"] == "ok"), "/", len(status))
+    for error in errors:
+        print("PERINGATAN:", error)
+
+if __name__ == "__main__":
+    main()
