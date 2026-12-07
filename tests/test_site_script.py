@@ -8,6 +8,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 class SiteScriptTests(unittest.TestCase):
+
+    def test_seo_metadata_is_present(self):
+        self.assertIn('name="description"', self.html)
+        self.assertIn('rel="canonical"', self.html)
+        self.assertIn('property="og:title"', self.html)
+        self.assertIn('"@type": "WebSite"', self.html)
+
     def test_main_script_has_valid_javascript_syntax(self):
         node = shutil.which("node")
         if not node:
