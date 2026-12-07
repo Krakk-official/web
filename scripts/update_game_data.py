@@ -107,8 +107,13 @@ def indexed_news(game, query, domains):
     params = urllib.parse.urlencode({"q": query, "hl": "id", "gl": "ID", "ceid": "ID:id"})
     xml_data = fetch(GOOGLE_NEWS + params)
     items = parse_google_news_feed(xml_data, game, domains)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=180)
+    items = [
+        item for item in items
+        if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
+    ]
     if not items:
-        raise RuntimeError("tidak ada artikel terbaru dari domain resmi yang lolos verifikasi")
+        raise RuntimeError("tidak ada artikel dari domain resmi dalam 180 hari terakhir")
     return items
 
 def roblox_items():
@@ -130,8 +135,13 @@ def roblox_items():
             "publisherUrl": "https://devforum.roblox.com",
             "label": "UPDATE ROBLOX TERBARU"
         })
+    cutoff = datetime.now(timezone.utc) - timedelta(days=180)
+    results = [
+        item for item in results
+        if datetime.fromisoformat(item["date"].replace("Z", "+00:00")) >= cutoff
+    ]
     if not results:
-        raise RuntimeError("Roblox tidak mengembalikan item")
+        raise RuntimeError("Roblox tidak mengembalikan item dalam 180 hari terakhir")
     return results[:10]
 
 def main():
@@ -141,26 +151,30 @@ def main():
             old = json.loads(OUTPUT.read_text(encoding="utf-8"))
         except Exception:
             pass
-    items, errors, successes = [], [], []
+    items, errors, successes, source_status = [], [], [], []
     for name, game, query, domains in SOURCES:
         try:
             fresh = indexed_news(game, query, domains)
             items.extend(fresh)
             successes.append(name)
-            print(name + ": " + str(len(fresh)) + " item")
+            source_status.append({"game": game, "name": name, "status": "ok", "count": len(fresh)})
+            print(name + ": " + str(len(fresh)) + " artikel terbaru")
         except Exception as exc:
             message = name + ": " + type(exc).__name__ + ": " + str(exc)
             errors.append(message)
+            source_status.append({"game": game, "name": name, "status": "error", "count": 0, "message": str(exc)})
             print(message)
             items.extend(item for item in old.get("items", []) if item.get("game") == game)
     try:
         fresh = roblox_items()
         items.extend(fresh)
         successes.append("Roblox")
-        print("Roblox: " + str(len(fresh)) + " item")
+        source_status.append({"game": "ROBLOX", "name": "Roblox", "status": "ok", "count": len(fresh)})
+        print("Roblox: " + str(len(fresh)) + " artikel terbaru")
     except Exception as exc:
         message = "Roblox: " + type(exc).__name__ + ": " + str(exc)
         errors.append(message)
+        source_status.append({"game": "ROBLOX", "name": "Roblox", "status": "error", "count": 0, "message": str(exc)})
         print(message)
         items.extend(item for item in old.get("items", []) if item.get("game") == "ROBLOX")
 
@@ -183,6 +197,7 @@ def main():
     output = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "successfulSources": successes,
+        "sourceStatus": source_status,
         "sourceErrors": errors,
         "items": unique[:60]
     }
