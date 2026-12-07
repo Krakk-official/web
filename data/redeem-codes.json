@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T15:19:34.961062+00:00",
-  "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat resmi yang diumumkan.",
+  "note": "Pet Simulator 99 belum memiliki kode publik yang lolos pemeriksaan dua sumber. Kandidat komunitas/media untuk game lain tetap berstatus BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://www.mobilelegends.com/",
@@ -997,34 +997,6 @@
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2,
       "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "ROBLOX",
-      "code": "Anime",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:19:34.960406+00:00",
-      "source": "BloxArchive + RBX Radar; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://rbxradar.com/codes/pet-simulator-99",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
-      "experience": "Pet Simulator 99"
-    },
-    {
-      "game": "ROBLOX",
-      "code": "Fisch",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:19:34.960406+00:00",
-      "source": "BloxArchive + RBX Radar; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://rbxradar.com/codes/pet-simulator-99",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.",
-      "experience": "Pet Simulator 99"
     }
   ],
   "codeScan": {
