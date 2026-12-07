@@ -49,6 +49,17 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(found.date().isoformat(), "2026-12-07")
 
 
+
+    def test_treats_older_probably_expired_section_as_expired(self):
+        html = """
+        <h2>No active codes reported today</h2>
+        <h2>Older codes, probably expired</h2>
+        <li><code>ABCD1234EF56</code></li>
+        """
+        active, expired = scanner.extract_section_codes(html, r"\\b[A-Z0-9]{12}\\b")
+        self.assertEqual(active, set())
+        self.assertEqual(expired, {"ABCD1234EF56"})
+
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
