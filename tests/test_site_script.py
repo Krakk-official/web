@@ -87,6 +87,10 @@ class SiteScriptTests(unittest.TestCase):
         self.assertEqual(manifest["display"], "standalone")
         self.assertTrue((ROOT / "sw.js").is_file())
         self.assertTrue((ROOT / "icon.svg").is_file())
+        node = shutil.which("node")
+        if node:
+            result = subprocess.run([node, "--check", str(ROOT / "sw.js")], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_offline_navigation_keeps_each_cached_page(self):
         worker = (ROOT / "sw.js").read_text(encoding="utf-8")
