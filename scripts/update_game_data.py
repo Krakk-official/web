@@ -25,8 +25,8 @@ GOOGLE_NEWS = "https://news.google.com/rss/search?"
 SOURCES = [
     ("Free Fire", "FF", "site:freefiremobile.com OR site:ff.garena.com",
      ("freefiremobile.com", "ff.garena.com")),
-    ("MLBB", "ML", '"Mobile Legends" (patch OR event OR update OR hero OR skin) site:mobilelegends.com/news',
-     ("mobilelegends.com",)),
+    ("MLBB", "ML", 'site:en.moonton.com/news "Mobile Legends"',
+     ("moonton.com",)),
     ("PUBG Mobile", "PUBG", '"PUBG MOBILE" site:pubgmobile.com',
      ("pubgmobile.com",)),
     ("Genshin Impact", "GENSHIN", '"Genshin Impact" (site:hoyoverse.com OR site:hoyolab.com)',
@@ -110,6 +110,8 @@ def parse_google_news_feed(xml_data, game, domains):
             continue
         publisher_host = (urlparse(publisher_url).hostname or "").lower()
         if publisher_host == "dl.dir.freefiremobile.com" or "situs resmi" in title.lower():
+            continue
+        if game == "ML" and "mobile legends" not in title.lower() and "mlbb" not in title.lower():
             continue
         if publisher_host.endswith("hoyolab.com"):
             expected = "genshin impact" if game == "GENSHIN" else "honkai"
@@ -246,6 +248,66 @@ def roblox_trending_items():
         raise RuntimeError("Tidak ada game Roblox yang memiliki data publik lengkap")
     return results[:15]
 
+
+ROBLOX_WATCHLIST = [
+    {"name": "Blox Fruits", "universeId": "994732206", "placeId": "2753915549"},
+    {"name": "Grow a Garden", "universeId": "7436755782", "placeId": "126884695634066"},
+    {"name": "Blade Ball", "universeId": "4777817887", "placeId": "13772394625"},
+    {"name": "Brookhaven RP", "universeId": "1686885941", "placeId": "4924922222"},
+    {"name": "Pet Simulator 99", "universeId": "3317771874", "placeId": "8737899170"},
+]
+
+def update_roblox_watchlist():
+    path = ROOT / "data" / "roblox-watchlist.json"
+    previous = {"items": []}
+    if path.exists():
+        try:
+            previous = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    try:
+        ids = [item["universeId"] for item in ROBLOX_WATCHLIST]
+        url = "https://games.roblox.com/v1/games?" + urllib.parse.urlencode({"universeIds": ",".join(ids)})
+        payload = json.loads(fetch(url).decode("utf-8"))
+        by_id = {str(item.get("id")): item for item in payload.get("data", [])}
+        items = []
+        for watched in ROBLOX_WATCHLIST:
+            game = by_id.get(watched["universeId"])
+            if not game:
+                continue
+            updated = iso_date(game.get("updated", ""))
+            items.append({
+                "name": watched["name"],
+                "universeId": watched["universeId"],
+                "placeId": watched["placeId"],
+                "playing": int(game.get("playing") or 0),
+                "visits": int(game.get("visits") or 0),
+                "updatedAt": updated,
+                "description": clean_html(game.get("description", ""), 320),
+                "url": "https://www.roblox.com/games/" + watched["placeId"],
+                "source": "Roblox public Games API"
+            })
+        if len(items) != len(ROBLOX_WATCHLIST):
+            missing = [g["name"] for g in ROBLOX_WATCHLIST if g["universeId"] not in by_id]
+            raise RuntimeError("Detail game tidak ditemukan: " + ", ".join(missing))
+        result = {
+            "updatedAt": datetime.now(timezone.utc).isoformat(),
+            "source": "Roblox public Games API",
+            "sourceError": "",
+            "items": items
+        }
+        print("Roblox watchlist: " + str(len(items)) + " game terpantau")
+    except Exception as exc:
+        result = {
+            "updatedAt": datetime.now(timezone.utc).isoformat(),
+            "source": "Roblox public Games API",
+            "sourceError": type(exc).__name__ + ": " + str(exc),
+            "items": previous.get("items", [])
+        }
+        print("PERINGATAN Roblox watchlist: " + result["sourceError"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+
 def update_roblox_trending():
     path = ROOT / "data" / "roblox-trending.json"
     previous = {"items": []}
@@ -340,6 +402,7 @@ def main():
     print("Sumber berhasil:", ", ".join(successes) or "tidak ada")
     print("Total data tersimpan:", len(output["items"]))
     update_roblox_trending()
+    update_roblox_watchlist()
     if errors:
         print("PERINGATAN: sebagian sumber tidak tersedia; data game lain tetap disimpan. " + " | ".join(errors))
 
