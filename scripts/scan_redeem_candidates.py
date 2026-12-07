@@ -25,7 +25,11 @@ STOPWORDS = {
     "choose", "scroll", "press", "enter", "tap", "claim", "click", "open",
     "start", "select", "settings", "button", "menu", "step", "player",
     "brazil", "turkiye", "turkey", "global", "regional", "region", "server",
-    "anime", "fisch", "simulator", "pets", "pet"
+    "anime", "fisch", "simulator", "pets", "pet",
+    "appspy", "mobilegamesawards", "fantasy", "arcade", "pocketgamer",
+    "gameknot", "addicting", "148apps", "pcgamesinsider", "blockchaingamer",
+    "stellar", "traveler", "honkai", "credits", "jade", "fuel", "guide", "guides",
+    "balloon", "balloons", "bottled", "soda", "heroic", "variable", "mora", "primogem", "primogems"
 }
 
 SOURCES = [
@@ -72,13 +76,20 @@ def code_blocks(html):
     """Read code-like elements, table cells, and list rows with their positions."""
     blocks = []
     tag_pattern = re.compile(
-        r"<(?P<tag>code|td|li)\b[^>]*>(?P<body>.*?)</(?P=tag)>",
+        r"<(?P<tag>code|li)\b[^>]*>(?P<body>.*?)</(?P=tag)>",
         re.I | re.S
     )
     for match in tag_pattern.finditer(html):
         text = clean_text(match.group("body"))
         if text:
             blocks.append((match.start(), text, match.group("tag").lower()))
+    row_pattern = re.compile(r"<tr\\b[^>]*>(.*?)</tr>", re.I | re.S)
+    for match in row_pattern.finditer(html):
+        cells = re.findall(r"<td\\b[^>]*>(.*?)</td>", match.group(1), re.I | re.S)
+        if cells:
+            text = clean_text(cells[0])
+            if text:
+                blocks.append((match.start(), text, "tr"))
     span_pattern = re.compile(
         r"""<span\b[^>]*class=["'][^"']*(?:code|redeem|token)[^"']*["'][^>]*>(.*?)</span>""",
         re.I | re.S
@@ -89,30 +100,42 @@ def code_blocks(html):
             blocks.append((match.start(), text, "span"))
     return sorted(blocks, key=lambda item: item[0])
 
-def heading_positions(html, markers):
-    positions = []
+def heading_entries(html):
+    entries = []
     for match in re.finditer(r"<h[1-6]\b[^>]*>(.*?)</h[1-6]>", html, flags=re.I | re.S):
-        heading = clean_text(match.group(1)).lower()
-        if any(marker in heading for marker in markers):
-            positions.append(match.start())
-    return positions
+        entries.append((match.start(), clean_text(match.group(1)).lower()))
+    return entries
 
 
 def extract_section_codes(html, pattern):
-    """Return candidates split by actual section headings, not navigation text."""
-    active_positions = heading_positions(html, ("working codes", "active codes", "redeem codes", "kode redeem"))
-    expired_positions = heading_positions(html, ("expired codes", "expired code", "older codes", "probably expired", "kode kedaluwarsa"))
-    active_start = min(active_positions) if active_positions else 0
-    expired_start = min(expired_positions) if expired_positions else len(html)
-    if expired_start <= active_start:
-        expired_start = len(html)
+    """Read only code-list sections and keep expired archives separate."""
+    headings = heading_entries(html)
+    active_markers = (
+        "working codes", "active codes", "active redemption codes",
+        "redeem codes", "kode redeem", "newest genshin impact codes",
+        "newest genshin codes", "newest codes", "new and working hsr codes",
+        "listed codes", "livestream codes"
+    )
+    expired_markers = ("expired codes", "expired code", "older codes", "probably expired", "kode kedaluwarsa")
+    stop_markers = ("how to redeem", "how to claim", "how to use", "how to get", "how to enter", "about these codes", "how we checked", "faq")
+    active_candidates = [pos for pos, heading in headings if any(marker in heading for marker in active_markers)]
+    active_start = min(active_candidates) if active_candidates else 0
+    expired_candidates = [pos for pos, heading in headings if pos > active_start and any(marker in heading for marker in expired_markers)]
+    expired_start = min(expired_candidates) if expired_candidates else len(html)
+    stop_candidates = [pos for pos, heading in headings if pos > active_start and pos < expired_start and any(marker in heading for marker in stop_markers)]
+    active_end = min(stop_candidates) if stop_candidates else expired_start
     active, expired = set(), set()
     regex = re.compile(pattern)
     for position, block, tag in code_blocks(html):
         if position < active_start:
             continue
-        target = expired if position >= expired_start else active
-        if tag in ("li", "td"):
+        if position >= expired_start:
+            target = expired
+        elif position < active_end:
+            target = active
+        else:
+            continue
+        if tag in ("li", "tr"):
             first = re.match(r"^[^A-Za-z0-9]*([A-Za-z0-9_]{5,28})", block)
             candidates = [first.group(1)] if first else []
         else:
@@ -125,48 +148,6 @@ def extract_section_codes(html, pattern):
                 continue
             target.add(code)
     return active, expired
-
-def extract_page_date(html, now=None):
-    """Find the latest non-future date on a code page for freshness checks."""
-    now = now or datetime.now(timezone.utc)
-    text = clean_text(html)
-    candidates = []
-    months = {
-        "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
-        "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7,
-        "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
-        "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12,
-        "december": 12, "januari": 1, "februari": 2, "maret": 3, "april": 4,
-        "mei": 5, "juni": 6, "juli": 7, "agustus": 8, "september": 9,
-        "oktober": 10, "november": 11, "desember": 12
-    }
-    for match in re.finditer(r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b", text):
-        try:
-            candidates.append(datetime(int(match.group(1)), int(match.group(2)), int(match.group(3)), tzinfo=timezone.utc))
-        except ValueError:
-            pass
-    for match in re.finditer(r"\b(\d{1,2})[-/](\d{1,2})[-/](20\d{2})\b", text):
-        try:
-            candidates.append(datetime(int(match.group(3)), int(match.group(2)), int(match.group(1)), tzinfo=timezone.utc))
-        except ValueError:
-            pass
-    for match in re.finditer(r"\b([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(20\d{2})\b", text, re.I):
-        month = months.get(match.group(1).lower())
-        if month:
-            try:
-                candidates.append(datetime(int(match.group(3)), month, int(match.group(2)), tzinfo=timezone.utc))
-            except ValueError:
-                pass
-    for match in re.finditer(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(20\d{2})\b", text, re.I):
-        month = months.get(match.group(2).lower())
-        if month:
-            try:
-                candidates.append(datetime(int(match.group(3)), month, int(match.group(1)), tzinfo=timezone.utc))
-            except ValueError:
-                pass
-    candidates = [date for date in candidates if date <= now + timedelta(days=1)]
-    return max(candidates) if candidates else None
-
 
 def scan(sources=None, fetcher=fetch_page, now=None):
     sources = sources or SOURCES
