@@ -24,12 +24,12 @@ SOURCES = [
      ("freefiremobile.com", "ff.garena.com")),
     ("MLBB", "ML", "site:mobilelegends.com",
      ("mobilelegends.com",)),
-    ("PUBG Mobile", "PUBG", "site:pubgmobile.com",
+    ("PUBG Mobile", "PUBG", '"PUBG MOBILE" site:pubgmobile.com',
      ("pubgmobile.com",)),
-    ("Genshin Impact", "GENSHIN", "site:genshin.hoyoverse.com",
-     ("genshin.hoyoverse.com",)),
-    ("Honkai Star Rail", "HSR", "site:hsr.hoyoverse.com",
-     ("hsr.hoyoverse.com",)),
+    ("Genshin Impact", "GENSHIN", '"Genshin Impact" site:hoyoverse.com/en-us/news',
+     ("hoyoverse.com",)),
+    ("Honkai Star Rail", "HSR", '"Honkai: Star Rail" site:hoyoverse.com/en-us/news',
+     ("hoyoverse.com",)),
 ]
 
 def fetch(url):
