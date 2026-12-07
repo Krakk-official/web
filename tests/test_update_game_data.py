@@ -17,6 +17,12 @@ class FeedParserTests(unittest.TestCase):
         xml = b"""<rss><channel><item><title>Fake patch</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><source url="https://fake-pubgmobile.com/">Fake publisher</source></item></channel></rss>"""
         self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
 
+    def test_extracts_nested_roblox_chart_rows(self):
+        payload = {"sortContent": {"games": [{"universeId": 123, "playerCount": 456}, {"other": {"universe_id": 789}}]}}
+        rows = updater.extract_roblox_games(payload)
+        ids = {str(row.get("universeId") or row.get("universe_id")) for row in rows}
+        self.assertEqual(ids, {"123", "789"})
+
     def test_rejects_missing_publisher(self):
         xml = b"""<rss><channel><item><title>Unknown</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>"""
         self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
