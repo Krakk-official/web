@@ -1,6 +1,10 @@
 name: AL345 Auto Update
 
 on:
+  push:
+    paths:
+      - ".github/workflows/auto-update.yml"
+      - "scripts/update_game_data.py"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
