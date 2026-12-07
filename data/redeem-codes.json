@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T15:13:20.917418+00:00",
-  "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat dari laporan komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat yang diumumkan.",
+  "note": "Status AKTIF tidak ditentukan hanya dari daftar pihak ketiga. Kandidat komunitas/media ditandai BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi. Status kedaluwarsa hanya dihitung dari tenggat yang diumumkan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://www.mobilelegends.com/",
@@ -855,45 +855,6 @@
       "lastReportedAt": "2026-12-07T15:13:20.916578+00:00"
     },
     {
-      "game": "ML",
-      "code": "Everness",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "ML",
-      "code": "Valorant",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "ML",
-      "code": "Neverness",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:12:52.387553+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
       "game": "PUBG",
       "code": "CMCKZBZBAW",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
@@ -920,71 +881,6 @@
       "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
     },
     {
-      "game": "ML",
-      "code": "League",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "ML",
-      "code": "Pokemon",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "ML",
-      "code": "Honkai",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "ML",
-      "code": "Genshin",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "ML",
-      "code": "Marvel",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + Dexerto; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://www.dexerto.com/gaming/mobile-legends-bang-bang-codes-ml-diamonds-magic-dust-1740586/",
-      "sourceCount": 2,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
       "game": "PUBG",
       "code": "KurbanBayrami26",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
@@ -1008,19 +904,6 @@
       "source": "BuffBuff + Mobile Gamesror + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
       "sourceCount": 3,
-      "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
-    },
-    {
-      "game": "PUBG",
-      "code": "Brazil",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:13:20.916578+00:00",
-      "source": "BuffBuff + PUBGMLiteGuide; laporan pihak ketiga, belum diuji AL345",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
       "statusNote": "Ditemukan di minimal dua daftar komunitas, tetapi AL345 belum menguji penukaran. Tidak dijamin aktif."
     }
   ],
