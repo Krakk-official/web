@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:29:47.817909+00:00",
+  "generatedAt": "2026-12-07T14:32:31.757510+00:00",
   "successfulSources": [
     "Free Fire",
     "PUBG Mobile",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "HSR",
@@ -61,16 +61,6 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
-      "game": "ML",
-      "title": "Hero Academy — your most reliable MLBB hero tutorial. - Mobile Legends",
-      "summary": "Terindeks dari penerbit resmi Mobile Legends. Buka tautan untuk detail.",
-      "date": "2026-11-17T05:56:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUENqQjBsSEpOWXJESGk4VExReDk4a3JLS2hBcVBKU1ZaTlRtaFFfOTdoaC0tOGdtcF9IWTQ1cy0xcmM4aUNDMjBZZkVNdmdSR0MtZnBmOHdBX1F2cVJoWWNVd0pVZDRXRGpHYm9YQk9ra0hVNjhhdy0zck5Vd3FjTnp0M3AtUzZmVmNEdw?oc=5",
-      "source": "Google News index • Mobile Legends",
-      "publisherUrl": "https://play.mobilelegends.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
       "game": "PUBG",
       "title": "Pengumuman Update V4.7 - Pubgmobile",
       "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
@@ -86,16 +76,6 @@
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-11-08T14:45:40+00:00",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52d0RBSWI5dFpuQjdQbndGcnFNdFRtR21YY1hic0tod2JXLVR4NFE0NFRHcG5YR1FacTF3djVOcUI1Q0tSRkR1V3NhNjdmdTVHRDhDdGFlakp0WWpnNXIwV0E5Zw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Adegan Animasi \"Gerbang Langit\" - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-11-15T16:54:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oa3hBU1lIOExNRXZGSmt5X3duM0NiQlFQTHFpcWxIZ3YzMzJaRmI4RXB1aDhMZjE1Q2E5cVotbjd3SVdyLWlFR0tYNG16TjRyQ3FmdDVia1M4QVc2UW00Xw?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
