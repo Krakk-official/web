@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T15:36:59.790251+00:00",
-  "note": "Pet Simulator 99 belum memiliki kode publik yang lolos pemeriksaan dua sumber. Kandidat komunitas/media untuk game lain tetap berstatus BELUM TERVERIFIKASI sampai diuji langsung di halaman/game resmi.",
+  "note": "Kode Genshin/HSR dan game lain dipantau dari daftar publik; semua kandidat non-resmi tetap BELUM TERVERIFIKASI. Kode hanya ditambahkan dari sumber yang memenuhi ambang pemeriksaan; status kedaluwarsa resmi diprioritaskan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://www.mobilelegends.com/",
@@ -1046,45 +1046,6 @@
     },
     {
       "game": "GENSHIN",
-      "code": "AppSpy",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
-      "code": "MobileGamesAwards",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
-      "code": "Fantasy",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
       "code": "EPIC2026",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
@@ -1099,32 +1060,6 @@
     {
       "game": "GENSHIN",
       "code": "Y6JYMKV6JKSL",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
-      "code": "Arcade",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
-      "code": "PocketGamer",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
       "verified": 0,
@@ -1176,19 +1111,6 @@
     },
     {
       "game": "GENSHIN",
-      "code": "GameKnot",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
       "code": "DUGODWKRHAKDNJ",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
@@ -1215,19 +1137,6 @@
     },
     {
       "game": "GENSHIN",
-      "code": "Addicting",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
       "code": "OKTCV81F9H8D",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
@@ -1242,19 +1151,6 @@
     {
       "game": "GENSHIN",
       "code": "UIVIBUQM6Q8A",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
-      "code": "148Apps",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
       "verified": 0,
@@ -1306,19 +1202,6 @@
     },
     {
       "game": "GENSHIN",
-      "code": "PCGamesInsider",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "GENSHIN",
       "code": "ANASTASYA",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
@@ -1357,19 +1240,6 @@
       "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
     },
     {
-      "game": "GENSHIN",
-      "code": "BlockchainGamer",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
-      "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
       "game": "HSR",
       "code": "IFYOUAREREADINGTHIS",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
@@ -1384,19 +1254,6 @@
     },
     {
       "game": "HSR",
-      "code": "Stellar",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: GachaFeed + HSRaha; belum diuji AL345",
-      "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "HSR",
       "code": "OMEGA",
       "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
       "status": "ragu",
@@ -1406,19 +1263,6 @@
       "source": "Masih dicantumkan: GachaFeed + GachaKits + GuildMeta + HSRaha; belum diuji AL345",
       "sourceUrl": "https://hsraha.org/codes/",
       "sourceCount": 4,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "HSR",
-      "code": "Traveler",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: GachaFeed + HSRaha; belum diuji AL345",
-      "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 2,
       "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
     },
     {
@@ -1446,19 +1290,6 @@
       "sourceUrl": "https://hsraha.org/codes/",
       "sourceCount": 3,
       "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
-    },
-    {
-      "game": "HSR",
-      "code": "Honkai",
-      "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
-      "status": "ragu",
-      "verified": 0,
-      "checkedAt": "7 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-07T15:36:59.789359+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta | juga masuk daftar kedaluwarsa: GuildMeta; belum diuji AL345",
-      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
     },
     {
       "game": "HSR",
