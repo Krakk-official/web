@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-07T13:28:23.793504+00:00",
+  "generatedAt": "2026-12-07T13:33:28.114362+00:00",
+  "successfulSources": [
+    "Free Fire",
+    "MLBB",
+    "PUBG Mobile",
+    "Genshin Impact",
+    "Honkai Star Rail",
+    "Roblox"
+  ],
+  "sourceErrors": [],
   "items": [
+    {
+      "game": "FF",
+      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-01T06:31:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "Battle Royale - dl.dir.freefiremobile.com",
+      "summary": "Terindeks dari penerbit resmi dl.dir.freefiremobile.com. Buka tautan untuk detail.",
+      "date": "2026-07-01T19:06:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmJvNWxUNWhKRENXNjc1MU9iQXVTUUFRYU03dU5uQU9lVGZtdU83QUZSQ0lyWlZtUjZrbkVQaHItZlZtM3JrMkJ4bndPREFBQWc1U24ydDdwTlVMMWNtVnREOTJxMjdQcnJWc2ExWHdHTXMyeVlQWGRXZm16c1phNkNkQ1hqd2Z5elcw?oc=5",
+      "source": "Google News index • dl.dir.freefiremobile.com",
+      "publisherUrl": "https://dl.dir.freefiremobile.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "Hero Academy — your most reliable MLBB hero tutorial. - Mobile Legends",
+      "summary": "Terindeks dari penerbit resmi Mobile Legends. Buka tautan untuk detail.",
+      "date": "2026-11-17T05:56:46+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUENqQjBsSEpOWXJESGk4VExReDk4a3JLS2hBcVBKU1ZaTlRtaFFfOTdoaC0tOGdtcF9IWTQ1cy0xcmM4aUNDMjBZZkVNdmdSR0MtZnBmOHdBX1F2cVJoWWNVd0pVZDRXRGpHYm9YQk9ra0hVNjhhdy0zck5Vd3FjTnp0M3AtUzZmVmNEdw?oc=5",
+      "source": "Google News index • Mobile Legends",
+      "publisherUrl": "https://play.mobilelegends.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
     {
       "game": "ROBLOX",
       "title": "Weekly Recap: November 30 - December 4, 2026",
@@ -8,6 +47,7 @@
       "date": "2026-12-04T23:32:31.175000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -17,6 +57,7 @@
       "date": "2026-12-07T12:19:08.467000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -26,6 +67,7 @@
       "date": "2026-12-05T02:48:54.068000+00:00",
       "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -35,6 +77,7 @@
       "date": "2026-12-07T00:07:58.083000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -44,6 +87,7 @@
       "date": "2026-12-06T07:24:45.213000+00:00",
       "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -53,6 +97,7 @@
       "date": "2026-12-06T20:36:13.357000+00:00",
       "url": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -62,6 +107,7 @@
       "date": "2026-12-07T09:47:23.699000+00:00",
       "url": "https://devforum.roblox.com/t/offer-private-servers-right-inside-your-game/5014427",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
@@ -71,10 +117,8 @@
       "date": "2026-12-07T11:36:32.236000+00:00",
       "url": "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799",
       "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
     }
-  ],
-  "sourceErrors": [
-    "Genshin: RuntimeError: https://genshin-feed.com/feed/rss-id-all-articles.xml: feed kosong | https://genshin-feed.com/feed/rss-en-all-articles.xml: feed kosong"
   ]
 }
