@@ -58,6 +58,13 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("https://hsr.hoyoverse.com/gift", html)
         self.assertIn("roblox.com/redeem hanya untuk gift card", html)
 
+    def test_redeem_code_cards_offer_github_issue_reporting(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("issues/new?title=", html)
+        self.assertIn("LAPORKAN KODE INI VIA GITHUB", html)
+        self.assertIn("Jangan pernah kirim password atau OTP", html)
+        self.assertIn("encodeURIComponent", html)
+
     def test_dynamic_data_sources_are_connected(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
