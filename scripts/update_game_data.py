@@ -338,7 +338,7 @@ def main():
     print("Total data tersimpan:", len(output["items"]))
     update_roblox_trending()
     if errors:
-        raise SystemExit("Sumber gagal: " + " | ".join(errors))
+        print("PERINGATAN: sebagian sumber tidak tersedia; data game lain tetap disimpan. " + " | ".join(errors))
 
 if __name__ == "__main__":
     main()
