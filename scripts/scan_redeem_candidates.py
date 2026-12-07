@@ -56,7 +56,7 @@ def code_blocks(html):
     """Read code-like elements, table cells, and list rows with their positions."""
     blocks = []
     tag_pattern = re.compile(
-        r"<(?P<tag>code|strong|b|td|li)\\b[^>]*>(?P<body>.*?)</(?P=tag)>",
+        r"<(?P<tag>code|strong|b|td|li)\b[^>]*>(?P<body>.*?)</(?P=tag)>",
         re.I | re.S
     )
     for match in tag_pattern.finditer(html):
@@ -64,7 +64,7 @@ def code_blocks(html):
         if text:
             blocks.append((match.start(), text))
     span_pattern = re.compile(
-        r"<span\\b[^>]*class=[\\"'][^\\"']*(?:code|redeem|token)[^\\"']*[\\"'][^>]*>(.*?)</span>",
+        r"""<span\b[^>]*class=["'][^"']*(?:code|redeem|token)[^"']*["'][^>]*>(.*?)</span>""",
         re.I | re.S
     )
     for match in span_pattern.finditer(html):
