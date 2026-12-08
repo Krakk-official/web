@@ -102,6 +102,11 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(added, 0)
         self.assertEqual(payload["items"], [])
 
+    def test_known_scraper_honeypot_and_generic_words_are_rejected(self):
+        self.assertIn("ifyouarereadingthis", scanner.STOPWORDS)
+        self.assertIn("omega", scanner.STOPWORDS)
+        self.assertIn("farewell", scanner.STOPWORDS)
+
     def test_single_trusted_tracker_adds_candidate_as_unverified(self):
         payload = {"items": []}
         reports = {
