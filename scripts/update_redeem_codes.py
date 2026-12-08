@@ -23,14 +23,14 @@ def refresh(payload, now=None):
             except (TypeError, ValueError):
                 item["status"] = "ragu"
                 item["verified"] = 0
-                item["statusNote"] = "Format tanggal kedaluwarsa tidak valid; status perlu pemeriksaan manual."
+                item.pop("statusNote", None)
         if expired:
             removed.append(item.get("code", ""))
             continue
         if item.get("status") == "aktif" and not item.get("expiresAt"):
             item["status"] = "ragu"
             item["verified"] = 0
-            item["statusNote"] = "Tidak ada tenggat resmi yang tersimpan; status aktif tidak dapat dipastikan."
+            item.pop("statusNote", None)
         kept.append(item)
     payload["items"] = kept
     payload["generatedAt"] = now.astimezone(timezone.utc).isoformat()
