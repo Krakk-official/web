@@ -56,7 +56,8 @@ class SiteScriptTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
         self.assertIn("https://hsr.hoyoverse.com/gift", html)
-        self.assertIn("roblox.com/redeem hanya untuk gift card", html)
+        self.assertIn("kode promo dan item virtual Roblox ditukar melalui roblox.com/redeem", html)
+        self.assertIn("https://m.mobilelegends.com/en/codexchange", html)
 
     def test_redeem_code_cards_offer_github_issue_reporting(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
