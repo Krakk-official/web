@@ -78,7 +78,7 @@ class FeedParserTests(unittest.TestCase):
                 self.assertEqual(updater.main(), 0)
             saved = json.loads(output.read_text(encoding="utf-8"))
             self.assertTrue(saved["sourceErrors"])
-            self.assertIn("FF", saved["successfulSources"])
+            self.assertIn("Free Fire", saved["successfulSources"])
             self.assertTrue(any(row["status"] == "error" for row in saved["sourceStatus"]))
 
     def test_main_returns_failure_when_any_source_is_unavailable(self):
