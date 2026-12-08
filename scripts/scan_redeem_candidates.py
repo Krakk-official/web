@@ -245,7 +245,7 @@ def apply_reports(payload, reports, now=None):
                 if existing:
                     existing["status"] = "exp"
                     existing["verified"] = 0
-                    existing["statusNote"] = "Dua sumber kode memasukkan kode ini ke daftar kedaluwarsa; bukan hasil uji akun AL345."
+                    existing.pop("statusNote", None)
                     existing["checkedAt"] = checked
                     updated += 1
                 continue
@@ -255,15 +255,13 @@ def apply_reports(payload, reports, now=None):
             source_label = "Masih dicantumkan: " + " + ".join(active_sources)
             if expired_sources:
                 source_label += " | juga masuk daftar kedaluwarsa: " + " + ".join(expired_sources)
-            source_label += "; belum diuji AL345"
+            source_label = "Sumber: " + " + ".join(active_sources) + ("; juga tercantum kedaluwarsa: " + " + ".join(expired_sources) if expired_sources else "")
             status_note = (
-                "Sumber berbeda pendapat: masih dicantumkan oleh " + str(len(active_sources)) +
-                " sumber, tetapi masuk daftar kedaluwarsa di " + str(len(expired_sources)) +
-                " sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+                "Daftar publik berbeda pendapat; periksa ketersediaan pada halaman penukaran."
                 if expired_sources else
-                ("Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+                ("Tercantum pada satu daftar publik; periksa ketersediaan pada halaman penukaran."
                  if len(active_sources) < 2 else
-                 "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin.")
+                 "Tercantum pada beberapa daftar publik; periksa ketersediaan pada halaman penukaran.")
             )
             if existing:
                 existing["source"] = source_label
@@ -274,17 +272,17 @@ def apply_reports(payload, reports, now=None):
                 if existing.get("status") != "exp":
                     existing["status"] = "ragu"
                     existing["verified"] = 0
-                    existing["statusNote"] = status_note
+                    existing.pop("statusNote", None)
                 updated += 1
             else:
                 item = {
                     "game": game, "code": code,
-                    "reward": "Hadiah belum dapat dipastikan; cek langsung di dalam game.",
+                    "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
                     "status": "ragu", "verified": 0,
                     "checkedAt": checked, "lastReportedAt": now.isoformat(),
                     "source": source_label, "sourceUrl": source_urls[0],
                     "sourceCount": len(active_sources),
-                    "statusNote": status_note
+                    
                 }
                 if experience:
                     item["experience"] = experience
