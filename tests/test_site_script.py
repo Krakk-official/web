@@ -70,7 +70,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertNotIn("issues/new", mabar_script)
         self.assertNotIn('id="mt-aibuild"', html)
         self.assertNotIn('id="mt-gacha"', html)
-        self.assertIn("Jangan bagikan password atau OTP", html)
+        self.assertIn("Jangan pernah kirim password atau OTP", html)
 
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
