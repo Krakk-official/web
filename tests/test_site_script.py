@@ -52,6 +52,15 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("@media(max-width:680px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
+    def test_gacha_simulator_persists_session_and_has_soft_pity(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('const GACHA_STORAGE_KEY="al345_gacha_v1"', html)
+        self.assertIn("function restoreGacha()", html)
+        self.assertIn("function saveGacha()", html)
+        self.assertIn("ssrPity>=90", html)
+        self.assertIn("ssrPity-74", html)
+        self.assertIn('id="gachaRateInfo"', html)
+
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
