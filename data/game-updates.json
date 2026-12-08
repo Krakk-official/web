@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-08T15:15:18.385356+00:00",
+  "generatedAt": "2026-12-08T16:10:32.746031+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
     "PUBG Mobile",
-    "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
   ],
@@ -30,8 +29,9 @@
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "HSR",
@@ -46,7 +46,9 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+  ],
   "items": [
     {
       "game": "FF",
@@ -152,7 +154,7 @@
       "game": "ROBLOX",
       "title": "Introducing Spawn Effects",
       "summary": "Hi Creators, Starting tomorrow, players with a free or paid Plus subscription can equip their avatars with Spawn Effects, which are short animations that play when an avatar enters or respawns in a game. Players with …",
-      "date": "2026-12-08T15:13:58.371000+00:00",
+      "date": "2026-12-08T15:54:15.718000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
