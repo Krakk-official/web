@@ -130,7 +130,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         }
         scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
         self.assertEqual(payload["items"][0]["status"], "ragu")
-        self.assertIn("kedaluwarsa", payload["items"][0]["statusNote"])
+        self.assertEqual(payload["items"][0]["status"], "exp")
 
     def test_new_candidate_stays_unverified_with_two_sources(self):
         payload = {"items": []}
