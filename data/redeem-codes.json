@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T15:10:14.808992+00:00",
-  "note": "Kode yang belum terverifikasi disimpan untuk pemantauan internal dan tidak ditampilkan sebagai kode aktif. Kode kedaluwarsa dihapus dari daftar publik.",
+  "note": "Daftar kode dari sumber publik. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://m.mobilelegends.com/en/codexchange",
@@ -17,11 +17,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -30,11 +29,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -43,11 +41,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -56,11 +53,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -69,11 +65,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -92,11 +87,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
       "sourceCount": 1,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "GENSHIN",
@@ -115,11 +109,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
       "sourceCount": 3,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "HSR",
@@ -128,11 +121,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: GachaKits + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaKits + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
       "sourceCount": 3,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "HSR",
@@ -161,11 +153,10 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
-      "source": "Masih dicantumkan: GachaFeed + GachaKits + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GachaKits + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
       "sourceCount": 4,
-      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "lastReportedAt": "2026-12-08T15:10:14.808341+00:00"
     },
     {
       "game": "FF",
@@ -176,8 +167,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "Rival.co.id + SurabayaInside.com; laporan kode event Ben 10, belum diverifikasi",
-      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba"
     },
     {
       "game": "FF",
@@ -188,8 +178,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "Rival.co.id + SurabayaInside.com; laporan kode event Ben 10, belum diverifikasi",
-      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba"
     },
     {
       "game": "FF",
@@ -200,8 +189,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "Rival.co.id + SurabayaInside.com; laporan kode event Ben 10, belum diverifikasi",
-      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://www.rival.co.id/22245/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba"
     },
     {
       "game": "ROBLOX",
@@ -212,8 +200,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -224,8 +211,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -236,8 +222,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -248,8 +233,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -260,8 +244,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -272,8 +255,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -284,8 +266,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -296,8 +277,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -308,8 +288,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -320,8 +299,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -332,8 +310,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -344,8 +321,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -356,8 +332,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -368,8 +343,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -380,8 +354,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -392,8 +365,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -404,8 +376,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -416,8 +387,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -428,8 +398,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -440,8 +409,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -452,8 +420,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -464,8 +431,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/"
     },
     {
       "game": "ROBLOX",
@@ -476,8 +442,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta/Game Guide; laporan kode komunitas, belum diverifikasi secara langsung",
-      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/"
     },
     {
       "game": "ROBLOX",
@@ -488,8 +453,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta/Game Guide; laporan kode komunitas, belum diverifikasi secara langsung",
-      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/"
     },
     {
       "game": "ROBLOX",
@@ -500,8 +464,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + GuildMeta/Game Guide; laporan kode komunitas, belum diverifikasi secara langsung",
-      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/grow-a-garden/codes/"
     },
     {
       "game": "ROBLOX",
@@ -512,8 +475,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -524,8 +486,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -536,8 +497,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -548,8 +508,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -560,8 +519,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -572,8 +530,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -584,8 +541,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -596,8 +552,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -608,8 +563,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -620,8 +574,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -632,8 +585,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -644,8 +596,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -656,8 +607,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ROBLOX",
@@ -668,8 +618,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "RBXScoop + Codblox; dua daftar komunitas diperiksa 7 Desember 2026",
-      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/",
-      "statusNote": "Dilaporkan oleh sumber pihak ketiga. AL345 belum menguji penukaran; status belum dipastikan."
+      "sourceUrl": "https://rbxscoop.com/blade-ball/codes/"
     },
     {
       "game": "ML",
@@ -681,7 +630,6 @@
       "checkedAt": "7 Dec 2026 UTC",
       "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diverifikasi secara langsung",
       "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
@@ -695,7 +643,6 @@
       "checkedAt": "7 Dec 2026 UTC",
       "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diverifikasi secara langsung",
       "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
@@ -709,7 +656,6 @@
       "checkedAt": "7 Dec 2026 UTC",
       "source": "BuffBuff + Pocket Gamer; laporan pihak ketiga, belum diverifikasi secara langsung",
       "sourceUrl": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:12:52.387553+00:00"
     },
@@ -722,8 +668,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "G2A News + RedGame + Pocket Gamer; laporan komunitas, status baru/expired diperdebatkan",
-      "sourceUrl": "https://www.g2a.com/news/features/games-codes/mobile-legends-bang-bang-redeem-codes/",
-      "statusNote": "Khusus akun baru menurut sebagian sumber; sumber lain memasukkannya ke daftar expired. belum diverifikasi."
+      "sourceUrl": "https://www.g2a.com/news/features/games-codes/mobile-legends-bang-bang-redeem-codes/"
     },
     {
       "game": "PUBG",
@@ -733,9 +678,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -747,9 +691,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -761,9 +704,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -776,8 +718,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diverifikasi secara langsung",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diverifikasi secara langsung."
+      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/"
     },
     {
       "game": "PUBG",
@@ -788,8 +729,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diverifikasi secara langsung",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diverifikasi secara langsung."
+      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/"
     },
     {
       "game": "PUBG",
@@ -800,8 +740,7 @@
       "verified": 0,
       "checkedAt": "7 Des 2026 — laporan komunitas/media; belum diverifikasi secara langsung",
       "source": "PUBGMLiteGuide + Mobile Gamesror; laporan kode terbatas/single-use, belum diverifikasi secara langsung",
-      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Kode dilaporkan sebagai kode terbatas atau sekali pakai. Bisa sudah diklaim pemain lain, tidak berlaku untuk semua akun/server, dan belum diverifikasi secara langsung."
+      "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/"
     },
     {
       "game": "PUBG",
@@ -811,9 +750,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -825,9 +763,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -839,9 +776,8 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "7 Dec 2026 UTC",
-      "source": "Masih dicantumkan: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
+      "source": "Sumber: Mobile Gamesror + PUBGMLiteGuide; belum diverifikasi secara langsung",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "statusNote": "Muncul di minimal dua daftar komunitas. belum diverifikasi secara langsung; status belum dipastikan.",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-07T15:36:59.789359+00:00"
     },
@@ -853,10 +789,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: BuffBuff + PUBGMLiteGuide; belum diuji AL345",
+      "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "PUBG",
@@ -866,10 +801,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: BuffBuff + PUBGMLiteGuide; belum diuji AL345",
+      "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "PUBG",
@@ -879,10 +813,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: BuffBuff + PUBGMLiteGuide; belum diuji AL345",
+      "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -892,10 +825,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -905,10 +837,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -918,10 +849,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -931,10 +861,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -944,10 +873,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -957,10 +885,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "FF",
@@ -970,10 +897,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload; belum diuji AL345",
+      "source": "Sumber: rival.co.id + surabayainside.com | juga masuk daftar kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2,
-      "statusNote": "Sumber berbeda pendapat: masih dicantumkan oleh 2 sumber, tetapi masuk daftar kedaluwarsa di 1 sumber. Status tetap DIRAGUKAN sampai ada konfirmasi resmi."
+      "sourceCount": 2
     },
     {
       "game": "GENSHIN",
@@ -983,10 +909,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -996,10 +921,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1009,10 +933,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1022,10 +945,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1035,10 +957,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1048,10 +969,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1061,10 +981,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1074,10 +993,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1087,10 +1005,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1100,10 +1017,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1113,10 +1029,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1126,10 +1041,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "HSR",
@@ -1139,10 +1053,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 3
     },
     {
       "game": "HSR",
@@ -1152,10 +1065,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GachaKits + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GachaKits + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 4,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 4
     },
     {
       "game": "HSR",
@@ -1165,10 +1077,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 3
     },
     {
       "game": "HSR",
@@ -1178,10 +1089,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta + HSRaha; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta + HSRaha",
       "sourceUrl": "https://hsraha.org/codes/",
-      "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 3
     },
     {
       "game": "HSR",
@@ -1191,10 +1101,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "HSR",
@@ -1204,10 +1113,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GuildMeta; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     },
     {
       "game": "HSR",
@@ -1217,10 +1125,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: GachaFeed + GachaKits + GuildMeta; belum diuji AL345",
+      "source": "Sumber: GachaFeed + GachaKits + GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 3,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 3
     },
     {
       "game": "GENSHIN",
@@ -1230,10 +1137,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1243,10 +1149,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1256,10 +1161,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1269,10 +1173,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1282,10 +1185,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "GENSHIN",
@@ -1295,10 +1197,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: Pocket Gamer; belum diuji AL345",
+      "source": "Sumber: Pocket Gamer",
       "sourceUrl": "https://www.pocketgamer.com/genshin-impact/codes/",
-      "sourceCount": 1,
-      "statusNote": "Muncul di satu tracker publik. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 1
     },
     {
       "game": "PUBG",
@@ -1308,10 +1209,9 @@
       "verified": 0,
       "checkedAt": "8 Dec 2026 UTC",
       "lastReportedAt": "2026-12-08T15:10:14.808341+00:00",
-      "source": "Masih dicantumkan: BuffBuff + PUBGMLiteGuide; belum diuji AL345",
+      "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2,
-      "statusNote": "Muncul di minimal dua daftar komunitas. Belum diuji langsung; status aktif tidak dijamin."
+      "sourceCount": 2
     }
   ],
   "codeScan": {
@@ -1501,7 +1401,7 @@
     "errors": [],
     "newCandidates": 0,
     "updatedCandidates": 45,
-    "rule": "Kandidat umumnya perlu dua sumber; sumber tunggal segar yang disetujui (Pocket Gamer Genshin dan FFAPKDownload) hanya menambah status DIRAGUKAN. Tidak ada kode yang otomatis ditandai AKTIF."
+    "rule": "Kode dari sumber publik tidak otomatis ditandai aktif. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan."
   },
   "expiredRemoved": 0
 }
