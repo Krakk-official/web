@@ -52,14 +52,18 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("@media(max-width:680px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
-    def test_gacha_simulator_persists_session_and_has_soft_pity(self):
+    def test_mabar_board_replaces_build_and_gacha_tools(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn('const GACHA_STORAGE_KEY="al345_gacha_v1"', html)
-        self.assertIn("function restoreGacha()", html)
-        self.assertIn("function saveGacha()", html)
-        self.assertIn("ssrPity>=90", html)
-        self.assertIn("ssrPity-74", html)
-        self.assertIn('id="gachaRateInfo"', html)
+        self.assertIn('id="mt-mabar"', html)
+        self.assertIn('id="tab-mabar"', html)
+        self.assertIn("function loadMabarBoard()", html)
+        self.assertIn("function submitMabarPost(event)", html)
+        self.assertIn("api.github.com/repos/", html)
+        self.assertIn("issues/new?title=", html)
+        self.assertIn("86400000", html)
+        self.assertNotIn('id="mt-aibuild"', html)
+        self.assertNotIn('id="mt-gacha"', html)
+        self.assertIn("Jangan bagikan password, OTP", html)
 
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
