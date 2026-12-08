@@ -478,6 +478,8 @@ def main():
     update_roblox_watchlist()
     if errors:
         print("PERINGATAN: sebagian sumber tidak tersedia; data game lain tetap disimpan. " + " | ".join(errors))
+        return 1
+    return 0
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
