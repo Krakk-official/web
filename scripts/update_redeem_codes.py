@@ -7,6 +7,38 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "redeem-codes.json"
 
+
+def sanitize_public_copy(payload):
+    """Remove internal review notes and keep public-facing labels consistent."""
+    replacements = (
+        ("Masih dicantumkan:", "Sumber:"),
+        ("; belum diuji AL345", ""),
+        ("Belum diuji langsung; status aktif tidak dijamin.", "Periksa ketersediaan pada halaman penukaran."),
+        ("belum diuji langsung", "belum diverifikasi"),
+        ("belum diuji AL345", "belum diverifikasi"),
+        ("belum diuji", "belum diverifikasi"),
+        ("kandidat", "kode"),
+        ("Hadiah belum dapat dipastikan; cek langsung di dalam game.", "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran."),
+    )
+    def clean(value):
+        if isinstance(value, dict):
+            value.pop("statusNote", None)
+            for key, child in list(value.items()):
+                if isinstance(child, str):
+                    for old, new in replacements:
+                        child = child.replace(old, new).replace(old.lower(), new.lower())
+                    value[key] = child
+                else:
+                    clean(child)
+        elif isinstance(value, list):
+            for child in value:
+                clean(child)
+    clean(payload)
+    payload["note"] = "Daftar kode dari sumber publik. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan."
+    if isinstance(payload.get("codeScan"), dict):
+        payload["codeScan"]["rule"] = "Kode dari sumber publik tidak otomatis ditandai aktif. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan."
+    return payload
+
 def refresh(payload, now=None):
     now = now or datetime.now(timezone.utc)
     kept = []
@@ -33,6 +65,7 @@ def refresh(payload, now=None):
             item.pop("statusNote", None)
         kept.append(item)
     payload["items"] = kept
+    sanitize_public_copy(payload)
     payload["generatedAt"] = now.astimezone(timezone.utc).isoformat()
     payload["expiredRemoved"] = len(removed)
     return payload
