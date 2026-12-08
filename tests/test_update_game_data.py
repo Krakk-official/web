@@ -60,6 +60,27 @@ class FeedParserTests(unittest.TestCase):
         xml = b"""<rss><channel><item><title>Unknown</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>"""
         self.assertEqual(updater.parse_google_news_feed(xml, "PUBG", ("pubgmobile.com",)), [])
 
+    def test_main_succeeds_when_some_sources_work_and_keeps_errors(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "game-updates.json"
+            def indexed(game, query, domains):
+                if game == "FF":
+                    return []
+                raise RuntimeError("source unavailable")
+            with (
+                patch.object(updater, "OUTPUT", output),
+                patch.object(updater, "indexed_news", side_effect=indexed),
+                patch.object(updater, "moonton_news", return_value=[]),
+                patch.object(updater, "roblox_items", return_value=[]),
+                patch.object(updater, "update_roblox_trending"),
+                patch.object(updater, "update_roblox_watchlist"),
+            ):
+                self.assertEqual(updater.main(), 0)
+            saved = json.loads(output.read_text(encoding="utf-8"))
+            self.assertTrue(saved["sourceErrors"])
+            self.assertIn("FF", saved["successfulSources"])
+            self.assertTrue(any(row["status"] == "error" for row in saved["sourceStatus"]))
+
     def test_main_returns_failure_when_any_source_is_unavailable(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "game-updates.json"
