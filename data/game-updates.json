@@ -1,9 +1,10 @@
 {
-  "generatedAt": "2026-12-08T16:11:04.949178+00:00",
+  "generatedAt": "2026-12-08T16:11:54.507176+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
     "PUBG Mobile",
+    "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
   ],
@@ -29,9 +30,8 @@
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+      "status": "ok",
+      "count": 1
     },
     {
       "game": "HSR",
@@ -46,9 +46,7 @@
       "count": 10
     }
   ],
-  "sourceErrors": [
-    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
-  ],
+  "sourceErrors": [],
   "items": [
     {
       "game": "FF",
