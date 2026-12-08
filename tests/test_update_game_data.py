@@ -63,12 +63,14 @@ class FeedParserTests(unittest.TestCase):
     def test_main_returns_failure_when_any_source_is_unavailable(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "game-updates.json"
-            with patch.object(updater, "OUTPUT", output), \\
-                 patch.object(updater, "indexed_news", side_effect=RuntimeError("offline")), \\
-                 patch.object(updater, "moonton_news", side_effect=RuntimeError("offline")), \\
-                 patch.object(updater, "roblox_items", side_effect=RuntimeError("offline")), \\
-                 patch.object(updater, "update_roblox_trending"), \\
-                 patch.object(updater, "update_roblox_watchlist"):
+            with (
+                patch.object(updater, "OUTPUT", output),
+                patch.object(updater, "indexed_news", side_effect=RuntimeError("offline")),
+                patch.object(updater, "moonton_news", side_effect=RuntimeError("offline")),
+                patch.object(updater, "roblox_items", side_effect=RuntimeError("offline")),
+                patch.object(updater, "update_roblox_trending"),
+                patch.object(updater, "update_roblox_watchlist"),
+            ):
                 self.assertEqual(updater.main(), 1)
             saved = json.loads(output.read_text(encoding="utf-8"))
             self.assertTrue(saved["sourceErrors"])
