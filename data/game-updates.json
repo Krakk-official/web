@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:14:23.134520+00:00",
+  "generatedAt": "2026-12-08T15:15:18.385356+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "HSR",
@@ -120,16 +120,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Adegan Animasi \"Kematian Tak Mengenal Alasan\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-11-08T14:45:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52d0RBSWI5dFpuQjdQbndGcnFNdFRtR21YY1hic0tod2JXLVR4NFE0NFRHcG5YR1FacTF3djVOcUI1Q0tSRkR1V3NhNjdmdTVHRDhDdGFlakp0WWpnNXIwV0E5Zw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Adegan Animasi \"Gerbang Langit\" - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-11-15T16:54:09+00:00",
@@ -162,7 +152,7 @@
       "game": "ROBLOX",
       "title": "Introducing Spawn Effects",
       "summary": "Hi Creators, Starting tomorrow, players with a free or paid Plus subscription can equip their avatars with Spawn Effects, which are short animations that play when an avatar enters or respawns in a game. Players with …",
-      "date": "2026-12-08T14:45:20.091000+00:00",
+      "date": "2026-12-08T15:13:58.371000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
