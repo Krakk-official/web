@@ -11,6 +11,7 @@ on:
       - "tests/test_update_redeem_codes.py"
       - "tests/test_scan_redeem_candidates.py"
       - "tests/test_site_script.py"
+      - "tests/test_public_data.py"
       - "index.html"
       - "privacy.html"
       - "manifest.webmanifest"
