@@ -32,6 +32,20 @@ class PublicDataQualityTests(unittest.TestCase):
             if item["status"] == "aktif":
                 self.assertIs(item.get("verified"), True, f"unverified active code: {identity}")
 
+
+    def test_redeem_public_copy_avoids_internal_review_wording(self):
+        payload = (ROOT / "data/redeem-codes.json").read_text(encoding="utf-8").lower()
+        forbidden = (
+            "kandidat pantauan",
+            "belum diuji",
+            "belum di uji",
+            "belum diuji al345",
+            "status aktif tidak dijamin",
+            "gunakan sumber resmi untuk konfirmasi akhir kode dan event",
+        )
+        for phrase in forbidden:
+            self.assertNotIn(phrase, payload, f"internal wording leaked into public redeem data: {phrase}")
+
     def test_game_news_records_have_valid_dates_and_secure_links(self):
         payload = load_json("data/game-updates.json")
         datetime.fromisoformat(payload["generatedAt"].replace("Z", "+00:00"))
