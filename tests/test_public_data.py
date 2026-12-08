@@ -41,6 +41,8 @@ class PublicDataQualityTests(unittest.TestCase):
             "belum di uji",
             "belum diuji al345",
             "status aktif tidak dijamin",
+            "masih dicantumkan:",
+            "belum diuji al345",
             "gunakan sumber resmi untuk konfirmasi akhir kode dan event",
         )
         for phrase in forbidden:
