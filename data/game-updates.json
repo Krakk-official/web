@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:49:40.060039+00:00",
+  "generatedAt": "2026-12-09T00:59:39.724872+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -12,7 +12,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "game": "ML",
@@ -52,9 +52,19 @@
   "items": [
     {
       "game": "FF",
+      "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-08T15:31:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
       "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-12-01T06:31:10+00:00",
+      "date": "2026-11-30T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
@@ -162,9 +172,39 @@
     },
     {
       "game": "ROBLOX",
+      "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
+      "summary": "Hello Creators, Today we’re releasing High-Fidelity Motion into Studio Beta: a new movement style for Roblox’s default characters that makes it easier to build for different genres of gameplay. High-Fidelity Motion tra…",
+      "date": "2026-12-09T00:52:21.217000+00:00",
+      "url": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Studio Beta] Draft Status: Keep Building With Fewer Interruptions",
+      "summary": "Key Takeaways Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather…",
+      "date": "2026-12-08T22:23:23.064000+00:00",
+      "url": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Early Access Program] Build Motion Controls with the Input Action System",
+      "summary": "Hi Creators! Motion sensors read how a device physically moves using its gyroscope and accelerometer. Until now, reading motion sensors on Roblox meant using UserInputService:GetDeviceRotation(), GetDeviceGravity(), a…",
+      "date": "2026-12-08T23:40:05.320000+00:00",
+      "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "Introducing Spawn Effects",
       "summary": "Hi Creators, Starting tomorrow, players with a free or paid Plus subscription can equip their avatars with Spawn Effects, which are short animations that play when an avatar enters or respawns in a game. Players with …",
-      "date": "2026-12-08T18:38:22.497000+00:00",
+      "date": "2026-12-08T23:29:15.140000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-spawn-effects/5022561",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +214,7 @@
       "game": "ROBLOX",
       "title": "Improving Consistent Gameplay in Avatar Settings",
       "summary": "Hi Creators, The Consistent Gameplay preset in Avatar Settings is designed to give every avatar the same height, mass, and collision behavior so competitive games play fairly. We’ve identified a few issues that cause…",
-      "date": "2026-12-08T18:47:53.085000+00:00",
+      "date": "2026-12-09T00:09:11.679000+00:00",
       "url": "https://devforum.roblox.com/t/improving-consistent-gameplay-in-avatar-settings/5022403",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +224,7 @@
       "game": "ROBLOX",
       "title": "Be Part of What’s Next for 2D on Roblox",
       "summary": "Hi Creators, At RDC, we shared our plans to make 2D games easier to build on Roblox. Today, many of those tools are now in Studio, either fully released or in Studio Beta. We expect all these tools to be released in ea…",
-      "date": "2026-12-08T17:55:18.183000+00:00",
+      "date": "2026-12-09T00:43:12.251000+00:00",
       "url": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -204,7 +244,7 @@
       "game": "ROBLOX",
       "title": "Require-by-String Aliases Now Available",
       "summary": "Hi Creators, We’re adding support for require-by-string aliases in Roblox. You can now give commonly used folders or packages a short name like @Shared or @Packages and require them from anywhere beneath that folder, …",
-      "date": "2026-12-08T17:47:44.856000+00:00",
+      "date": "2026-12-08T22:17:44.370000+00:00",
       "url": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -224,38 +264,8 @@
       "game": "ROBLOX",
       "title": "[Studio Beta] ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects",
       "summary": "Hi Creators! We’re excited to announce the Studio Beta for ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects! Creating expressive, living particle effects like flickering flames, swirling energ…",
-      "date": "2026-12-08T17:59:58.090000+00:00",
+      "date": "2026-12-09T00:11:14.558000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Open Cloud Auth Now Available on Inventory API",
-      "summary": "Hi Creators, If you’re not using Roblox Inventory API to fetch what assets, game passes, badges or bundles a user owns, you can stop reading now. Starting today, we’re enabling Open Cloud authentication on the Invent…",
-      "date": "2026-12-05T02:48:54.068000+00:00",
-      "url": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body",
-      "summary": "Hi Creators, Today, we’re launching Fitting Maps as a Studio Beta, which let you control how your layered clothing and accessories fit across different avatar bodies. You mark which parts of an item follow the body a…",
-      "date": "2026-12-07T16:39:12.307000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
-      "summary": "Hi Creators, Today we’re shipping two updates to the Studio MCP Server. Expanding Open Cloud Access: Find where players stop playing, check a change, or set up badges by granting your agent access through MCP permi…",
-      "date": "2026-12-07T19:54:40.846000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
