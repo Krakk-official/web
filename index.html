@@ -216,13 +216,17 @@ async function loadAutoGameUpdates(){
   }
 }
 
-const MABAR_API="https://al345-mabar-api.YOUR-SUBDOMAIN.workers.dev";
+const SUPABASE_URL="https://qvbilkbkhoruztqisdoa.supabase.co";
+const SUPABASE_KEY="sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
 let mabarIssues=[],mabarLoadedAt=0;
+function supabaseHeaders(extra={}){
+ return {"apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY,...extra};
+}
 function renderMabarBoard(){
  const box=document.getElementById("mabarList"),status=document.getElementById("mabarStatus"),filter=document.getElementById("mabarFilter"),search=document.getElementById("mabarSearch");
  if(!box)return;
  const game=filter?filter.value:"ALL",query=search?search.value.trim().toLowerCase():"";
- const items=mabarIssues.filter(x=>x&&(!x.expires_at||new Date(x.expires_at).getTime()>Date.now()))
+ const items=mabarIssues.filter(x=>x&&new Date(x.expires_at).getTime()>Date.now())
  .filter(x=>game==="ALL"||x.game===game)
  .filter(x=>!query||[x.nickname,x.rank,x.role,x.mode,x.game,x.note,x.squad_id].join(" ").toLowerCase().includes(query));
  box.textContent="";
@@ -230,7 +234,7 @@ function renderMabarBoard(){
  items.forEach(post=>{
   const card=document.createElement("article");card.className="mabar-card";
   const title=document.createElement("h4");title.textContent=post.nickname+" • "+post.game;card.appendChild(title);
-  [["ID Squad AL345",post.squad_id],["ID pemain",post.player_id],["Rank / level",post.rank],["Role / posisi",post.role],["Mode",post.mode],["Jadwal",post.play_at],["Catatan",post.note]].forEach(([label,value])=>{if(!value)return;const p=document.createElement("p");p.textContent=label+": "+value;card.appendChild(p);});
+  [["ID Squad AL345",post.squad_id],["ID pemain",post.player_id],["Rank / level",post.rank],["Role / posisi",post.role],["Mode",post.mode],["Jadwal",post.play_at?new Date(post.play_at).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB":""],["Catatan",post.note]].forEach(([label,value])=>{if(!value)return;const p=document.createElement("p");p.textContent=label+": "+value;card.appendChild(p);});
   const meta=document.createElement("div");meta.className="meta";meta.textContent="Diposting "+new Date(post.created_at).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB • Berlaku 24 jam";card.appendChild(meta);
   const copy=document.createElement("button");copy.className="mabar-refresh";copy.style.marginTop="10px";copy.textContent="SALIN ID SQUAD";copy.onclick=async()=>{try{await navigator.clipboard.writeText(post.squad_id);copy.textContent="ID TERSALIN";}catch(e){copy.textContent=post.squad_id;}};card.appendChild(copy);
   box.appendChild(card);
@@ -240,9 +244,15 @@ function renderMabarBoard(){
 async function loadMabarBoard(){
  const status=document.getElementById("mabarStatus"),box=document.getElementById("mabarList");if(!status||!box)return;
  status.textContent="Memuat papan AL345…";
- if(MABAR_API.includes("YOUR-SUBDOMAIN")){status.textContent="Papan AL345 siap; server komunitas perlu diaktifkan satu kali.";box.innerHTML='<div class="mabar-empty">Server Squad Finder belum dihubungkan. Setelah server AL345 diaktifkan, semua posting akan tampil bersama di sini.</div>';return;}
- try{const response=await fetch(MABAR_API+"/posts",{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const data=await response.json();mabarIssues=Array.isArray(data.posts)?data.posts:[];mabarLoadedAt=Date.now();renderMabarBoard();}
- catch(error){box.innerHTML='<div class="mabar-empty">Papan AL345 sedang tidak dapat dihubungi. Coba muat ulang beberapa saat lagi.</div>';status.textContent="Koneksi Squad Finder bermasalah.";}
+ try{
+  const query="?select=*&expires_at=gt."+encodeURIComponent(new Date().toISOString())+"&order=created_at.desc";
+  const response=await fetch(SUPABASE_URL+"/rest/v1/mabar_posts"+query,{headers:supabaseHeaders(),cache:"no-store"});
+  if(!response.ok){const detail=await response.text();throw new Error("HTTP "+response.status+" "+detail.slice(0,180));}
+  const data=await response.json();mabarIssues=Array.isArray(data)?data:[];mabarLoadedAt=Date.now();renderMabarBoard();
+ }catch(error){
+  box.innerHTML='<div class="mabar-empty">Papan AL345 belum dapat dimuat. Pastikan tabel mabar_posts dan kebijakan akses Supabase sudah dibuat.</div>';
+  status.textContent="Koneksi database belum siap ("+error.message+").";
+ }
 }
 async function submitMabarPost(event){
  event.preventDefault();
@@ -250,14 +260,16 @@ async function submitMabarPost(event){
  const game=get("mabarGame"),nick=get("mabarNick"),when=get("mabarTime");
  if(!game||!nick||!when){alert("Pilih game, isi nickname, dan tentukan jadwal mabar.");return;}
  const scheduled=new Date(when);if(Number.isNaN(scheduled.getTime())||scheduled.getTime()<Date.now()-60000){alert("Pilih jadwal mabar yang masih akan datang.");return;}
- if(MABAR_API.includes("YOUR-SUBDOMAIN")){alert("Server posting AL345 belum selesai diaktifkan. Tidak ada posting yang dikirim ke GitHub.");return;}
  const button=document.getElementById("mabarSubmitBtn");button.disabled=true;button.textContent="MENGIRIM…";
  const payload={game,nickname:nick,player_id:get("mabarId"),rank:get("mabarRank"),role:get("mabarRole"),mode:get("mabarMode"),play_at:scheduled.toISOString(),note:get("mabarDesc")};
  try{
-  const response=await fetch(MABAR_API+"/posts",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
-  const result=await response.json();if(!response.ok)throw new Error(result.error||"Posting gagal");
-  document.getElementById("mabarPostForm").reset();alert("Berhasil! ID Squad AL345 kamu: "+result.post.squad_id);await loadMabarBoard();
- }catch(error){alert(error.message||"Posting belum berhasil. Coba lagi.");}
+  const response=await fetch(SUPABASE_URL+"/rest/v1/mabar_posts?select=*",{method:"POST",headers:supabaseHeaders({"Content-Type":"application/json","Prefer":"return=representation"}),body:JSON.stringify(payload)});
+  const raw=await response.text();let result;try{result=raw?JSON.parse(raw):[];}catch(e){result=[];}
+  if(!response.ok)throw new Error(result.message||result.details||"HTTP "+response.status+" — "+raw.slice(0,180));
+  const post=Array.isArray(result)?result[0]:result;
+  if(!post||!post.squad_id)throw new Error("Posting tersimpan, tetapi ID Squad belum diterima. Muat ulang papan.");
+  document.getElementById("mabarPostForm").reset();alert("Berhasil! ID Squad AL345 kamu: "+post.squad_id);await loadMabarBoard();
+ }catch(error){alert("Posting belum berhasil: "+(error.message||"Coba lagi."));}
  finally{button.disabled=false;button.textContent="🚀 POSTING LANGSUNG DI AL345";}
 }
 let deferredInstallPrompt=null;const installAppBtn=document.getElementById("installAppBtn");if(installAppBtn){window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();deferredInstallPrompt=event;installAppBtn.hidden=false;});installAppBtn.addEventListener("click",async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installAppBtn.hidden=true;});window.addEventListener("appinstalled",()=>{installAppBtn.hidden=true;deferredInstallPrompt=null;});}if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}document.getElementById("currentYear").textContent=new Date().getFullYear();
