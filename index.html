@@ -220,7 +220,8 @@ const SUPABASE_URL="https://qvbilkbkhoruztqisdoa.supabase.co";
 const SUPABASE_KEY="sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
 let mabarIssues=[],mabarLoadedAt=0;
 function supabaseHeaders(extra={}){
- return {"apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY,...extra};
+ // Publishable keys are sent as apikey; do not treat them as user JWT bearer tokens.
+ return {"apikey":SUPABASE_KEY,...extra};
 }
 function renderMabarBoard(){
  const box=document.getElementById("mabarList"),status=document.getElementById("mabarStatus"),filter=document.getElementById("mabarFilter"),search=document.getElementById("mabarSearch");
