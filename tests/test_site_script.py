@@ -60,7 +60,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("function submitMabarPost(event)", html)
         self.assertIn('id="mabarSearch"', html)
         self.assertIn('type="datetime-local"', html)
-        self.assertIn("Pilih jadwal mabar yang masih akan datang.", html)
+        self.assertIn("Pilih jadwal antara sekarang dan 30 hari ke depan.", html)
         self.assertIn("POSTING LANGSUNG DI AL345", html)
         self.assertIn("ID Squad AL345", html)
         self.assertIn('headers:supabaseHeaders()', html)
