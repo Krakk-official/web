@@ -70,6 +70,11 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('"/rest/v1/mabar_posts"', html)
         self.assertIn('function startMabarAutoRefresh()', html)
         self.assertIn('setInterval(()=>{const tab=document.getElementById("tab-mabar")', html)
+        self.assertIn('id="mabarWebsite"', html)
+        self.assertIn('MABAR_COOLDOWN_KEY="al345_mabar_last_post_v1"', html)
+        self.assertIn('if(mabarRequestInFlight)return;', html)
+        self.assertIn('Mohon tunggu ', html)
+        self.assertIn('Date.now()+30*86400000', html)
         mabar_script = html[html.index('const SUPABASE_URL'):html.index('let deferredInstallPrompt=null;')]
         self.assertNotIn("api.github.com", mabar_script)
         self.assertNotIn("github.com", mabar_script)
