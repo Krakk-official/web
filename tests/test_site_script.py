@@ -109,6 +109,9 @@ class SiteScriptTests(unittest.TestCase):
         privacy = (ROOT / "privacy.html").read_text(encoding="utf-8").lower()
         self.assertIn("iklan", privacy)
         self.assertIn("localstorage", privacy)
+        self.assertIn("Posting Cari Mabar", privacy)
+        self.assertIn("supabase", privacy)
+        self.assertIn("24 jam", privacy)
 
     def test_progressive_web_app_files_and_registration_exist(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
