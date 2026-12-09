@@ -1,8 +1,0 @@
-name = "al345-mabar-api"
-main = "mabar-worker.js"
-compatibility_date = "2026-12-09"
-
-[[d1_databases]]
-binding = "DB"
-database_name = "al345-mabar"
-database_id = "ISI_D1_DATABASE_ID"
