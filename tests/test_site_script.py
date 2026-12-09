@@ -62,9 +62,15 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('type="datetime-local"', html)
         self.assertIn("Pilih jadwal mabar yang masih akan datang.", html)
         self.assertIn("POSTING LANGSUNG DI AL345", html)
-        self.assertIn('MABAR_API+"/posts"', html)
         self.assertIn("ID Squad AL345", html)
-        mabar_script = html[html.index('const MABAR_API'):html.index('let deferredInstallPrompt=null;')]
+        self.assertIn('headers:supabaseHeaders()', html)
+        self.assertIn('Prefer":"return=representation', html)
+        self.assertIn('const SUPABASE_URL="https://qvbilbkbhoruztqisdoa.supabase.co"', html)
+        self.assertIn('const SUPABASE_KEY="sb_publishable_', html)
+        self.assertIn('"/rest/v1/mabar_posts"', html)
+        self.assertIn('function startMabarAutoRefresh()', html)
+        self.assertIn('setInterval(()=>{const tab=document.getElementById("tab-mabar")', html)
+        mabar_script = html[html.index('const SUPABASE_URL'):html.index('let deferredInstallPrompt=null;')]
         self.assertNotIn("api.github.com", mabar_script)
         self.assertNotIn("github.com", mabar_script)
         self.assertNotIn("issues/new", mabar_script)
