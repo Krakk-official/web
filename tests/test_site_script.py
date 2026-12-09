@@ -109,7 +109,7 @@ class SiteScriptTests(unittest.TestCase):
         privacy = (ROOT / "privacy.html").read_text(encoding="utf-8").lower()
         self.assertIn("iklan", privacy)
         self.assertIn("localstorage", privacy)
-        self.assertIn("Posting Cari Mabar", privacy)
+        self.assertIn("posting cari mabar", privacy)
         self.assertIn("supabase", privacy)
         self.assertIn("24 jam", privacy)
 
