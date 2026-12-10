@@ -3,7 +3,7 @@
 **Website:** https://krakk-official.github.io/web/  
 **Repository:** https://github.com/krakk-official/web
 
-AL345 adalah website statis berbasis GitHub Pages. Tidak menggunakan Supabase atau database eksternal.
+AL345 adalah website statis berbasis GitHub Pages tanpa database eksternal.
 
 ## Pembaruan otomatis
 
