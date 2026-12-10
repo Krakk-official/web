@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:09:00.033664+00:00",
+  "generatedAt": "2026-12-10T13:28:06.229567+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -37,7 +37,7 @@
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "game": "ROBLOX",
@@ -52,10 +52,10 @@
   "items": [
     {
       "game": "FF",
-      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
+      "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-11-30T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
+      "date": "2026-12-08T15:31:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -142,6 +142,16 @@
     },
     {
       "game": "HSR",
+      "title": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan Rilis pada 2 Desember Bersamaan dengan Kolaborasi Honkai: Star Rail - www.hoyoverse.com",
+      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
+      "date": "2026-11-24T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meVlIZXVldEg0N0IzeTRqVnVXMTliRDJuSHJxeDFjUFNtVXdKOUtZUDlUVnluREF4c3VYMDVjLXZYbVRBOVZ0cllpSld1RWpDS0tBN0FR?oc=5",
+      "source": "Google News index • www.hoyoverse.com",
+      "publisherUrl": "https://www.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
       "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
       "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
       "date": "2026-11-10T08:00:00+00:00",
@@ -184,7 +194,7 @@
       "game": "ROBLOX",
       "title": "Atmosphere Fog Can Now Start Away From the Camera",
       "summary": "Hi Creators, Today we’re adding a new property, Atmosphere.StartDistance, to our Atmosphere fog. Atmosphere fog has always started right at the camera. That’s great for dense, close-in haze, but it meant you couldn’t …",
-      "date": "2026-12-10T08:13:37.925000+00:00",
+      "date": "2026-12-10T10:40:41.644000+00:00",
       "url": "https://devforum.roblox.com/t/atmosphere-fog-can-now-start-away-from-the-camera/5025106",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +204,7 @@
       "game": "ROBLOX",
       "title": "[Beta] Let Players Join Friends in Reserved Servers",
       "summary": "Key Takeaways You can now sign up to try out friend joining to reserved servers. Starting December 14, 2026, players can join their friends directly on reserved servers in the places you enroll, and those joins count to…",
-      "date": "2026-12-10T07:45:47.961000+00:00",
+      "date": "2026-12-10T13:11:48.248000+00:00",
       "url": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -204,7 +214,7 @@
       "game": "ROBLOX",
       "title": "[Studio Beta] UIBlur",
       "summary": "Key Takeaways UIBlur is a new UI component that blurs everything behind its parent GuiObject, so you can build frosted-glass panels, focused menus, and button effects without workarounds. Enable it via File > Beta Featu…",
-      "date": "2026-12-10T09:06:51.138000+00:00",
+      "date": "2026-12-10T13:24:38.431000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -234,7 +244,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Build Motion Controls with the Input Action System",
       "summary": "Hi Creators! Motion sensors read how a device physically moves using its gyroscope and accelerometer. Until now, reading motion sensors on Roblox meant using UserInputService:GetDeviceRotation(), GetDeviceGravity(), a…",
-      "date": "2026-12-10T04:27:09.286000+00:00",
+      "date": "2026-12-10T10:27:50.543000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
