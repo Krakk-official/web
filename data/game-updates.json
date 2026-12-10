@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:51:19.889453+00:00",
+  "generatedAt": "2026-12-10T01:14:44.692013+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -172,9 +172,59 @@
     },
     {
       "game": "ROBLOX",
+      "title": "Open Cloud Memory Stores: Hash Map Is Now Available",
+      "summary": "Key Takeaways Hash Map is now available in the Open Cloud Memory Stores API. You can read and write your live game’s Hash Maps from your own tools and backends without joining a server. Create an API key with the memor…",
+      "date": "2026-12-09T23:43:00.847000+00:00",
+      "url": "https://devforum.roblox.com/t/open-cloud-memory-stores-hash-map-is-now-available/5025268",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Release Notes for 750",
+      "summary": "Hey everyone, 750 is out the door. As far as I know, this is the second-to-last release of the year, but don’t quote me on that. Any holiday traditions you’re particularly looking forward to? I’m excited to eat anywhere …",
+      "date": "2026-12-10T00:55:30.829000+00:00",
+      "url": "https://devforum.roblox.com/t/release-notes-for-750/5025242",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Atmosphere Fog Can Now Start Away From the Camera",
+      "summary": "Hi Creators, Today we’re adding a new property, Atmosphere.StartDistance, to our Atmosphere fog. Atmosphere fog has always started right at the camera. That’s great for dense, close-in haze, but it meant you couldn’t …",
+      "date": "2026-12-10T00:45:05.830000+00:00",
+      "url": "https://devforum.roblox.com/t/atmosphere-fog-can-now-start-away-from-the-camera/5025106",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Beta] Let Players Join Friends in Reserved Servers",
+      "summary": "Key Takeaways You can now sign up to try out friend joining to reserved servers. Starting December 14, 2026, players can join their friends directly on reserved servers in the places you enroll, and those joins count to…",
+      "date": "2026-12-10T01:11:39.297000+00:00",
+      "url": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Studio Beta] UIBlur",
+      "summary": "Key Takeaways UIBlur is a new UI component that blurs everything behind its parent GuiObject, so you can build frosted-glass panels, focused menus, and button effects without workarounds. Enable it via File > Beta Featu…",
+      "date": "2026-12-10T00:59:37.304000+00:00",
+      "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
       "summary": "Hello Creators, Today we’re releasing High-Fidelity Motion into Studio Beta: a new movement style for Roblox’s default characters that makes it easier to build for different genres of gameplay. High-Fidelity Motion tra…",
-      "date": "2026-12-09T18:29:19.940000+00:00",
+      "date": "2026-12-10T00:28:17.683000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +234,7 @@
       "game": "ROBLOX",
       "title": "[Studio Beta] Draft Status: Keep Building With Fewer Interruptions",
       "summary": "Key Takeaways Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather…",
-      "date": "2026-12-09T17:16:38.118000+00:00",
+      "date": "2026-12-09T20:13:27.147000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +244,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Build Motion Controls with the Input Action System",
       "summary": "Hi Creators! Motion sensors read how a device physically moves using its gyroscope and accelerometer. Until now, reading motion sensors on Roblox meant using UserInputService:GetDeviceRotation(), GetDeviceGravity(), a…",
-      "date": "2026-12-09T01:52:46.563000+00:00",
+      "date": "2026-12-09T22:05:41.144000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -214,58 +264,8 @@
       "game": "ROBLOX",
       "title": "Improving Consistent Gameplay in Avatar Settings",
       "summary": "Hi Creators, The Consistent Gameplay preset in Avatar Settings is designed to give every avatar the same height, mass, and collision behavior so competitive games play fairly. We’ve identified a few issues that cause…",
-      "date": "2026-12-09T15:26:31.160000+00:00",
+      "date": "2026-12-09T23:25:40.046000+00:00",
       "url": "https://devforum.roblox.com/t/improving-consistent-gameplay-in-avatar-settings/5022403",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Be Part of What’s Next for 2D on Roblox",
-      "summary": "Hi Creators, At RDC, we shared our plans to make 2D games easier to build on Roblox. Today, many of those tools are now in Studio, either fully released or in Studio Beta. We expect all these tools to be released in ea…",
-      "date": "2026-12-09T00:43:12.251000+00:00",
-      "url": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Observability: A New Set of Tools to Debug with Session Browser, Client Logs and Server Management",
-      "summary": "Hi Creators, When something breaks in your game, you usually find out from player complaints, with no way to see what happened on their device. Until now, you had to reproduce the issue yourself, or ask players to send…",
-      "date": "2026-12-09T13:29:30.785000+00:00",
-      "url": "https://devforum.roblox.com/t/observability-a-new-set-of-tools-to-debug-with-session-browser-client-logs-and-server-management/5022158",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Require-by-String Aliases Now Available",
-      "summary": "Hi Creators, We’re adding support for require-by-string aliases in Roblox. You can now give commonly used folders or packages a short name like @Shared or @Packages and require them from anywhere beneath that folder, …",
-      "date": "2026-12-08T22:17:44.370000+00:00",
-      "url": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Weekly Recap: November 30 - December 4, 2026",
-      "summary": ":star: Check out our Updates page in Creator Hub where you can find a scrollable changelog of all product announcements and updates, updated in real time. Betas and Tests [Studio Beta] Fitting Maps: Keep Your Layered …",
-      "date": "2026-12-08T16:13:01.322000+00:00",
-      "url": "https://devforum.roblox.com/t/weekly-recap-november-30-december-4-2026/5016804",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects",
-      "summary": "Hi Creators! We’re excited to announce the Studio Beta for ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects! Creating expressive, living particle effects like flickering flames, swirling energ…",
-      "date": "2026-12-09T16:50:48.094000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
