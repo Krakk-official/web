@@ -52,7 +52,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("@media(max-width:680px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
-    def test_mabar_board_is_database_free_and_shareable(self):
+    def test_mabar_board_uses_supabase_shared_database(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="mt-mabar"', html)
         self.assertIn('id="tab-mabar"', html)
@@ -60,22 +60,21 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("function submitMabarPost(event)", html)
         self.assertIn('id="mabarSearch"', html)
         self.assertIn('type="datetime-local"', html)
-        self.assertIn("Pilih jadwal antara sekarang dan 30 hari ke depan.", html)
-        self.assertIn("BUAT & BAGIKAN POSTING", html)
-        self.assertIn("ID Squad AL345", html)
-        self.assertIn('MABAR_STORAGE_KEY="al345_mabar_posts_v2"', html)
-        self.assertIn('"#mabar="', html)
+        self.assertIn("SUPABASE_URL", html)
+        self.assertIn("SUPABASE_ANON_KEY", html)
+        self.assertIn("rest/v1/mabar_posts", html)
+        self.assertIn("setInterval", html)
         self.assertIn("navigator.share", html)
-        self.assertIn("localStorage.setItem(MABAR_STORAGE_KEY", html)
-        self.assertNotIn("supabase", html.lower())
-        mabar_script = html[html.index('const MABAR_STORAGE_KEY'):html.index('let deferredInstallPrompt=null;')]
-        self.assertNotIn("api.github.com", mabar_script)
-        self.assertNotIn("github.com", mabar_script)
-        self.assertNotIn("issues/new", mabar_script)
-        self.assertNotIn("supabase", mabar_script.lower())
         self.assertNotIn('id="mt-aibuild"', html)
         self.assertNotIn('id="mt-gacha"', html)
         self.assertIn("Jangan pernah kirim password atau OTP", html)
+        sql = (ROOT / "supabase/mabar.sql").read_text(encoding="utf-8")
+        self.assertIn("enable row level security", sql.lower())
+        self.assertIn("for select", sql.lower())
+        self.assertIn("for insert", sql.lower())
+        self.assertIn("interval '24 hours'", sql.lower())
+        self.assertIn("revoke update, delete", sql.lower())
+
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
@@ -103,8 +102,8 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("iklan", privacy)
         self.assertIn("localstorage", privacy)
         self.assertIn("posting cari mabar", privacy)
-        self.assertNotIn("supabase", privacy)
-        self.assertIn("tautan berbagi", privacy)
+        self.assertIn("supabase", privacy)
+        self.assertIn("database supabase", privacy)
         self.assertIn("24 jam", privacy)
 
     def test_progressive_web_app_files_and_registration_exist(self):
