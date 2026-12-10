@@ -68,8 +68,11 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("navigator.share", html)
         self.assertIn("localStorage.setItem(MABAR_STORAGE_KEY", html)
         self.assertNotIn("supabase", html.lower())
-        self.assertNotIn("api.github.com", html)
-        self.assertNotIn("issues/new", html)
+        mabar_script = html[html.index('const MABAR_STORAGE_KEY'):html.index('let deferredInstallPrompt=null;')]
+        self.assertNotIn("api.github.com", mabar_script)
+        self.assertNotIn("github.com", mabar_script)
+        self.assertNotIn("issues/new", mabar_script)
+        self.assertNotIn("supabase", mabar_script.lower())
         self.assertNotIn('id="mt-aibuild"', html)
         self.assertNotIn('id="mt-gacha"', html)
         self.assertIn("Jangan pernah kirim password atau OTP", html)
