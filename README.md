@@ -39,6 +39,13 @@ Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu
 - Kode yang belum bisa dikonfirmasi melalui sumber yang layak tetap diberi label diragukan.
 - Tidak ada jaminan semua kode yang beredar dapat ditemukan atau berhasil ditukar.
 
+## Cari Mabar
+
+- Kartu squad dibuat dan disimpan secara lokal di browser pembuat.
+- Pengguna dapat membagikan tautan kartu agar teman dapat membukanya; tautan berbagi berlaku 24 jam.
+- Tidak ada papan posting publik bersama atau sinkronisasi antarperangkat karena situs ini tidak memakai layanan database/backend.
+- Data lokal dapat dihapus melalui pengaturan penyimpanan browser.
+
 ## Panel pengelolaan
 
 Tidak ada panel admin web yang mengubah data publik. Tautan STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global disimpan melalui commit ke repository, dan workflow otomatis memperbarui file data.
