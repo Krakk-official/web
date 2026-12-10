@@ -96,11 +96,11 @@ async function loadRedeemCodes(){
     const unique=new Map();[...local,...remote].forEach(item=>{if(!item||!item.code||hiddenCodes.includes(item.code))return;const key=String(item.game||"")+"|"+String(item.experience||"")+"|"+String(item.code).toLowerCase();const prior=unique.get(key);if(!prior||(!prior.verified&&item.verified))unique.set(key,item);});
     data=Array.from(unique.values());
     const updated=payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB":"waktu tidak tersedia";
-    note.textContent="Database kode diperbarui: "+updated+".";
+    note.textContent="Data kode diperbarui: "+updated+".";
     tampil();
   }catch(error){
     data=loadSavedData();
-    note.textContent="Database kode otomatis belum dapat dimuat ("+error.message+"). Hanya data lokal yang ditampilkan.";
+    note.textContent="Data kode otomatis belum dapat dimuat ("+error.message+"). Hanya data lokal yang ditampilkan.";
     tampil();
   }
 }
