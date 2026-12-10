@@ -1,4 +1,4 @@
-const CACHE_NAME="al345-shell-v2";
+const CACHE_NAME="al345-shell-v3";
 const SHELL=[
   "./",
   "./index.html",
