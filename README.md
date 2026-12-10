@@ -3,7 +3,7 @@
 **Website:** https://krakk-official.github.io/web/  
 **Repository:** https://github.com/krakk-official/web
 
-AL345 adalah website statis berbasis GitHub Pages tanpa database eksternal.
+AL345 adalah website statis berbasis GitHub Pages. Fitur Cari Mabar menggunakan Supabase sebagai database publik dengan Row Level Security.
 
 ## Pembaruan otomatis
 
@@ -41,10 +41,10 @@ Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu
 
 ## Cari Mabar
 
-- Kartu squad dibuat dan disimpan secara lokal di browser pembuat.
-- Pengguna dapat membagikan tautan kartu agar teman dapat membukanya; tautan berbagi berlaku 24 jam.
-- Tidak ada papan posting publik bersama atau sinkronisasi antarperangkat karena situs ini tidak memakai layanan database/backend.
-- Data lokal dapat dihapus melalui pengaturan penyimpanan browser.
+- Posting Cari Mabar disimpan di tabel `public.mabar_posts` pada Supabase dan disinkronkan ke pengunjung lain melalui pemuatan ulang otomatis setiap 15 detik.
+- Posting berakhir otomatis setelah 24 jam; database menetapkan waktu pembuatan dan kedaluwarsa melalui trigger.
+- Kebijakan RLS mengizinkan publik membaca posting aktif dan membuat posting, tetapi tidak mengizinkan publik mengubah atau menghapus posting.
+- Jalankan SQL dari `supabase/mabar.sql` satu kali melalui Supabase Dashboard → SQL Editor sebelum mengaktifkan fitur.
 
 ## Panel pengelolaan
 
