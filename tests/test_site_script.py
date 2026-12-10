@@ -52,7 +52,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("@media(max-width:680px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
-    def test_mabar_board_uses_on_site_posting_not_github(self):
+    def test_mabar_board_is_database_free_and_shareable(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="mt-mabar"', html)
         self.assertIn('id="tab-mabar"', html)
@@ -61,28 +61,18 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('id="mabarSearch"', html)
         self.assertIn('type="datetime-local"', html)
         self.assertIn("Pilih jadwal antara sekarang dan 30 hari ke depan.", html)
-        self.assertIn("POSTING LANGSUNG DI AL345", html)
+        self.assertIn("BUAT & BAGIKAN POSTING", html)
         self.assertIn("ID Squad AL345", html)
-        self.assertIn('headers:supabaseHeaders()', html)
-        self.assertIn('Prefer":"return=representation', html)
-        self.assertIn('const SUPABASE_URL="https://qvbilbkbhoruztqisdoa.supabase.co"', html)
-        self.assertIn('const SUPABASE_KEY="sb_publishable_', html)
-        self.assertIn('"/rest/v1/mabar_posts"', html)
-        self.assertIn('function startMabarAutoRefresh()', html)
-        self.assertIn('setInterval(()=>{const tab=document.getElementById("tab-mabar")', html)
-        self.assertIn('id="mabarWebsite"', html)
-        self.assertIn('MABAR_COOLDOWN_KEY="al345_mabar_last_post_v1"', html)
-        self.assertIn('if(mabarRequestInFlight)return;', html)
-        self.assertIn('Mohon tunggu ', html)
-        self.assertIn('Date.now()+30*86400000', html)
-        mabar_script = html[html.index('const SUPABASE_URL'):html.index('let deferredInstallPrompt=null;')]
-        self.assertNotIn("api.github.com", mabar_script)
-        self.assertNotIn("github.com", mabar_script)
-        self.assertNotIn("issues/new", mabar_script)
+        self.assertIn('MABAR_STORAGE_KEY="al345_mabar_posts_v2"', html)
+        self.assertIn('"#mabar="', html)
+        self.assertIn("navigator.share", html)
+        self.assertIn("localStorage.setItem(MABAR_STORAGE_KEY", html)
+        self.assertNotIn("supabase", html.lower())
+        self.assertNotIn("api.github.com", html)
+        self.assertNotIn("issues/new", html)
         self.assertNotIn('id="mt-aibuild"', html)
         self.assertNotIn('id="mt-gacha"', html)
         self.assertIn("Jangan pernah kirim password atau OTP", html)
-
     def test_official_redemption_links_are_correct(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
@@ -110,7 +100,8 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("iklan", privacy)
         self.assertIn("localstorage", privacy)
         self.assertIn("posting cari mabar", privacy)
-        self.assertIn("supabase", privacy)
+        self.assertNotIn("supabase", privacy)
+        self.assertIn("tautan berbagi", privacy)
         self.assertIn("24 jam", privacy)
 
     def test_progressive_web_app_files_and_registration_exist(self):
