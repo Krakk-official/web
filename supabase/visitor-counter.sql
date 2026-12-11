@@ -39,3 +39,6 @@ $$;
 
 revoke all on function public.al345_visitor_stats() from public;
 grant execute on function public.al345_visitor_stats() to anon, authenticated;
+
+-- Segarkan cache API Supabase agar tabel dan RPC langsung dikenali.
+notify pgrst, 'reload schema';
