@@ -243,9 +243,9 @@ async function loadVisitorStats(){
       headers:visitorHeaders({Prefer:"resolution=ignore-duplicates,return=minimal"}),
       body:JSON.stringify({visitor_hash:visitorHash})
     });
-    if(!response.ok)throw new Error("HTTP "+response.status);
+    if(!response.ok){const detail=await response.text();throw new Error("Pencatatan HTTP "+response.status+": "+detail.slice(0,220));}
     const statsResponse=await fetch(VISITOR_RPC,{method:"POST",headers:visitorHeaders(),body:"{}"});
-    if(!statsResponse.ok)throw new Error("HTTP "+statsResponse.status);
+    if(!statsResponse.ok){const detail=await statsResponse.text();throw new Error("Pembacaan statistik HTTP "+statsResponse.status+": "+detail.slice(0,220));}
     const payload=await statsResponse.json();
     const stats=Array.isArray(payload)?payload[0]:payload;
     if(!stats)throw new Error("Statistik belum tersedia");
@@ -253,7 +253,7 @@ async function loadVisitorStats(){
     if(total)total.textContent="Total kunjungan: "+Number(stats.total_visitors||0).toLocaleString("id-ID");
   }catch(error){
     if(today)today.textContent="—";
-    if(total)total.textContent="Statistik belum aktif";
+    if(total)total.textContent="Gagal: "+String(error.message||error).slice(0,180);
     console.warn("AL345 visitor stats:",error);
   }
 }
