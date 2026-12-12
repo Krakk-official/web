@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:11:39.589786+00:00",
+  "generatedAt": "2026-12-12T12:56:36.665052+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -70,6 +70,16 @@
     },
     {
       "game": "ML",
+      "title": "MOONTON Games strengthens MLBB's global growth with investment in Thai talent",
+      "summary": "MOONTON Games is strengthening the local foundations of Mobile Legends: Bang Bang (MLBB)'s international expansion through a new partnership with the Thailand Esports Federation (TESF), witnessed by the Sports Authority of Thailand (SAT). The collaboration will support nationwide competition, game analysis training, and referee certification from 2027, giving more Thai talent opportunities to contribute to the ecosystem behind the global tournaments.",
+      "date": "2026-12-12T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/404.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
       "title": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), has announced Malaysian esports lifestyle brand Todak as the Official Gaming Chair Pa…",
       "summary": "MOONTON Games and Todak ink global M8 World Championship partnership to bring esports culture into everyday life",
       "date": "2026-12-08T00:00:00+00:00",
@@ -109,16 +119,6 @@
       "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
-      "game": "ML",
-      "title": "Toshiba TV joins the inaugural MLBB SEA Championship Tour as Official Premium Partner; Group Draw launches 12 teams' road to the M8 World Championship",
-      "summary": "Toshiba TV has joined the inaugural Mobile Legends: Bang Bang Southeast Asia Championship Tour (MCT SEA) as an Official Premium Partner, bringing entertainment technology closer to one of the region's most passionate esports communities. The partnership is announced alongside the MCT SEA Group Draw, which sets the stage for twelve of the region's top non-franchise contenders from 11 Southeast Asian markets to compete for a chance to \"Break Into The World.\"",
-      "date": "2026-11-16T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/398.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
       "game": "PUBG",
       "title": "Pengumuman Update V4.7 - Pubgmobile",
       "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
@@ -152,7 +152,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 7 - December 11, 2026",
       "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
-      "date": "2026-12-12T06:14:26.653000+00:00",
+      "date": "2026-12-12T09:22:21.476000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -172,7 +172,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-12T06:19:19.252000+00:00",
+      "date": "2026-12-12T11:28:17.990000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -192,7 +192,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
       "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
-      "date": "2026-12-12T05:01:56.531000+00:00",
+      "date": "2026-12-12T12:52:07.711000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -202,7 +202,7 @@
       "game": "ROBLOX",
       "title": "Introducing Roblox Archives (.rbx)",
       "summary": "Hey everyone, We’re excited to introduce Roblox Archives (.rbx), a new file format for Roblox places and models designed to make your content easier to access, modify, and build tools around. Archives are the first-ste…",
-      "date": "2026-12-12T04:57:04.883000+00:00",
+      "date": "2026-12-12T07:37:50.578000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -222,7 +222,7 @@
       "game": "ROBLOX",
       "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
       "summary": "Key Takeaways Cloud Play is now rolling out to a small, random group of players. It runs gameplay in the cloud to cut crashes, raise frame rates, and sharpen visuals - especially for lower-end devices. It is currently …",
-      "date": "2026-12-12T05:16:23.739000+00:00",
+      "date": "2026-12-12T12:50:53.253000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
