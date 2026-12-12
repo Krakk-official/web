@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:01:02.503230+00:00",
+  "generatedAt": "2026-12-12T01:07:52.010220+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -140,9 +140,59 @@
     },
     {
       "game": "ROBLOX",
+      "title": "Weekly Recap: December 7 - December 11, 2026",
+      "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
+      "date": "2026-12-12T00:36:34.496000+00:00",
+      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Sunsetting ProductId in GetProductInfoAsync()",
+      "summary": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass. Calls that omit the InfoType …",
+      "date": "2026-12-11T23:08:01.377000+00:00",
+      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
+      "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
+      "date": "2026-12-12T00:57:11.122000+00:00",
+      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "New Visual Audio Debugging Tools in Studio",
+      "summary": "Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes…",
+      "date": "2026-12-11T23:25:43.801000+00:00",
+      "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
+      "date": "2026-12-12T00:35:34.323000+00:00",
+      "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "Introducing Roblox Archives (.rbx)",
       "summary": "Hey everyone, We’re excited to introduce Roblox Archives (.rbx), a new file format for Roblox places and models designed to make your content easier to access, modify, and build tools around. Archives are the first-ste…",
-      "date": "2026-12-11T18:53:46.204000+00:00",
+      "date": "2026-12-11T23:31:00.742000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -152,7 +202,7 @@
       "game": "ROBLOX",
       "title": "[Studio Beta] Grab, Throw, and Use Objects with the Character Controller Library",
       "summary": "Key Takeaways New object interaction abilities for the Character Controller Library are now in Studio Beta. Players can now grab, hold, throw, and use objects as default abilities. Enable it as “AvatarAbilities Charact…",
-      "date": "2026-12-11T18:50:41.141000+00:00",
+      "date": "2026-12-11T21:07:45.781000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-grab-throw-and-use-objects-with-the-character-controller-library/5026502",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -162,7 +212,7 @@
       "game": "ROBLOX",
       "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
       "summary": "Key Takeaways Cloud Play is now rolling out to a small, random group of players. It runs gameplay in the cloud to cut crashes, raise frame rates, and sharpen visuals - especially for lower-end devices. It is currently …",
-      "date": "2026-12-11T18:53:44.692000+00:00",
+      "date": "2026-12-12T00:52:25.741000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -172,7 +222,7 @@
       "game": "ROBLOX",
       "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
       "summary": "Key Takeaways Badges now support 100-badge batch checks, awarded dates, rarity stats, API insights, and badge creation without uploading an icon. This helps you build richer badge showcases and spot failing badge calls …",
-      "date": "2026-12-11T03:16:52.653000+00:00",
+      "date": "2026-12-11T23:31:36.361000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,56 +234,6 @@
       "summary": "Key Takeaways Hash Map is now available in the Open Cloud Memory Stores API. You can read and write your live game’s Hash Maps from your own tools and backends without joining a server. Create an API key with the memor…",
       "date": "2026-12-09T23:43:00.847000+00:00",
       "url": "https://devforum.roblox.com/t/open-cloud-memory-stores-hash-map-is-now-available/5025268",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Release Notes for 750",
-      "summary": "Hey everyone, 750 is out the door. As far as I know, this is the second-to-last release of the year, but don’t quote me on that. Any holiday traditions you’re particularly looking forward to? I’m excited to eat anywhere …",
-      "date": "2026-12-11T17:36:39.472000+00:00",
-      "url": "https://devforum.roblox.com/t/release-notes-for-750/5025242",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Atmosphere Fog Can Now Start Away From the Camera",
-      "summary": "Hi Creators, Today we’re adding a new property, Atmosphere.StartDistance, to our Atmosphere fog. Atmosphere fog has always started right at the camera. That’s great for dense, close-in haze, but it meant you couldn’t …",
-      "date": "2026-12-11T17:03:42.562000+00:00",
-      "url": "https://devforum.roblox.com/t/atmosphere-fog-can-now-start-away-from-the-camera/5025106",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Beta] Let Players Join Friends in Reserved Servers",
-      "summary": "Key Takeaways You can now sign up to try out friend joining to reserved servers. Starting December 14, 2026, players can join their friends directly on reserved servers in the places you enroll, and those joins count to…",
-      "date": "2026-12-10T13:11:48.248000+00:00",
-      "url": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] UIBlur",
-      "summary": "Key Takeaways UIBlur is a new UI component that blurs everything behind its parent GuiObject, so you can build frosted-glass panels, focused menus, and button effects without workarounds. Enable it via File > Beta Featu…",
-      "date": "2026-12-11T17:20:34.189000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
-      "summary": "Hello Creators, Today we’re releasing High-Fidelity Motion into Studio Beta: a new movement style for Roblox’s default characters that makes it easier to build for different genres of gameplay. High-Fidelity Motion tra…",
-      "date": "2026-12-11T17:33:39.884000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
