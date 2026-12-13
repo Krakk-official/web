@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-13T12:58:21.368335+00:00",
+  "generatedAt": "2026-12-13T18:56:46.820366+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
-    "PUBG Mobile",
     "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
@@ -24,8 +23,9 @@
     {
       "game": "PUBG",
       "name": "PUBG Mobile",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "GENSHIN",
@@ -46,7 +46,9 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+  ],
   "items": [
     {
       "game": "FF",
@@ -152,7 +154,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 7 - December 11, 2026",
       "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
-      "date": "2026-12-12T14:30:42.247000+00:00",
+      "date": "2026-12-13T13:54:06.534000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -162,7 +164,7 @@
       "game": "ROBLOX",
       "title": "Sunsetting ProductId in GetProductInfoAsync()",
       "summary": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass. Calls that omit the InfoType …",
-      "date": "2026-12-12T17:49:42.049000+00:00",
+      "date": "2026-12-13T13:58:48.071000+00:00",
       "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -172,7 +174,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-13T12:16:47.037000+00:00",
+      "date": "2026-12-13T15:54:40.396000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -192,7 +194,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
       "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
-      "date": "2026-12-13T10:59:34.608000+00:00",
+      "date": "2026-12-13T17:24:39.983000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
