@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:55:55.687635+00:00",
+  "generatedAt": "2026-12-14T13:37:34.511241+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -12,7 +12,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "ML",
@@ -56,16 +56,6 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-12-08T15:31:31+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-11-30T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -154,7 +144,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 7 - December 11, 2026",
       "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
-      "date": "2026-12-14T05:19:12.603000+00:00",
+      "date": "2026-12-14T10:56:04.642000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +164,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-14T07:14:36.402000+00:00",
+      "date": "2026-12-14T09:49:20.431000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
