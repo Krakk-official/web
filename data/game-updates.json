@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:37:34.511241+00:00",
+  "generatedAt": "2026-12-14T19:12:15.448228+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -142,6 +142,16 @@
     },
     {
       "game": "ROBLOX",
+      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
+      "summary": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. …",
+      "date": "2026-12-14T19:11:38.115000+00:00",
+      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "Weekly Recap: December 7 - December 11, 2026",
       "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
       "date": "2026-12-14T10:56:04.642000+00:00",
@@ -164,7 +174,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-14T09:49:20.431000+00:00",
+      "date": "2026-12-14T18:35:36.817000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +194,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
       "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
-      "date": "2026-12-14T02:17:32.935000+00:00",
+      "date": "2026-12-14T16:06:06.673000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -226,16 +236,6 @@
       "summary": "Key Takeaways Badges now support 100-badge batch checks, awarded dates, rarity stats, API insights, and badge creation without uploading an icon. This helps you build richer badge showcases and spot failing badge calls …",
       "date": "2026-12-14T04:08:34.953000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Open Cloud Memory Stores: Hash Map Is Now Available",
-      "summary": "Key Takeaways Hash Map is now available in the Open Cloud Memory Stores API. You can read and write your live game’s Hash Maps from your own tools and backends without joining a server. Create an API key with the memor…",
-      "date": "2026-12-09T23:43:00.847000+00:00",
-      "url": "https://devforum.roblox.com/t/open-cloud-memory-stores-hash-map-is-now-available/5025268",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
