@@ -219,8 +219,7 @@ async function loadAutoGameUpdates(){
 
 const SUPABASE_URL="https://qvbilbkbhoruztqisdoa.supabase.co";
 const SUPABASE_ANON_KEY="sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
-const VISITOR_API=SUPABASE_URL+"/rest/v1/al345_visits";
-const VISITOR_RPC=SUPABASE_URL+"/rest/v1/rpc/al345_visitor_stats";
+const VISITOR_RPC=SUPABASE_URL+"/rest/v1/rpc/al345_record_visit";
 const VISITOR_KEY="al345_visitor_token_v1";
 function visitorHeaders(extra={}){return {apikey:SUPABASE_ANON_KEY,"Content-Type":"application/json",...extra};}
 async function getVisitorHash(){
@@ -238,15 +237,14 @@ async function loadVisitorStats(){
   const today=document.getElementById("visitorToday"),total=document.getElementById("visitorTotal");
   try{
     const visitorHash=await getVisitorHash();
-    const response=await fetch(VISITOR_API+"?on_conflict=visitor_hash,visit_date",{
+    const response=await fetch(VISITOR_RPC,{
       method:"POST",
-      headers:visitorHeaders({Prefer:"resolution=ignore-duplicates,return=minimal"}),
-      body:JSON.stringify({visitor_hash:visitorHash})
+      headers:visitorHeaders(),
+      body:JSON.stringify({p_visitor_hash:visitorHash}),
+      cache:"no-store"
     });
-    if(!response.ok){const detail=await response.text();throw new Error("Pencatatan HTTP "+response.status+": "+detail.slice(0,220));}
-    const statsResponse=await fetch(VISITOR_RPC,{method:"POST",headers:visitorHeaders(),body:"{}"});
-    if(!statsResponse.ok){const detail=await statsResponse.text();throw new Error("Pembacaan statistik HTTP "+statsResponse.status+": "+detail.slice(0,220));}
-    const payload=await statsResponse.json();
+    if(!response.ok){const detail=await response.text();throw new Error("Pencatatan/statistik HTTP "+response.status+": "+detail.slice(0,220));}
+    const payload=await response.json();
     const stats=Array.isArray(payload)?payload[0]:payload;
     if(!stats)throw new Error("Statistik belum tersedia");
     if(today)today.textContent=Number(stats.today_visitors||0).toLocaleString("id-ID");
