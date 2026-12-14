@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:10:00.984648+00:00",
+  "generatedAt": "2026-12-14T07:05:17.016935+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -72,6 +72,16 @@
     },
     {
       "game": "ML",
+      "title": "Southeast Asia's road to the M8 World Championship (M8) has reached its next milestone! Myanmar's Falcon Esports (FCON) have made history as the first Mobile Legends: Bang Bang Sou…",
+      "summary": "Falcon Esports win inaugural MCT SEA as new pathway sends four teams towards the M8",
+      "date": "2026-12-14T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/405.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
       "title": "MOONTON Games strengthens MLBB's global growth with investment in Thai talent",
       "summary": "MOONTON Games is strengthening the local foundations of Mobile Legends: Bang Bang (MLBB)'s international expansion through a new partnership with the Thailand Esports Federation (TESF), witnessed by the Sports Authority of Thailand (SAT). The collaboration will support nationwide competition, game analysis training, and referee certification from 2027, giving more Thai talent opportunities to contribute to the ecosystem behind the global tournaments.",
       "date": "2026-12-12T00:00:00+00:00",
@@ -111,16 +121,6 @@
       "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
-      "game": "ML",
-      "title": "DREAMMAX defeated Mexico's LYON 4-1 to claim the 2026 Mobile Legends: Bang Bang Americas Championship Tour (MCT AMER) title, securing their return to the M Series World Championshi…",
-      "summary": "DREAMMAX lead the Americas onto the world stage as the M8 World Championship heads to Europe",
-      "date": "2026-11-16T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/399.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
       "game": "PUBG",
       "title": "Pengumuman Update V4.7 - Pubgmobile",
       "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
@@ -154,7 +154,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 7 - December 11, 2026",
       "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
-      "date": "2026-12-13T13:54:06.534000+00:00",
+      "date": "2026-12-14T05:19:12.603000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +174,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-14T00:56:24.497000+00:00",
+      "date": "2026-12-14T06:57:11.425000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +184,7 @@
       "game": "ROBLOX",
       "title": "New Visual Audio Debugging Tools in Studio",
       "summary": "Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes…",
-      "date": "2026-12-13T19:28:24.738000+00:00",
+      "date": "2026-12-14T06:15:43.067000+00:00",
       "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +194,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
       "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
-      "date": "2026-12-13T23:29:49.959000+00:00",
+      "date": "2026-12-14T02:17:32.935000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -234,7 +234,7 @@
       "game": "ROBLOX",
       "title": "[Full Release] Badges Updates: Awarded Dates, Rarity Stats, Badges Insights, and More",
       "summary": "Key Takeaways Badges now support 100-badge batch checks, awarded dates, rarity stats, API insights, and badge creation without uploading an icon. This helps you build richer badge showcases and spot failing badge calls …",
-      "date": "2026-12-12T01:56:20.121000+00:00",
+      "date": "2026-12-14T04:08:34.953000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-badges-updates-awarded-dates-rarity-stats-badges-insights-and-more/5026424",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
