@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; connect-src 'self' https://qvbilbkbhoruztqisdoa.supabase.co; img-src 'self' data:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080b14">
+<title>ADMIN AL345 — Login</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(ellipse at 10% 0%,rgba(91,70,190,.22),transparent 34%),#080b14;color:#f4f7ff;font-family:Inter,system-ui,Arial,sans-serif;display:grid;place-items:center}.panel{width:min(100%,430px);background:linear-gradient(155deg,#162134,#0d1523);border:1px solid rgba(148,163,184,.2);border-radius:22px;padding:26px;box-shadow:0 20px 70px #0007}.mark{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#c7ff4a,#58e6ff);color:#10170b;font-weight:1000;font-size:19px}.eyebrow{margin:20px 0 8px;color:#c7ff4a;font-size:11px;letter-spacing:2px;font-weight:900}h1{font-size:27px;margin:0 0 8px}p{color:#aab8cb;font-size:13px;line-height:1.7}label{display:block;margin:15px 0 6px;font-size:12px;font-weight:800;color:#dce6f4}input{width:100%;padding:14px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321;color:#fff;font:inherit}button{width:100%;padding:14px;border:0;border-radius:12px;background:#c7ff4a;color:#10170b;font-weight:950;margin-top:17px;cursor:pointer}button:disabled{opacity:.6;cursor:wait}.status{min-height:22px;margin-top:14px;font-size:12px;color:#ffc46c;line-height:1.6}.hidden{display:none!important}.back{display:inline-block;margin-top:18px;color:#58e6ff;font-size:12px;text-decoration:none}.user{padding:14px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321;overflow-wrap:anywhere}.secondary{background:#18283b;color:#dce6f4;border:1px solid #31465f}
+</style>
+</head>
+<body>
+<main class="panel">
+<div class="mark">A3</div>
+<div class="eyebrow">AL345 GAMING TOOLS</div>
+<section id="loginView">
+<h1>Login Admin</h1>
+<p>Halaman ini khusus pengelola AL345. Pengunjung tetap dapat memakai semua fitur publik tanpa login.</p>
+<label for="email">Email admin</label>
+<input id="email" type="email" autocomplete="username" placeholder="Email admin" required>
+<label for="password">Password</label>
+<input id="password" type="password" autocomplete="current-password" placeholder="Password akun Supabase" required>
+<button id="loginBtn" type="button">MASUK KE ADMIN</button>
+<div id="loginStatus" class="status" role="status" aria-live="polite"></div>
+</section>
+<section id="adminView" class="hidden">
+<h1>Admin terverifikasi</h1>
+<p>Sesi login aktif dan akun ini terdaftar sebagai admin AL345.</p>
+<div class="user" id="adminEmail"></div>
+<button id="logoutBtn" class="secondary" type="button">KELUAR</button>
+<div id="adminStatus" class="status" role="status" aria-live="polite"></div>
+</section>
+<a class="back" href="./">← Kembali ke AL345</a>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function(){
+ const URL="https://qvbilbkbhoruztqisdoa.supabase.co";
+ const KEY="sb_publishable_I50ujGl2bXar8X5p7uxYkg_N4Wj29Vx";
+ const client=window.supabase.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+ const loginView=document.getElementById("loginView"),adminView=document.getElementById("adminView");
+ const loginStatus=document.getElementById("loginStatus"),adminStatus=document.getElementById("adminStatus");
+ const loginBtn=document.getElementById("loginBtn");
+ let checking=false;
+ function showLogin(message){loginView.classList.remove("hidden");adminView.classList.add("hidden");loginStatus.textContent=message||"";}
+ function showAdmin(email){loginView.classList.add("hidden");adminView.classList.remove("hidden");document.getElementById("adminEmail").textContent=email||"Akun admin terverifikasi";}
+ async function verifyAdmin(){
+  if(checking)return;checking=true;
+  try{
+   const {data:{user},error:userError}=await client.auth.getUser();
+   if(userError||!user){showLogin("Silakan login untuk melanjutkan.");return;}
+   const {data:isAdmin,error}=await client.rpc("is_alb345_admin");
+   if(error)throw error;
+   if(isAdmin!==true){await client.auth.signOut();showLogin("Akun ini belum diberi izin ADMIN AL345.");return;}
+   showAdmin(user.email);
+  }catch(error){showLogin("Verifikasi admin gagal: "+(error.message||"periksa koneksi Supabase."));}
+  finally{checking=false;}
+ }
+ loginBtn.addEventListener("click",async()=>{
+  const email=document.getElementById("email").value.trim(),password=document.getElementById("password").value;
+  if(!email||!password){loginStatus.textContent="Isi email dan password.";return;}
+  loginBtn.disabled=true;loginBtn.textContent="MEMERIKSA…";loginStatus.textContent="";
+  try{
+   const {error}=await client.auth.signInWithPassword({email,password});
+   if(error)throw error;
+   await verifyAdmin();
+  }catch(error){loginStatus.textContent="Login gagal: "+(error.message||"periksa email dan password.");}
+  finally{loginBtn.disabled=false;loginBtn.textContent="MASUK KE ADMIN";}
+ });
+ document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")loginBtn.click();});
+ document.getElementById("logoutBtn").addEventListener("click",async()=>{
+  const {error}=await client.auth.signOut();
+  if(error){adminStatus.textContent="Gagal keluar: "+error.message;return;}
+  showLogin("Anda sudah keluar dari Admin AL345.");
+ });
+ client.auth.onAuthStateChange((event,session)=>{if(event==="SIGNED_OUT"||!session){showLogin("");}else if(event==="SIGNED_IN"||event==="TOKEN_REFRESHED"){setTimeout(verifyAdmin,0);}});
+ client.auth.getSession().then(({data:{session}})=>{if(session)verifyAdmin();});
+})();
+</script>
+</body>
+</html>
