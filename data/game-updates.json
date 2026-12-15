@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:11:12.138166+00:00",
+  "generatedAt": "2026-12-15T07:34:53.971572+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "game": "HSR",
@@ -122,6 +122,16 @@
     },
     {
       "game": "GENSHIN",
+      "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-14T14:13:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
       "title": "Preview Acara Khusus Versi 7.3 - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-02T07:11:01+00:00",
@@ -144,7 +154,7 @@
       "game": "ROBLOX",
       "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
       "summary": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. …",
-      "date": "2026-12-15T01:11:07.673000+00:00",
+      "date": "2026-12-15T07:34:38.428000+00:00",
       "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +184,7 @@
       "game": "ROBLOX",
       "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
       "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-15T00:19:11.361000+00:00",
+      "date": "2026-12-15T05:23:02.281000+00:00",
       "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +194,7 @@
       "game": "ROBLOX",
       "title": "New Visual Audio Debugging Tools in Studio",
       "summary": "Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes…",
-      "date": "2026-12-14T22:55:50.937000+00:00",
+      "date": "2026-12-15T03:27:49.488000+00:00",
       "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +204,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
       "summary": "Key Takeaways Coat, Occlusion, and new surface controls for SurfaceAppearance are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures. Apply now to our…",
-      "date": "2026-12-14T23:05:23.769000+00:00",
+      "date": "2026-12-15T06:03:13.471000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -224,7 +234,7 @@
       "game": "ROBLOX",
       "title": "Introducing Cloud Play: Smoother, More Stable Gameplay on Lower-End Devices",
       "summary": "Key Takeaways Cloud Play is now rolling out to a small, random group of players. It runs gameplay in the cloud to cut crashes, raise frame rates, and sharpen visuals - especially for lower-end devices. It is currently …",
-      "date": "2026-12-12T18:37:49.031000+00:00",
+      "date": "2026-12-15T06:32:31.358000+00:00",
       "url": "https://devforum.roblox.com/t/introducing-cloud-play-smoother-more-stable-gameplay-on-lower-end-devices/5026467",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
