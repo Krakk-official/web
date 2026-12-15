@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-15T07:34:54.807154+00:00",
+  "updatedAt": "2026-12-15T08:47:19.119006+00:00",
   "source": "Roblox Discover public chart API",
   "sourceError": "",
   "items": [
     {
       "name": "Anime Pixel Legends",
       "universeId": "10774764208",
-      "playing": 887515,
-      "visits": 147612653,
+      "playing": 907345,
+      "visits": 148762850,
       "genre": "All",
       "url": "https://www.roblox.com/games/127888232241302",
       "source": "Roblox Discover public chart",
@@ -16,8 +16,8 @@
     {
       "name": "🎁 Dandy's World [Christmas]",
       "universeId": "5569032992",
-      "playing": 87156,
-      "visits": 8253816934,
+      "playing": 80078,
+      "visits": 8254225636,
       "genre": "All",
       "url": "https://www.roblox.com/games/16116270224",
       "source": "Roblox Discover public chart",
@@ -26,8 +26,8 @@
     {
       "name": "[🍵] Roburbia [WELL-BEING UPDATE]",
       "universeId": "10323282681",
-      "playing": 69899,
-      "visits": 47980517,
+      "playing": 63491,
+      "visits": 48168608,
       "genre": "All",
       "url": "https://www.roblox.com/games/88188124447968",
       "source": "Roblox Discover public chart",
@@ -36,8 +36,8 @@
     {
       "name": "Throw An Egg Into Space",
       "universeId": "10775691788",
-      "playing": 64364,
-      "visits": 68880589,
+      "playing": 63084,
+      "visits": 69171189,
       "genre": "All",
       "url": "https://www.roblox.com/games/128516664027669",
       "source": "Roblox Discover public chart",
@@ -46,8 +46,8 @@
     {
       "name": "Road to Area 51",
       "universeId": "10776816185",
-      "playing": 59183,
-      "visits": 67292291,
+      "playing": 54967,
+      "visits": 67621280,
       "genre": "All",
       "url": "https://www.roblox.com/games/115862955981341",
       "source": "Roblox Discover public chart",
@@ -56,8 +56,8 @@
     {
       "name": " Chop a Tree and Grow an Egg [🎄]",
       "universeId": "10774649708",
-      "playing": 51685,
-      "visits": 25217320,
+      "playing": 50349,
+      "visits": 25399764,
       "genre": "All",
       "url": "https://www.roblox.com/games/86473586185495",
       "source": "Roblox Discover public chart",
@@ -66,8 +66,8 @@
     {
       "name": "Build an AI",
       "universeId": "10776505075",
-      "playing": 33526,
-      "visits": 17742471,
+      "playing": 33783,
+      "visits": 17839975,
       "genre": "All",
       "url": "https://www.roblox.com/games/125668991074299",
       "source": "Roblox Discover public chart",
@@ -76,8 +76,8 @@
     {
       "name": "Grow Wings!",
       "universeId": "10775233577",
-      "playing": 27442,
-      "visits": 26377094,
+      "playing": 26256,
+      "visits": 26468425,
       "genre": "All",
       "url": "https://www.roblox.com/games/135213262003668",
       "source": "Roblox Discover public chart",
@@ -86,8 +86,8 @@
     {
       "name": "obby but you shrink every stage",
       "universeId": "4227209361",
-      "playing": 21834,
-      "visits": 4241186,
+      "playing": 22782,
+      "visits": 4372713,
       "genre": "All",
       "url": "https://www.roblox.com/games/11942767512",
       "source": "Roblox Discover public chart",
@@ -96,8 +96,8 @@
     {
       "name": "Patrol Sim",
       "universeId": "10768372261",
-      "playing": 18560,
-      "visits": 24868792,
+      "playing": 18144,
+      "visits": 24948831,
       "genre": "All",
       "url": "https://www.roblox.com/games/99890824883215",
       "source": "Roblox Discover public chart",
@@ -106,50 +106,50 @@
     {
       "name": "Horror One Block [GUNS]",
       "universeId": "10780095983",
-      "playing": 17552,
-      "visits": 14432064,
+      "playing": 17476,
+      "visits": 14518881,
       "genre": "All",
       "url": "https://www.roblox.com/games/83267598392288",
       "source": "Roblox Discover public chart",
       "sort": "Top Trending / Up-and-Coming"
     },
     {
-      "name": "Real Plane Damage [CRASH PHYSICS]",
-      "universeId": "10778312932",
-      "playing": 16739,
-      "visits": 9962039,
-      "genre": "All",
-      "url": "https://www.roblox.com/games/91523653293303",
-      "source": "Roblox Discover public chart",
-      "sort": "Top Trending / Up-and-Coming"
-    },
-    {
-      "name": "Survive the Liminal Train",
-      "universeId": "10777508357",
-      "playing": 16596,
-      "visits": 14909343,
-      "genre": "All",
-      "url": "https://www.roblox.com/games/111362636621019",
-      "source": "Roblox Discover public chart",
-      "sort": "Top Trending / Up-and-Coming"
-    },
-    {
       "name": "Cross Country 🚗 [Road Trip]",
       "universeId": "10777975337",
-      "playing": 16475,
-      "visits": 15334561,
+      "playing": 16648,
+      "visits": 15427885,
       "genre": "All",
       "url": "https://www.roblox.com/games/89144409092527",
       "source": "Roblox Discover public chart",
       "sort": "Top Trending / Up-and-Coming"
     },
     {
+      "name": "Real Plane Damage [CRASH PHYSICS]",
+      "universeId": "10778312932",
+      "playing": 16460,
+      "visits": 10046339,
+      "genre": "All",
+      "url": "https://www.roblox.com/games/91523653293303",
+      "source": "Roblox Discover public chart",
+      "sort": "Top Trending / Up-and-Coming"
+    },
+    {
       "name": "Clean a Pool!💦",
       "universeId": "10774538332",
-      "playing": 16193,
-      "visits": 17224904,
+      "playing": 15930,
+      "visits": 17316245,
       "genre": "All",
       "url": "https://www.roblox.com/games/105806886567421",
+      "source": "Roblox Discover public chart",
+      "sort": "Top Trending / Up-and-Coming"
+    },
+    {
+      "name": " Ragdoll Prison",
+      "universeId": "10780320827",
+      "playing": 15543,
+      "visits": 4799659,
+      "genre": "All",
+      "url": "https://www.roblox.com/games/92528719214375",
       "source": "Roblox Discover public chart",
       "sort": "Top Trending / Up-and-Coming"
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:34:53.971572+00:00",
+  "generatedAt": "2026-12-15T08:47:18.208945+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "HSR",
@@ -122,16 +122,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-14T14:13:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Preview Acara Khusus Versi 7.3 - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-02T07:11:01+00:00",
@@ -154,7 +144,7 @@
       "game": "ROBLOX",
       "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
       "summary": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. …",
-      "date": "2026-12-15T07:34:38.428000+00:00",
+      "date": "2026-12-15T08:45:49.916000+00:00",
       "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
