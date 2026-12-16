@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:38:08.056534+00:00",
+  "generatedAt": "2026-12-16T12:39:08.016009+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -37,7 +37,7 @@
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "game": "ROBLOX",
@@ -54,7 +54,7 @@
       "game": "FF",
       "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-12-08T15:31:31+00:00",
+      "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
@@ -132,6 +132,16 @@
     },
     {
       "game": "HSR",
+      "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
+      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
+      "date": "2026-12-16T10:19:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLY2kxSWhFUDJpcjVtUzR3blRKZEpWd0ZQRXU0R3Nra3VIVTVsTm9BcWhuSmRxWDRaNFRMcDlQNkhOYTRWLTNIVlRTM2Vsc2Izam5YUV93?oc=5",
+      "source": "Google News index • Honkai: Star Rail",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
       "title": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan Rilis pada 2 Desember Bersamaan dengan Kolaborasi Honkai: Star Rail - www.hoyoverse.com",
       "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
       "date": "2026-11-24T08:00:00+00:00",
@@ -144,7 +154,7 @@
       "game": "ROBLOX",
       "title": "Release Notes for 751",
       "summary": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! IgnisRBX",
-      "date": "2026-12-16T01:39:37.842000+00:00",
+      "date": "2026-12-16T07:24:57.286000+00:00",
       "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -164,7 +174,7 @@
       "game": "ROBLOX",
       "title": "Experiments: Break Down Results by Player Segments",
       "summary": "Hi Creators, Experiment results tell you whether a change moved your metrics overall. But an average can hide a lot. A new shop layout might lift spending among your top payers while confusing first-time players. A ha…",
-      "date": "2026-12-15T22:16:33.826000+00:00",
+      "date": "2026-12-16T11:47:27.696000+00:00",
       "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +184,7 @@
       "game": "ROBLOX",
       "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
       "summary": "Hi Creators, We’re launching a revamped OBJ Exporter as an opt-out Studio Beta. You can now export .obj files with improved stability, progress tracking and cancellation, and various bug fixes. What’s Changed Impro…",
-      "date": "2026-12-16T00:39:37.657000+00:00",
+      "date": "2026-12-16T12:36:18.421000+00:00",
       "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +194,7 @@
       "game": "ROBLOX",
       "title": "Game Notifications: Scheduled Sends and New Analytics",
       "summary": "Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications, you can see your full send funnel and…",
-      "date": "2026-12-15T23:25:23.177000+00:00",
+      "date": "2026-12-16T10:43:55.487000+00:00",
       "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +204,7 @@
       "game": "ROBLOX",
       "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
       "summary": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. …",
-      "date": "2026-12-16T05:34:18.397000+00:00",
+      "date": "2026-12-16T12:24:31.935000+00:00",
       "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
