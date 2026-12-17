@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-16T18:29:34.530054+00:00",
+  "generatedAt": "2026-12-17T00:36:52.970949+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
+    "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
   ],
@@ -11,7 +12,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "game": "ML",
@@ -29,9 +30,8 @@
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+      "status": "ok",
+      "count": 1
     },
     {
       "game": "HSR",
@@ -47,8 +47,7 @@
     }
   ],
   "sourceErrors": [
-    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir",
-    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
   ],
   "items": [
     {
@@ -57,6 +56,16 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-11-30T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -153,100 +162,100 @@
     },
     {
       "game": "ROBLOX",
+      "title": "New Open Cloud APIs for Automating Your Game Workflows",
+      "summary": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supp…",
+      "date": "2026-12-17T00:36:43.349000+00:00",
+      "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Run More Than One Team Test for a Place",
+      "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
+      "date": "2026-12-17T00:25:36.285000+00:00",
+      "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
+      "date": "2026-12-17T00:29:54.407000+00:00",
+      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
+      "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
+      "date": "2026-12-17T00:30:52.499000+00:00",
+      "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Flag Editor Now Available in Studio",
+      "summary": ":musical_notes: Have yourself a merry little flag editor :triangular_flag: You can now access our newly redesigned, built-in Flag Editor plugin directly inside Roblox Studio! :tada: If you’ve ever dug into ClientAppS…",
+      "date": "2026-12-16T23:55:25.507000+00:00",
+      "url": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Server Authority: Improvements and What's Next",
+      "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
+      "date": "2026-12-17T00:34:35.874000+00:00",
+      "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Serialize Datatypes & Tables With SerializeValue",
+      "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
+      "date": "2026-12-17T00:08:01.777000+00:00",
+      "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
+      "summary": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navme…",
+      "date": "2026-12-16T22:58:30.331000+00:00",
+      "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
+      "summary": "Hi Creators, Luau asset creation APIs are now out of beta and available for Creator Store plugins, Studio MCP, and Assistant. Here’s what’s live today: Creator Store plugins can create assets. CreateAssetAsync and C…",
+      "date": "2026-12-16T19:40:21.624000+00:00",
+      "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "Release Notes for 751",
       "summary": "Hi all, Release 751 has arrived, just on time for the holidays! Enjoy, build even more cool things, and see you all in 2027! IgnisRBX",
-      "date": "2026-12-16T18:10:37.436000+00:00",
+      "date": "2026-12-16T21:42:28.702000+00:00",
       "url": "https://devforum.roblox.com/t/release-notes-for-751/5034216",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Inventory Privacy Update for Marketplaceservice Bundle Ownership Checks",
-      "summary": "Key Takeaways PlayerOwnsBundleAsync() will enforce inventory privacy for client-side cross-player checks on January 15, 2027. Move these checks to a server Script and wrap calls in pcall() to avoid HTTP 403 errors. Che…",
-      "date": "2026-12-16T18:19:21.390000+00:00",
-      "url": "https://devforum.roblox.com/t/inventory-privacy-update-for-marketplaceservice-bundle-ownership-checks/5034023",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Experiments: Break Down Results by Player Segments",
-      "summary": "Hi Creators, Experiment results tell you whether a change moved your metrics overall. But an average can hide a lot. A new shop layout might lift spending among your top payers while confusing first-time players. A ha…",
-      "date": "2026-12-16T17:56:38.185000+00:00",
-      "url": "https://devforum.roblox.com/t/experiments-break-down-results-by-player-segments/5033807",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Studio Beta] Export Large Scenes to OBJ With the Revamped Exporter",
-      "summary": "Hi Creators, We’re launching a revamped OBJ Exporter as an opt-out Studio Beta. You can now export .obj files with improved stability, progress tracking and cancellation, and various bug fixes. What’s Changed Impro…",
-      "date": "2026-12-16T17:45:41.034000+00:00",
-      "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Game Notifications: Scheduled Sends and New Analytics",
-      "summary": "Key Takeaways You can now schedule notifications for a future time with a new optional scheduleTime field, and cancel them before they’re delivered. In Creator Hub > Notifications, you can see your full send funnel and…",
-      "date": "2026-12-16T18:04:13.860000+00:00",
-      "url": "https://devforum.roblox.com/t/game-notifications-scheduled-sends-and-new-analytics/5033731",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Pre-Roll Ads: A New Way to Earn on Roblox",
-      "summary": "Key Takeaways Short pre-roll video ads, skippable after 5 seconds, begin rolling out on December 15 to a small percentage of mobile users in free-to-play games — excluding Paid Access games and Roblox Plus subscribers. …",
-      "date": "2026-12-16T18:26:47.298000+00:00",
-      "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Weekly Recap: December 7 - December 11, 2026",
-      "summary": "Key Takeaways Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls,…",
-      "date": "2026-12-14T10:56:04.642000+00:00",
-      "url": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "Sunsetting ProductId in GetProductInfoAsync()",
-      "summary": "Hi Creators, Starting January 21, 2027, MarketplaceService:GetProductInfoAsync() will no longer populate the ProductId field when called with Enum.InfoType.Asset or Enum.InfoType.GamePass. Calls that omit the InfoType …",
-      "date": "2026-12-14T23:30:22.989000+00:00",
-      "url": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "A Reminder About Third-Party Apps, Launchers, and Extensions",
-      "summary": "Key Takeaways Third-party apps like bootstrappers, launchers, and browser extensions used with Roblox are subject to our Terms of Use. Be cautious when installing external tools, as software that modifies the client, ch…",
-      "date": "2026-12-16T17:45:11.827000+00:00",
-      "url": "https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "New Visual Audio Debugging Tools in Studio",
-      "summary": "Key Takeaways New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging. Find them under Visualization Modes…",
-      "date": "2026-12-15T23:56:26.659000+00:00",
-      "url": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
