@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:38:48.306382+00:00",
+  "generatedAt": "2026-12-17T12:33:58.174704+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "game": "HSR",
@@ -69,6 +69,16 @@
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "MOONTON Games and realme deepen partnership, unveil first smartphone with official 185 FPS support for MLBB",
+      "summary": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), and realme, the world's fastest-growing smartphone brand, today announced a three-year strategic partnership to advance how players experience MLBB, both in and beyond the esports arena. The partnership, which began at the M7 World Championship (M7), has since expanded beyond esports sponsorship into product innovation. At the centre of this collaboration is the realme 17 Ultra—the first smartphone wit…",
+      "date": "2026-12-17T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/406.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
       "game": "ML",
@@ -111,16 +121,6 @@
       "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
-      "game": "ML",
-      "title": "Mobile Legends: Bang Bang crowned Esports Mobile Game of the Year at the Esports Awards 2026",
-      "summary": "Mobile Legends: Bang Bang (MLBB), the flagship title of international gaming company, MOONTON Games, has won the Esports Mobile Game of the Year at the Esports Awards 2026 in Miami, United States. The victory adds to MLBB's growing collection of international accolades, reinforcing its standing as one of the world's leading esports titles.",
-      "date": "2026-11-19T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/400.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
       "game": "PUBG",
       "title": "Pengumuman Update V4.7 - Pubgmobile",
       "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
@@ -138,6 +138,16 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Genshin Impact Versi 7.3: Pertempuran Akhir Teyvat Pecah, Tak Ada Jalan untuk Mundur - www.hoyoverse.com",
+      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
+      "date": "2026-12-16T11:07:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdGtQNnczTncwXzJYV0xuXzNmYzBSSy1RdXpGd0t3Q2Y3NUtfdjhvNzY4SHlaMHRHUGQtaXRDRzNPYlRPai1hSUgyQ1pTeEpWczFuVklR?oc=5",
+      "source": "Google News index • www.hoyoverse.com",
+      "publisherUrl": "https://www.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
     },
     {
@@ -164,7 +174,7 @@
       "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
-      "date": "2026-12-17T04:32:44.098000+00:00",
+      "date": "2026-12-17T10:02:34.940000+00:00",
       "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -174,7 +184,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supp…",
-      "date": "2026-12-17T02:37:44.586000+00:00",
+      "date": "2026-12-17T08:20:44.522000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +194,7 @@
       "game": "ROBLOX",
       "title": "Run More Than One Team Test for a Place",
       "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
-      "date": "2026-12-17T01:15:15.163000+00:00",
+      "date": "2026-12-17T09:31:47.123000+00:00",
       "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -194,7 +204,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-17T03:28:29.516000+00:00",
+      "date": "2026-12-17T12:28:50.381000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -204,7 +214,7 @@
       "game": "ROBLOX",
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
-      "date": "2026-12-17T06:26:07.134000+00:00",
+      "date": "2026-12-17T11:21:23.673000+00:00",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -214,7 +224,7 @@
       "game": "ROBLOX",
       "title": "Flag Editor Now Available in Studio",
       "summary": ":musical_notes: Have yourself a merry little flag editor :triangular_flag: You can now access our newly redesigned, built-in Flag Editor plugin directly inside Roblox Studio! :tada: If you’ve ever dug into ClientAppS…",
-      "date": "2026-12-17T05:47:11.605000+00:00",
+      "date": "2026-12-17T08:03:59.929000+00:00",
       "url": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -224,7 +234,7 @@
       "game": "ROBLOX",
       "title": "Server Authority: Improvements and What's Next",
       "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-17T06:27:41.698000+00:00",
+      "date": "2026-12-17T10:12:16.040000+00:00",
       "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -234,7 +244,7 @@
       "game": "ROBLOX",
       "title": "Serialize Datatypes & Tables With SerializeValue",
       "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-17T05:05:30.062000+00:00",
+      "date": "2026-12-17T09:21:17.515000+00:00",
       "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -244,7 +254,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
       "summary": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navme…",
-      "date": "2026-12-17T03:57:10.322000+00:00",
+      "date": "2026-12-17T12:06:55.338000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -254,7 +264,7 @@
       "game": "ROBLOX",
       "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
       "summary": "Hi Creators, Luau asset creation APIs are now out of beta and available for Creator Store plugins, Studio MCP, and Assistant. Here’s what’s live today: Creator Store plugins can create assets. CreateAssetAsync and C…",
-      "date": "2026-12-16T19:40:21.624000+00:00",
+      "date": "2026-12-17T09:10:40.860000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
