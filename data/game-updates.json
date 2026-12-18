@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:35:24.691958+00:00",
+  "generatedAt": "2026-12-18T18:31:00.838543+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "game": "HSR",
@@ -149,16 +149,6 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
-      "game": "GENSHIN",
-      "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-04T15:23:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
       "game": "HSR",
       "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
       "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
@@ -182,7 +172,7 @@
       "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
-      "date": "2026-12-17T23:09:01.075000+00:00",
+      "date": "2026-12-18T15:00:26.422000+00:00",
       "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -252,7 +242,7 @@
       "game": "ROBLOX",
       "title": "Serialize Datatypes & Tables With SerializeValue",
       "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-17T23:27:10.062000+00:00",
+      "date": "2026-12-18T16:08:58.707000+00:00",
       "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -262,7 +252,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
       "summary": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navme…",
-      "date": "2026-12-18T02:55:30.924000+00:00",
+      "date": "2026-12-18T12:44:38.322000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -272,7 +262,7 @@
       "game": "ROBLOX",
       "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
       "summary": "Hi Creators, Luau asset creation APIs are now out of beta and available for Creator Store plugins, Studio MCP, and Assistant. Here’s what’s live today: Creator Store plugins can create assets. CreateAssetAsync and C…",
-      "date": "2026-12-17T20:29:58.638000+00:00",
+      "date": "2026-12-18T18:22:49.896000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
