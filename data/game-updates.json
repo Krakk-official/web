@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-18T06:35:48.270112+00:00",
+  "generatedAt": "2026-12-18T12:35:24.691958+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
+    "PUBG Mobile",
     "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
@@ -23,15 +24,14 @@
     {
       "game": "PUBG",
       "name": "PUBG Mobile",
-      "status": "error",
-      "count": 0,
-      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+      "status": "ok",
+      "count": 1
     },
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "game": "HSR",
@@ -46,9 +46,7 @@
       "count": 10
     }
   ],
-  "sourceErrors": [
-    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
-  ],
+  "sourceErrors": [],
   "items": [
     {
       "game": "FF",
@@ -122,12 +120,12 @@
     },
     {
       "game": "PUBG",
-      "title": "Pengumuman Update V4.7 - Pubgmobile",
+      "title": "PUBG MOBILE Light Official Website - Pubgmobile",
       "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
-      "date": "2026-11-10T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlF5amdhSXFYQ0k5Q0czXzEtT3ZLNHc3amVSSVRlNUFjOFZ0R2xtRmk3cW5mTGlySU4wYkJlcVFRQ3VPd1V1dWlvNXFnbUxIYTFEY0NlaWx4MlJWc1FDamtXRVU2aXJSMm13eVdvMlN0M1NuWno2aGtOUDRKLXU1emF6MTBGWlRxZEF4ZDBGTnY0OFBsZTFEQ2t2eVhhNWIyT3FNSVZSdy1Day04Qk9tbFN1YVdDVnB6TFE?oc=5",
+      "date": "2026-11-27T10:42:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMR1dNRjNPOV9hM3l0U2pLRFRPSWhBbG5UWWNSSzRKWlZoS1pYVXdrcUt3bHBrYjFoc3NkSkJKN0JaOVA0M2RnSUY5Y2JWOFRsV1puMw?oc=5",
       "source": "Google News index • Pubgmobile",
-      "publisherUrl": "https://www.pubgmobile.com",
+      "publisherUrl": "https://flash.pubgmobile.com",
       "label": "BERITA RESMI TERINDEKS"
     },
     {
@@ -136,6 +134,26 @@
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-14T14:13:24+00:00",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\" - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-04T15:23:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbWJ0UGxaVUFrZGkxOFVWRm9fZlpRUHFMLTRlUG5INHdCVUk4bG5taFRPMUhDY29aUVktV2VoRFdiMFVpU2ZqSm1VWjdPVXNoT0VrZ0dVaG1tZWVDMDdOQQ?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-04T15:23:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -174,7 +192,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supp…",
-      "date": "2026-12-18T00:36:27.153000+00:00",
+      "date": "2026-12-18T11:11:59.490000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -204,7 +222,7 @@
       "game": "ROBLOX",
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
-      "date": "2026-12-18T06:21:44.262000+00:00",
+      "date": "2026-12-18T09:20:17.486000+00:00",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
