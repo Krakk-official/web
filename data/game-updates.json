@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-17T18:28:43.508213+00:00",
+  "generatedAt": "2026-12-18T00:36:57.585292+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
-    "Genshin Impact",
     "Honkai Star Rail",
     "Roblox"
   ],
@@ -30,8 +29,9 @@
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "ok",
-      "count": 2
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "HSR",
@@ -47,7 +47,8 @@
     }
   ],
   "sourceErrors": [
-    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir",
+    "Genshin Impact: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
   ],
   "items": [
     {
@@ -174,7 +175,7 @@
       "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
-      "date": "2026-12-17T15:13:34.564000+00:00",
+      "date": "2026-12-17T23:09:01.075000+00:00",
       "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -184,7 +185,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supp…",
-      "date": "2026-12-17T17:47:30.782000+00:00",
+      "date": "2026-12-18T00:36:27.153000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -204,7 +205,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-17T12:28:50.381000+00:00",
+      "date": "2026-12-17T21:34:36.399000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -214,7 +215,7 @@
       "game": "ROBLOX",
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
-      "date": "2026-12-17T18:26:33.408000+00:00",
+      "date": "2026-12-17T23:11:42.413000+00:00",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -224,7 +225,7 @@
       "game": "ROBLOX",
       "title": "Flag Editor Now Available in Studio",
       "summary": ":musical_notes: Have yourself a merry little flag editor :triangular_flag: You can now access our newly redesigned, built-in Flag Editor plugin directly inside Roblox Studio! :tada: If you’ve ever dug into ClientAppS…",
-      "date": "2026-12-17T17:57:42.867000+00:00",
+      "date": "2026-12-18T00:05:07.014000+00:00",
       "url": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -234,7 +235,7 @@
       "game": "ROBLOX",
       "title": "Server Authority: Improvements and What's Next",
       "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-17T10:12:16.040000+00:00",
+      "date": "2026-12-17T19:59:03.836000+00:00",
       "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -244,7 +245,7 @@
       "game": "ROBLOX",
       "title": "Serialize Datatypes & Tables With SerializeValue",
       "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-17T17:06:57.660000+00:00",
+      "date": "2026-12-17T23:27:10.062000+00:00",
       "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -254,7 +255,7 @@
       "game": "ROBLOX",
       "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
       "summary": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navme…",
-      "date": "2026-12-17T17:08:46.502000+00:00",
+      "date": "2026-12-18T00:02:16.150000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -264,7 +265,7 @@
       "game": "ROBLOX",
       "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
       "summary": "Hi Creators, Luau asset creation APIs are now out of beta and available for Creator Store plugins, Studio MCP, and Assistant. Here’s what’s live today: Creator Store plugins can create assets. CreateAssetAsync and C…",
-      "date": "2026-12-17T09:10:40.860000+00:00",
+      "date": "2026-12-17T20:29:58.638000+00:00",
       "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
