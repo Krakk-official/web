@@ -1,7 +1,7 @@
-const CACHE_NAME="al345-shell-v5";
+const CACHE_NAME="al345-shell-v6";
 const SHELL=[
   "./",
-  "./index.html",
+  "./index.html",\n  "./panduan.html",
   "./manifest.webmanifest",
   "./icon.svg",
   "./about.html",
