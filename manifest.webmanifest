@@ -1,14 +1,14 @@
 {
   "name": "AL345 Gaming Tools",
   "short_name": "AL345",
-  "description": "Hub gaming independen untuk kode redeem, update game, tren Roblox, dan tools.",
+  "description": "AL345 Gaming Hub: kode redeem, update game, panduan, tools interaktif, dan komunitas mabar.",
   "lang": "id-ID",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#080b14",
-  "theme_color": "#080b14",
+  "background_color": "#070b13",
+  "theme_color": "#070b13",
   "icons": [
     {
       "src": "icon.svg",
