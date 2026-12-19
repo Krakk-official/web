@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:31:00.838543+00:00",
+  "generatedAt": "2026-12-19T00:33:38.740578+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "game": "HSR",
@@ -149,6 +149,16 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
+      "game": "GENSHIN",
+      "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-04T15:23:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
       "game": "HSR",
       "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
       "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
@@ -170,6 +180,26 @@
     },
     {
       "game": "ROBLOX",
+      "title": "Weekly Recap: December 14 – 18, 2026",
+      "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
+      "date": "2026-12-19T00:28:32.301000+00:00",
+      "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "[Early Access Program] Headless Roblox Studio MCP",
+      "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
+      "date": "2026-12-19T00:24:01.085000+00:00",
+      "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
       "date": "2026-12-18T15:00:26.422000+00:00",
@@ -181,8 +211,8 @@
     {
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
-      "summary": "Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to provide you an officially supp…",
-      "date": "2026-12-18T11:11:59.490000+00:00",
+      "summary": "[Update] December 18, 2026 Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to p…",
+      "date": "2026-12-18T23:05:06.052000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -212,7 +242,7 @@
       "game": "ROBLOX",
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
-      "date": "2026-12-18T09:20:17.486000+00:00",
+      "date": "2026-12-18T22:52:00.992000+00:00",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -232,7 +262,7 @@
       "game": "ROBLOX",
       "title": "Server Authority: Improvements and What's Next",
       "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-17T19:59:03.836000+00:00",
+      "date": "2026-12-18T23:31:35.089000+00:00",
       "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -242,28 +272,8 @@
       "game": "ROBLOX",
       "title": "Serialize Datatypes & Tables With SerializeValue",
       "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-18T16:08:58.707000+00:00",
+      "date": "2026-12-18T19:55:14.790000+00:00",
       "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
-      "summary": "Hi Creators, Today we’re opening up Early Access for Improved Navigation, rebuilt from the ground up to fix long-standing pathfinding quality and performance issues reported by the community. It supports multiple navme…",
-      "date": "2026-12-18T12:44:38.322000+00:00",
-      "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
-      "summary": "Hi Creators, Luau asset creation APIs are now out of beta and available for Creator Store plugins, Studio MCP, and Assistant. Here’s what’s live today: Creator Store plugins can create assets. CreateAssetAsync and C…",
-      "date": "2026-12-18T18:22:49.896000+00:00",
-      "url": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
