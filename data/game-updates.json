@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:33:38.740578+00:00",
+  "generatedAt": "2026-12-19T06:30:46.637232+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "game": "HSR",
@@ -159,6 +159,16 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
+      "game": "GENSHIN",
+      "title": "Discord Quest untuk Genshin Impact Versi 7.3 - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-17T10:22:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZFY4bzJaZk1mVVZnTWlTWjlDcXhmLVlCT3JQaFhxM3p2eHBFTHVCS1BtVVRsc1JnbDkzbUtPSl84MFAyX0pHVHdic0l5ckthRWNXMlltNTAwYVVaQTc5VQ?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
       "game": "HSR",
       "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
       "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
@@ -182,7 +192,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-19T00:28:32.301000+00:00",
+      "date": "2026-12-19T05:23:23.377000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -192,7 +202,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-19T00:24:01.085000+00:00",
+      "date": "2026-12-19T06:25:29.542000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
