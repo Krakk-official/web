@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:30:46.637232+00:00",
+  "generatedAt": "2026-12-19T12:29:49.778292+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "game": "HSR",
@@ -140,6 +140,16 @@
     },
     {
       "game": "GENSHIN",
+      "title": "Genshin Impact Versi 7.3: Pertempuran Akhir Teyvat Pecah, Tak Ada Jalan untuk Mundur - www.hoyoverse.com",
+      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
+      "date": "2026-12-16T11:07:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdGtQNnczTncwXzJYV0xuXzNmYzBSSy1RdXpGd0t3Q2Y3NUtfdjhvNzY4SHlaMHRHUGQtaXRDRzNPYlRPai1hSUgyQ1pTeEpWczFuVklR?oc=5",
+      "source": "Google News index • www.hoyoverse.com",
+      "publisherUrl": "https://www.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
       "title": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\" - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-04T15:23:33+00:00",
@@ -192,7 +202,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-19T05:23:23.377000+00:00",
+      "date": "2026-12-19T07:12:34.716000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -202,7 +212,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-19T06:25:29.542000+00:00",
+      "date": "2026-12-19T08:39:40.673000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -212,7 +222,7 @@
       "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
-      "date": "2026-12-18T15:00:26.422000+00:00",
+      "date": "2026-12-19T08:07:28.315000+00:00",
       "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -222,7 +232,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "[Update] December 18, 2026 Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to p…",
-      "date": "2026-12-18T23:05:06.052000+00:00",
+      "date": "2026-12-19T08:59:53.403000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -232,7 +242,7 @@
       "game": "ROBLOX",
       "title": "Run More Than One Team Test for a Place",
       "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
-      "date": "2026-12-18T02:51:36.938000+00:00",
+      "date": "2026-12-19T09:22:55.309000+00:00",
       "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -252,7 +262,7 @@
       "game": "ROBLOX",
       "title": "Studio Updates: Better Studio Performance and New MCP Capabilities",
       "summary": "Key Takeaways Studio now uses up to 18% less memory at startup, and MCP agents can edit during playtests, request permissions, build and test plugins in one session, and open and save places. Agent playtests now run at …",
-      "date": "2026-12-18T22:52:00.992000+00:00",
+      "date": "2026-12-19T09:49:06.066000+00:00",
       "url": "https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
