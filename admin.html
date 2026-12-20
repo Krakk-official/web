@@ -10,7 +10,7 @@
 <title>ADMIN AL345 — Login</title>
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(ellipse at 10% 0%,rgba(91,70,190,.22),transparent 34%),#080b14;color:#f4f7ff;font-family:Inter,system-ui,Arial,sans-serif;display:grid;place-items:center}.panel{width:min(100%,430px);background:linear-gradient(155deg,#162134,#0d1523);border:1px solid rgba(148,163,184,.2);border-radius:22px;padding:26px;box-shadow:0 20px 70px #0007}.mark{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#c7ff4a,#58e6ff);color:#10170b;font-weight:1000;font-size:19px}.eyebrow{margin:20px 0 8px;color:#c7ff4a;font-size:11px;letter-spacing:2px;font-weight:900}h1{font-size:27px;margin:0 0 8px}p{color:#aab8cb;font-size:13px;line-height:1.7}label{display:block;margin:15px 0 6px;font-size:12px;font-weight:800;color:#dce6f4}input{width:100%;padding:14px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321;color:#fff;font:inherit}button{width:100%;padding:14px;border:0;border-radius:12px;background:#c7ff4a;color:#10170b;font-weight:950;margin-top:17px;cursor:pointer}button:disabled{opacity:.6;cursor:wait}.status{min-height:22px;margin-top:14px;font-size:12px;color:#ffc46c;line-height:1.6}.hidden{display:none!important}.back{display:inline-block;margin-top:18px;color:#58e6ff;font-size:12px;text-decoration:none}.user{padding:14px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321;overflow-wrap:anywhere}.secondary{background:#18283b;color:#dce6f4;border:1px solid #31465f}
-</style>
+.admin-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:18px 0}.admin-stat{padding:13px 10px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321}.admin-stat strong{display:block;font-size:22px;color:#c7ff4a}.admin-stat span{display:block;margin-top:4px;color:#9aabc1;font-size:9px;font-weight:850;letter-spacing:.7px}.admin-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}.admin-actions a{padding:10px 12px;border:1px solid #31465f;border-radius:10px;color:#58e6ff;text-decoration:none;font-size:10px;font-weight:900}.admin-list{display:grid;gap:8px;margin:12px 0}.admin-post{padding:12px;border:1px solid #2a3b51;border-radius:12px;background:#0a1321}.admin-post b{display:block;color:#f4f7ff}.admin-post p{margin:4px 0 0;font-size:11px}.admin-list .empty{padding:13px;border:1px dashed #31465f;border-radius:12px;color:#aab8cb;font-size:12px}@media(max-width:520px){.admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-stat:first-child{grid-column:1/-1}}</style>
 </head>
 <body>
 <main class="panel">
@@ -27,9 +27,21 @@
 <div id="loginStatus" class="status" role="status" aria-live="polite"></div>
 </section>
 <section id="adminView" class="hidden">
-<h1>Admin terverifikasi</h1>
-<p>Sesi login aktif dan akun ini terdaftar sebagai admin AL345.</p>
+<h1>Dashboard AL345</h1>
+<p>Sesi login aktif. Data berikut hanya dapat dilihat oleh akun yang terdaftar sebagai admin.</p>
 <div class="user" id="adminEmail"></div>
+<div class="admin-stats">
+ <div class="admin-stat"><strong id="adminToday">—</strong><span>KUNJUNGAN HARI INI</span></div>
+ <div class="admin-stat"><strong id="adminTotal">—</strong><span>TOTAL KUNJUNGAN</span></div>
+ <div class="admin-stat"><strong id="adminMabarCount">—</strong><span>POSTING MABAR AKTIF</span></div>
+</div>
+<div class="admin-actions">
+ <a href="https://github.com/Krakk-official/web/actions/workflows/auto-update.yml" target="_blank" rel="noopener noreferrer">BUKA STATUS AUTO UPDATE ↗</a>
+ <a href="https://github.com/Krakk-official/web" target="_blank" rel="noopener noreferrer">BUKA REPOSITORY ↗</a>
+</div>
+<h2>Posting Mabar aktif</h2>
+<div id="adminMabarList" class="admin-list" aria-live="polite">Memuat posting…</div>
+<button id="refreshAdminBtn" class="secondary" type="button">MUAT ULANG DATA</button>
 <button id="logoutBtn" class="secondary" type="button">KELUAR</button>
 <div id="adminStatus" class="status" role="status" aria-live="polite"></div>
 </section>
@@ -56,6 +68,7 @@
    if(error)throw error;
    if(isAdmin!==true){await client.auth.signOut();showLogin("Akun ini belum diberi izin ADMIN AL345.");return;}
    showAdmin(user.email);
+   await loadAdminDashboard();
   }catch(error){showLogin("Verifikasi admin gagal: "+(error.message||"periksa koneksi Supabase."));}
   finally{checking=false;}
  }
@@ -71,6 +84,33 @@
   finally{loginBtn.disabled=false;loginBtn.textContent="MASUK KE ADMIN";}
  });
  document.getElementById("password").addEventListener("keydown",e=>{if(e.key==="Enter")loginBtn.click();});
+ async function loadAdminDashboard(){
+  adminStatus.textContent="Memuat statistik dan papan Mabar…";
+  const list=document.getElementById("adminMabarList");
+  try{
+   const {data:statsData,error:statsError}=await client.rpc("al345_visitor_stats");
+   if(statsError)throw statsError;
+   const stats=Array.isArray(statsData)?statsData[0]:statsData;
+   if(!stats)throw new Error("Statistik belum tersedia.");
+   document.getElementById("adminToday").textContent=Number(stats.today_visitors||0).toLocaleString("id-ID");
+   document.getElementById("adminTotal").textContent=Number(stats.total_visitors||0).toLocaleString("id-ID");
+   const {data:posts,error:postsError}=await client.from("mabar_posts").select("game,nickname,squad_id,rank,play_at,created_at,expires_at").gt("expires_at",new Date().toISOString()).order("created_at",{ascending:false}).limit(20);
+   if(postsError)throw postsError;
+   const active=Array.isArray(posts)?posts:[];
+   document.getElementById("adminMabarCount").textContent=active.length.toLocaleString("id-ID");
+   list.textContent="";
+   if(!active.length){const empty=document.createElement("div");empty.className="empty";empty.textContent="Belum ada posting Mabar aktif.";list.appendChild(empty);}
+   active.forEach(post=>{
+    const card=document.createElement("article");card.className="admin-post";
+    const title=document.createElement("b");title.textContent=post.nickname+" • "+post.game;card.appendChild(title);
+    const detail=document.createElement("p");detail.textContent="ID "+post.squad_id+" • "+(post.rank||"Rank belum diisi");card.appendChild(detail);
+    const time=document.createElement("p");time.textContent="Jadwal: "+(post.play_at?new Date(post.play_at).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB":"belum ditentukan");card.appendChild(time);
+    list.appendChild(card);
+   });
+   adminStatus.textContent="Dashboard berhasil diperbarui. Data Mabar hanya menampilkan posting yang belum kedaluwarsa.";
+  }catch(error){list.textContent="Gagal memuat dashboard: "+(error.message||"periksa koneksi database.");adminStatus.textContent="Sebagian data admin belum dapat dimuat.";}
+ }
+ document.getElementById("refreshAdminBtn").addEventListener("click",loadAdminDashboard);
  document.getElementById("logoutBtn").addEventListener("click",async()=>{
   const {error}=await client.auth.signOut();
   if(error){adminStatus.textContent="Gagal keluar: "+error.message;return;}
