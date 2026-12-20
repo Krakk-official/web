@@ -13,6 +13,7 @@ on:
       - "tests/test_site_script.py"
       - "tests/test_public_data.py"
       - "index.html"
+      - "admin.html"
       - "gaming.html"
       - "visitor.js"
       - "panduan.html"
