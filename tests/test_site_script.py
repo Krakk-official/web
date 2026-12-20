@@ -99,6 +99,9 @@ class SiteScriptTests(unittest.TestCase):
             self.assertIn('id="tool-' + tool + '"', html)
         self.assertIn('params.get("tool")', html)
         self.assertIn("copyToolText", html)
+        self.assertIn('id="eventFeed"', html)
+        self.assertIn("async function loadEventFeed()", html)
+        self.assertIn('data/game-updates.json?ts=', html)
 
     def test_public_policy_pages_and_crawler_files_exist(self):
         for name in ("about.html", "privacy.html", "disclaimer.html", "robots.txt", "sitemap.xml"):
