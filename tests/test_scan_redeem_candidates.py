@@ -75,8 +75,8 @@ class RedeemCandidateScannerTests(unittest.TestCase):
 
     def test_scan_processes_multiple_sources_and_keeps_shared_evidence(self):
         sources = [
-            {"game": "ML", "name": "Source A", "url": "https://a.example/codes", "pattern": r"\\b[A-Z0-9]{8}\\b"},
-            {"game": "ML", "name": "Source B", "url": "https://b.example/codes", "pattern": r"\\b[A-Z0-9]{8}\\b"},
+            {"game": "ML", "name": "Source A", "url": "https://a.example/codes", "pattern": r"\b[A-Z0-9]{8}\b"},
+            {"game": "ML", "name": "Source B", "url": "https://b.example/codes", "pattern": r"\b[A-Z0-9]{8}\b"},
         ]
         html = "<h2>Working codes</h2><li>ABCD1234</li>"
         reports, status, errors = scanner.scan(
