@@ -117,6 +117,16 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("async function loadEventFeed()", html)
         self.assertIn('data/game-updates.json?ts=', html)
 
+    def test_admin_dashboard_is_protected_and_read_only(self):
+        html = (ROOT / "admin.html").read_text(encoding="utf-8")
+        self.assertIn('name="robots" content="noindex,nofollow"', html)
+        self.assertIn('client.rpc("is_alb345_admin")', html)
+        self.assertIn('client.rpc("al345_visitor_stats")', html)
+        self.assertIn('client.from("mabar_posts")', html)
+        self.assertIn('id="adminToday"', html)
+        self.assertIn('id="adminTotal"', html)
+        self.assertIn('id="adminMabarList"', html)
+
     def test_public_policy_pages_and_crawler_files_exist(self):
         for name in ("about.html", "privacy.html", "disclaimer.html", "robots.txt", "sitemap.xml"):
             self.assertTrue((ROOT / name).is_file(), f"{name} must exist")
