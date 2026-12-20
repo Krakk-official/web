@@ -39,7 +39,7 @@
 
 <section id="game" class="panel"><h2>Game ringan dan hiburan gamer</h2><p>Untuk mencari game yang cocok di HP kelas menengah, periksa ukuran unduhan, kebutuhan RAM, dukungan offline, iklan, pembelian dalam aplikasi, dan kompatibilitas OS. Label “offline” sebaiknya diverifikasi karena beberapa game tetap membutuhkan internet untuk login atau sinkronisasi.</p><h3>Ide konten yang akan dikembangkan</h3><ul><li>Daftar game offline berdasarkan genre dan ukuran file.</li><li>Prompt AI untuk membuat avatar dan foto profil gaming orisinal.</li><li>Kalender kolaborasi game dengan anime, film, dan kreator.</li><li>Panduan keamanan akun dan pengaturan privasi gamer.</li></ul></section>
 
-<section id="event" class="panel"><h2>Rangkuman event dan jadwal update</h2><p>Event, banner, season, dan patch akan dirangkum dalam satu halaman bulanan agar pengunjung mudah memeriksa agenda tanpa harus membuka banyak artikel pendek.</p><p class="notice">Jadwal hanya akan dipublikasikan jika ada pengumuman resmi atau sumber tepercaya. Tanggal yang belum diumumkan tidak akan ditebak.</p><p><a href="./">Lihat kode redeem dan feed update AL345 →</a></p></section>
+<section id="event" class="panel"><h2>Rangkuman event dan jadwal update</h2><p>Event, banner, season, dan patch akan dirangkum dalam satu halaman bulanan agar pengunjung mudah memeriksa agenda tanpa harus membuka banyak artikel pendek.</p><p class="notice">Agenda bertanggal hanya ditampilkan jika ada pengumuman resmi atau sumber tepercaya. Daftar di bawah mengambil pembaruan terbaru dari feed AL345; berita tidak otomatis berarti sebuah event sedang berlangsung.</p><div id="eventFeed" class="grid" aria-live="polite"><p class="muted">Memuat pembaruan game terbaru…</p></div><p><a href="gaming.html?tab=update">Buka seluruh feed Update Game AL345 →</a></p></section>
 <footer class="footer">© 2026 AL345 Gaming Tools • Panduan independen, bukan situs resmi pengembang game.<br><a href="./">Beranda</a> · <a href="privacy.html">Privasi</a> · <a href="disclaimer.html">Disclaimer</a></footer>
 </main>
 <script>
@@ -82,7 +82,35 @@ function renderTier(){
  const source=document.createElement("p");source.style.marginTop="8px";source.innerHTML='<a href="https://mlbbhub.com/id/tier-list" target="_blank" rel="noopener noreferrer">Data tier MLBB terbaru</a> · <a href="https://esports.gg/guides/mobile-legends-bang-bang/mobile-legends-hero-tier-list/" target="_blank" rel="noopener noreferrer">Referensi tier tambahan</a>';o.appendChild(source);
 }
 function makePrompt(){const style=document.getElementById("avatarStyle").value,subject=document.getElementById("avatarSubject").value.trim()||"original gamer character",color=document.getElementById("avatarColor").value.trim()||"electric blue and purple",type=document.getElementById("avatarType").value,o=document.getElementById("promptResult");const en="Create a high-quality "+type.toLowerCase()+" in "+style+" style. Main subject: "+subject+". Dominant colors: "+color+". Original design, strong silhouette, polished esports aesthetic, dramatic lighting, crisp details, balanced composition, clean background, no watermark, no copyrighted logos, no extra text unless requested. Make it recognizable at small profile-picture size.";const id="Buat "+type.toLowerCase()+" berkualitas tinggi dengan gaya "+style+". Subjek utama: "+subject+". Warna dominan: "+color+". Desain orisinal, siluet kuat, estetika esports profesional, pencahayaan dramatis, detail tajam, komposisi seimbang, latar bersih, tanpa watermark, tanpa logo berhak cipta, dan tanpa teks tambahan kecuali diminta. Pastikan tetap jelas saat tampil sebagai foto profil kecil.";const bios=["🎮 "+subject+" | Main cerdas, push tanpa drama.","⚡ "+subject+" • Fokus objektif. Konsisten. Level up.","🏆 "+subject+" | One team. One dream. No excuses.","🔥 "+subject+" — Play hard, stay humble."];o.textContent="";[[ "PROMPT ENGLISH",en ],["PROMPT INDONESIA",id],["IDE BIO GAMER",bios.join("\n")]].forEach(([title,value])=>{const block=document.createElement("div");block.style.cssText="padding:10px 0;border-bottom:1px solid rgba(148,163,184,.15)";const heading=document.createElement("b");heading.textContent=title;const text=document.createElement("p");text.textContent=value;text.style.cssText="white-space:pre-wrap;overflow-wrap:anywhere";const b=document.createElement("button");b.type="button";b.textContent="COPY "+title;b.onclick=()=>copyToolText(value,b);block.append(heading,text,b);o.appendChild(block);});}
+async function loadEventFeed(){
+ const box=document.getElementById("eventFeed");
+ if(!box)return;
+ try{
+  const response=await fetch("data/game-updates.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const payload=await response.json();
+  const items=(Array.isArray(payload.items)?payload.items:[])
+   .filter(item=>item&&item.title&&item.url&&Number.isFinite(Date.parse(item.date)))
+   .sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)).slice(0,18);
+  box.textContent="";
+  const updated=document.createElement("p");
+  updated.className="updated";
+  updated.style.gridColumn="1/-1";
+  updated.textContent="Feed diperbarui: "+(payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"})+" WIB":"waktu tidak tersedia");
+  box.appendChild(updated);
+  if(!items.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Belum ada pembaruan yang dapat ditampilkan.";box.appendChild(empty);return;}
+  items.forEach(item=>{
+   const card=document.createElement("article");card.className="tool";
+   const title=document.createElement("h3");title.textContent=item.title;card.appendChild(title);
+   const summary=document.createElement("p");summary.textContent=item.summary||"Buka sumber untuk membaca informasi lengkap.";card.appendChild(summary);
+   const meta=document.createElement("p");meta.className="updated";meta.textContent=(item.date?new Date(item.date).toLocaleString("id-ID",{dateStyle:"medium",timeZone:"Asia/Jakarta"})+" WIB • ":"")+(item.source||item.game||"Sumber publik");card.appendChild(meta);
+   const link=document.createElement("a");link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Baca pengumuman ↗";card.appendChild(link);
+   box.appendChild(card);
+  });
+ }catch(error){box.textContent="Feed agenda belum dapat dimuat ("+error.message+"). Coba buka halaman Update Game AL345.";}
+}
 document.addEventListener("DOMContentLoaded",renderTier);
+if(new URLSearchParams(location.search).get("section")==="event")loadEventFeed();
 </script>
 <script>
 (function(){
