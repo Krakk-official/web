@@ -42,7 +42,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertNotIn('id="adminLogin"', html)
         self.assertNotIn('id="adminPanel"', html)
         self.assertNotIn('onclick="openAdmin()"', html)
-        self.assertIn("Bukan situs resmi Garena", html)
+        self.assertIn("Platform independen", html)
 
     def test_modern_responsive_homepage_is_present(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -90,6 +90,15 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("LAPORKAN KODE INI VIA GITHUB", html)
         self.assertIn("Jangan pernah kirim password atau OTP", html)
         self.assertIn("encodeURIComponent", html)
+
+    def test_guide_tools_and_direct_routes_are_connected(self):
+        html = (ROOT / "panduan.html").read_text(encoding="utf-8")
+        for function in ("makeNick", "calcWin", "calcPity", "convertSens", "renderTier", "makePrompt"):
+            self.assertIn("function " + function + "(", html)
+        for tool in ("nickname", "winrate", "pity", "sensitivity", "tierlist", "avatar"):
+            self.assertIn('id="tool-' + tool + '"', html)
+        self.assertIn('params.get("tool")', html)
+        self.assertIn("copyToolText", html)
 
     def test_public_policy_pages_and_crawler_files_exist(self):
         for name in ("about.html", "privacy.html", "disclaimer.html", "robots.txt", "sitemap.xml"):
