@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:24:47.834457+00:00",
+  "generatedAt": "2026-12-20T06:11:49.996843+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -212,7 +212,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-20T00:00:40.286000+00:00",
+      "date": "2026-12-20T03:24:48.775000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -232,7 +232,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "[Update] December 18, 2026 Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to p…",
-      "date": "2026-12-19T08:59:53.403000+00:00",
+      "date": "2026-12-20T05:43:35.304000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
