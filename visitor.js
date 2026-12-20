@@ -7,10 +7,11 @@
  const total=document.getElementById("visitorTotal");
  async function record(){
   try{
-   let token=localStorage.getItem(TOKEN_KEY)||"";
+   let token="";
+   try{token=localStorage.getItem(TOKEN_KEY)||"";}catch(storageReadError){}
    if(!token){
     token=crypto.randomUUID?crypto.randomUUID():"a3-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2);
-    localStorage.setItem(TOKEN_KEY,token);
+    try{localStorage.setItem(TOKEN_KEY,token);}catch(storageWriteError){}
    }
    const digest=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(token));
    const hash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,"0")).join("");
