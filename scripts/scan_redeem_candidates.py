@@ -194,40 +194,70 @@ def extract_section_codes(html, pattern):
     return active, expired
 
 def scan(sources=None, fetcher=fetch_page, now=None):
+    """Scan public sources concurrently while preserving deterministic result order."""
+    from concurrent.futures import ThreadPoolExecutor
+
     sources = sources or SOURCES
     now = now or datetime.now(timezone.utc)
-    reports = {}
-    status = []
-    errors = []
-    for source in sources:
+
+    def inspect(source):
         key = (source["game"], source.get("experience", ""))
         try:
             html = fetcher(source["url"])
             page_date = extract_page_date(html, now)
             if source.get("requireFreshness"):
                 if not page_date:
-                    status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "stale_or_unknown", "message": "tanggal pembaruan halaman tidak ditemukan"})
-                    continue
+                    return key, source, set(), set(), {
+                        "game": source["game"], "experience": source.get("experience", ""),
+                        "source": source["name"], "status": "stale_or_unknown",
+                        "message": "tanggal pembaruan halaman tidak ditemukan"
+                    }, None
                 age_days = (now - page_date).total_seconds() / 86400
                 if age_days > 14:
-                    status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "stale", "lastUpdated": page_date.date().isoformat()})
-                    continue
+                    return key, source, set(), set(), {
+                        "game": source["game"], "experience": source.get("experience", ""),
+                        "source": source["name"], "status": "stale",
+                        "lastUpdated": page_date.date().isoformat()
+                    }, None
             active, expired = extract_section_codes(html, source["pattern"])
-            bucket = reports.setdefault(key, {})
-            for code in active:
-                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
-                entry["minSources"] = min(entry.get("minSources", 2), source.get("minSources", 2))
-                entry["active"].add(source["name"])
-                entry["sourceUrls"].append(source["url"])
-            for code in expired:
-                entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
-                entry["expired"].add(source["name"])
-                entry["sourceUrls"].append(source["url"])
-            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "ok", "lastUpdated": page_date.date().isoformat() if page_date else "tidak diketahui", "activeCandidates": len(active), "expiredCandidates": len(expired)})
+            status_item = {
+                "game": source["game"], "experience": source.get("experience", ""),
+                "source": source["name"], "status": "ok",
+                "lastUpdated": page_date.date().isoformat() if page_date else "tidak diketahui",
+                "activeCandidates": len(active), "expiredCandidates": len(expired)
+            }
+            return key, source, active, expired, status_item, None
         except Exception as exc:
             message = source["name"] + ": " + type(exc).__name__ + ": " + str(exc)
-            errors.append(message)
-            status.append({"game": source["game"], "experience": source.get("experience", ""), "source": source["name"], "status": "error", "message": str(exc)})
+            status_item = {
+                "game": source["game"], "experience": source.get("experience", ""),
+                "source": source["name"], "status": "error", "message": str(exc)
+            }
+            return key, source, set(), set(), status_item, message
+
+    reports = {}
+    status = []
+    errors = []
+    with ThreadPoolExecutor(max_workers=min(6, max(1, len(sources)))) as executor:
+        results = list(executor.map(inspect, sources))
+
+    for key, source, active, expired, status_item, error in results:
+        status.append(status_item)
+        if error:
+            errors.append(error)
+            continue
+        if status_item["status"] != "ok":
+            continue
+        bucket = reports.setdefault(key, {})
+        for code in active:
+            entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
+            entry["minSources"] = min(entry.get("minSources", 2), source.get("minSources", 2))
+            entry["active"].add(source["name"])
+            entry["sourceUrls"].append(source["url"])
+        for code in expired:
+            entry = bucket.setdefault(code, {"active": set(), "expired": set(), "sourceUrls": [], "minSources": 2})
+            entry["expired"].add(source["name"])
+            entry["sourceUrls"].append(source["url"])
     return reports, status, errors
 
 def apply_reports(payload, reports, now=None):
