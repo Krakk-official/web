@@ -14,6 +14,7 @@ on:
       - "tests/test_public_data.py"
       - "index.html"
       - "gaming.html"
+      - "visitor.js"
       - "panduan.html"
       - "theme.css"
       - "about.html"
