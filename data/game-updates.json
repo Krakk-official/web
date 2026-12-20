@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:31:36.873250+00:00",
+  "generatedAt": "2026-12-20T18:37:48.768490+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -192,7 +192,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-20T11:33:22.407000+00:00",
+      "date": "2026-12-20T18:05:38.644000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -222,7 +222,7 @@
       "game": "ROBLOX",
       "title": "Run More Than One Team Test for a Place",
       "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
-      "date": "2026-12-19T09:22:55.309000+00:00",
+      "date": "2026-12-20T13:38:52.972000+00:00",
       "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
