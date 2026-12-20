@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:33:29.576086+00:00",
+  "generatedAt": "2026-12-20T11:09:44.010154+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -13,7 +13,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "ML",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "game": "HSR",
@@ -48,16 +48,6 @@
   ],
   "sourceErrors": [],
   "items": [
-    {
-      "game": "FF",
-      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-11-30T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
     {
       "game": "FF",
       "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
@@ -140,16 +130,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Genshin Impact Versi 7.3: Pertempuran Akhir Teyvat Pecah, Tak Ada Jalan untuk Mundur - www.hoyoverse.com",
-      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
-      "date": "2026-12-16T11:07:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DdGtQNnczTncwXzJYV0xuXzNmYzBSSy1RdXpGd0t3Q2Y3NUtfdjhvNzY4SHlaMHRHUGQtaXRDRzNPYlRPai1hSUgyQ1pTeEpWczFuVklR?oc=5",
-      "source": "Google News index • www.hoyoverse.com",
-      "publisherUrl": "https://www.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\" - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-04T15:23:33+00:00",
@@ -212,7 +192,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-20T03:24:48.775000+00:00",
+      "date": "2026-12-20T09:00:15.233000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
