@@ -20,15 +20,21 @@ class SiteScriptTests(unittest.TestCase):
         node = shutil.which("node")
         if not node:
             self.skipTest("Node.js is not installed in this environment")
-        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
-        match = re.search(r"<script>(.*?)</script>", html, re.S)
-        self.assertIsNotNone(match, "index.html must contain its application script")
-        with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as handle:
-            handle.write(match.group(1))
-            handle.flush()
-            result = subprocess.run([node, "--check", handle.name], capture_output=True, text=True)
-        self.assertEqual(result.returncode, 0, result.stderr)
-
+        for filename in ("gaming.html", "panduan.html", "admin.html"):
+            html = (ROOT / filename).read_text(encoding="utf-8")
+            scripts = re.finditer(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, re.I)
+            for index, match in enumerate(scripts):
+                attrs, source = match.group(1), match.group(2).strip()
+                if not source or "application/ld+json" in attrs.lower():
+                    continue
+                with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as handle:
+                    handle.write(source)
+                    handle.flush()
+                    result = subprocess.run([node, "--check", handle.name], capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, f"{filename} inline script {index}: {result.stderr}")
+        for filename in ("visitor.js", "sw.js"):
+            result = subprocess.run([node, "--check", str(ROOT / filename)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, f"{filename}: {result.stderr}")
 
     def test_search_includes_roblox_experience_name(self):
         html = (ROOT / "gaming.html").read_text(encoding="utf-8")
