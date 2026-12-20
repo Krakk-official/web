@@ -48,7 +48,14 @@ Data publik yang diambil meliputi jumlah pemain, kunjungan, deskripsi, dan waktu
 
 ## Panel pengelolaan
 
-Tidak ada panel admin web yang mengubah data publik. Tautan STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global disimpan melalui commit ke repository, dan workflow otomatis memperbarui file data.
+- `admin.html` menyediakan login Supabase dan dashboard baca-saja untuk statistik kunjungan serta posting Mabar aktif. Halaman ini tidak mengubah atau menghapus data publik.
+- Tautan STATUS AUTO UPDATE membuka GitHub Actions. Perubahan global pada data statis tetap disimpan melalui commit ke repository.
+
+## Statistik kunjungan
+
+- `visitor.js` mencatat satu kunjungan setiap halaman utama, Gaming Hub, atau Panduan dibuka.
+- Perpindahan tab di dalam Gaming Hub tidak menambah hitungan kedua kali.
+- Identitas pengunjung disimpan sebagai token acak lokal yang di-hash; AL345 tidak mencatat alamat IP melalui penghitung ini.
 
 ## Struktur data
 
