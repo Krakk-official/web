@@ -14,13 +14,13 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('name="description"', html)
         self.assertIn('rel="canonical"', html)
         self.assertIn('property="og:title"', html)
-        self.assertIn('"@type": "WebSite"', html)
+        self.assertIn("Gaming Universe", html)
 
     def test_main_script_has_valid_javascript_syntax(self):
         node = shutil.which("node")
         if not node:
             self.skipTest("Node.js is not installed in this environment")
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         match = re.search(r"<script>(.*?)</script>", html, re.S)
         self.assertIsNotNone(match, "index.html must contain its application script")
         with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as handle:
@@ -31,7 +31,7 @@ class SiteScriptTests(unittest.TestCase):
 
 
     def test_search_includes_roblox_experience_name(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('String(d.experience||"").toLowerCase().includes(q)', html)
         self.assertIn('Cari kode / game / hadiah', html)
 
@@ -46,14 +46,14 @@ class SiteScriptTests(unittest.TestCase):
 
     def test_modern_responsive_homepage_is_present(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("NEXT-GEN GAMING HUB", html)
-        self.assertIn("Satu tempat.", html)
-        self.assertIn("5 ROBLOX", html)
-        self.assertIn("@media(max-width:680px)", html)
+        self.assertIn("Gaming Universe", html)
+        self.assertIn("Jelajahi AL345", html)
+        self.assertIn("Masuk ke dunia game.", html)
+        self.assertIn("@media(max-width:800px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
     def test_mabar_board_uses_supabase_shared_database(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('id="mt-mabar"', html)
         self.assertIn('id="tab-mabar"', html)
         self.assertIn("function loadMabarBoard()", html)
@@ -76,14 +76,14 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("revoke update, delete", sql.lower())
 
     def test_official_redemption_links_are_correct(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn("https://genshin.hoyoverse.com/en/gift", html)
         self.assertIn("https://hsr.hoyoverse.com/gift", html)
         self.assertIn("kode promo dan item virtual Roblox ditukar melalui roblox.com/redeem", html)
         self.assertIn("https://m.mobilelegends.com/en/codexchange", html)
 
     def test_redeem_code_cards_offer_github_issue_reporting(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('d.status==="aktif"&&d.verified===true', html)
         self.assertIn("uniqueItems", html)
         self.assertIn("issues/new?title=", html)
@@ -107,7 +107,7 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("24 jam", privacy)
 
     def test_progressive_web_app_files_and_registration_exist(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('rel="manifest"', html)
         self.assertIn('navigator.serviceWorker.register("./sw.js")', html)
         self.assertIn('id="installAppBtn"', html)
@@ -129,12 +129,12 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('"./disclaimer.html"', worker)
 
     def test_event_status_uses_jakarta_local_date(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('timeZone:"Asia/Jakarta"', html)
         self.assertIn('formatToParts(new Date())', html)
 
     def test_dynamic_data_sources_are_connected(self):
-        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('fetch("data/redeem-codes.json', html)
         self.assertIn('fetch("data/game-spotlight.json', html)
         self.assertIn('fetch("data/roblox-trending.json', html)
