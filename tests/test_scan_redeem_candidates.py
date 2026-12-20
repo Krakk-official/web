@@ -73,6 +73,23 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(active, set())
         self.assertEqual(expired, {"ABCD1234EF56"})
 
+    def test_scan_processes_multiple_sources_and_keeps_shared_evidence(self):
+        sources = [
+            {"game": "ML", "name": "Source A", "url": "https://a.example/codes", "pattern": r"\\b[A-Z0-9]{8}\\b"},
+            {"game": "ML", "name": "Source B", "url": "https://b.example/codes", "pattern": r"\\b[A-Z0-9]{8}\\b"},
+        ]
+        html = "<h2>Working codes</h2><li>ABCD1234</li>"
+        reports, status, errors = scanner.scan(
+            sources=sources,
+            fetcher=lambda url: html,
+            now=datetime(2026, 12, 20, tzinfo=timezone.utc)
+        )
+        self.assertEqual(len(status), 2)
+        self.assertEqual(errors, [])
+        evidence = reports[("ML", "")]["ABCD1234"]
+        self.assertEqual(evidence["active"], {"Source A", "Source B"})
+        self.assertEqual(evidence["minSources"], 2)
+
     def test_requires_two_sources_before_adding_candidate(self):
         payload = {"items": []}
         reports = {
