@@ -91,6 +91,20 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("Jangan pernah kirim password atau OTP", html)
         self.assertIn("encodeURIComponent", html)
 
+    def test_shared_visitor_counter_records_page_views_once(self):
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        gaming = (ROOT / "gaming.html").read_text(encoding="utf-8")
+        guide = (ROOT / "panduan.html").read_text(encoding="utf-8")
+        visitor = (ROOT / "visitor.js").read_text(encoding="utf-8")
+        worker = (ROOT / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('src="visitor.js"', home)
+        self.assertIn('src="visitor.js"', gaming)
+        self.assertIn('src="visitor.js"', guide)
+        self.assertIn('id="visitorToday"', home)
+        self.assertIn("al345_record_visit", visitor)
+        self.assertNotIn("recordMenuVisit", gaming)
+        self.assertIn('"./visitor.js"', worker)
+
     def test_guide_tools_and_direct_routes_are_connected(self):
         html = (ROOT / "panduan.html").read_text(encoding="utf-8")
         for function in ("makeNick", "calcWin", "calcPity", "convertSens", "renderTier", "makePrompt"):
