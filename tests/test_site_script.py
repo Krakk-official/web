@@ -22,7 +22,7 @@ class SiteScriptTests(unittest.TestCase):
             self.skipTest("Node.js is not installed in this environment")
         for filename in ("gaming.html", "panduan.html", "admin.html"):
             html = (ROOT / filename).read_text(encoding="utf-8")
-            scripts = re.finditer(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, re.I)
+            scripts = re.finditer(r"<script\b([^>]*)>([\s\S]*?)</script>", html, re.I)
             for index, match in enumerate(scripts):
                 attrs, source = match.group(1), match.group(2).strip()
                 if not source or "application/ld+json" in attrs.lower():
