@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:42:34.524442+00:00",
+  "generatedAt": "2026-12-21T06:59:14.845481+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -19,7 +19,7 @@
       "game": "ML",
       "name": "MLBB",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "game": "PUBG",
@@ -57,6 +57,16 @@
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "The stage is set for the historic European debut of the M8 World Championship (M8). 16 teams from across Mobile Legends: Bang Bang's (MLBB) international competitive ecosystem will…",
+      "summary": "The M8 World Championship confirms final 16 teams ahead of its historic European debut",
+      "date": "2026-12-21T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/407.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
       "game": "ML",
@@ -152,7 +162,7 @@
       "game": "GENSHIN",
       "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-04T15:23:33+00:00",
+      "date": "2026-12-04T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
@@ -202,7 +212,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-20T23:11:19.855000+00:00",
+      "date": "2026-12-21T04:17:06.363000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -272,7 +282,7 @@
       "game": "ROBLOX",
       "title": "Server Authority: Improvements and What's Next",
       "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-20T21:41:47.870000+00:00",
+      "date": "2026-12-21T00:49:22.349000+00:00",
       "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
