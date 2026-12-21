@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:42:49.213152+00:00",
+  "generatedAt": "2026-12-21T18:32:20.302884+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -202,7 +202,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-21T09:54:33.750000+00:00",
+      "date": "2026-12-21T17:05:12.098000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -252,7 +252,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-17T21:34:36.399000+00:00",
+      "date": "2026-12-21T14:40:47.890000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -292,7 +292,7 @@
       "game": "ROBLOX",
       "title": "Serialize Datatypes & Tables With SerializeValue",
       "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-21T00:31:58.587000+00:00",
+      "date": "2026-12-21T17:08:53.337000+00:00",
       "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
