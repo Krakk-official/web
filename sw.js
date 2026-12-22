@@ -1,4 +1,4 @@
-const CACHE_NAME="al345-shell-v14";
+const CACHE_NAME="al345-shell-v15";
 const SHELL=[
   "./",
   "./index.html",
@@ -6,6 +6,13 @@ const SHELL=[
   "./theme.css",
   "./visitor.js",
   "./panduan.html",
+  "./cara-mengatasi-lag-game-android.html",
+  "./cara-menghitung-win-rate-mobile-legends.html",
+  "./generator-nickname-game.html",
+  "./cara-mengatasi-ping-tinggi-game-android.html",
+  "./cara-setting-sensitivitas-free-fire.html",
+  "./cara-mengurangi-recoil-pubg-mobile.html",
+  "./cara-mengatasi-roblox-tidak-bisa-login.html",
   "./manifest.webmanifest",
   "./icon.svg",
   "./about.html",
