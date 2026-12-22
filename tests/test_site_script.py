@@ -117,6 +117,9 @@ class SiteScriptTests(unittest.TestCase):
         privacy = (ROOT / "privacy.html").read_text(encoding="utf-8")
         self.assertIn("Statistik kunjungan", privacy)
         self.assertIn("SHA-256", privacy)
+        for page in ("privacy.html", "disclaimer.html"):
+            policy = (ROOT / page).read_text(encoding="utf-8")
+            self.assertIn("connect-src 'self' https://qvbilbkbhoruztqisdoa.supabase.co", policy)
 
     def test_shared_visitor_counter_records_page_views_once(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
