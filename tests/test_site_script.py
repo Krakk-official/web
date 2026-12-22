@@ -114,6 +114,9 @@ class SiteScriptTests(unittest.TestCase):
         for page in public_pages:
             html = (ROOT / page).read_text(encoding="utf-8")
             self.assertIn('src="visitor.js"', html, page)
+        privacy = (ROOT / "privacy.html").read_text(encoding="utf-8")
+        self.assertIn("Statistik kunjungan", privacy)
+        self.assertIn("SHA-256", privacy)
 
     def test_shared_visitor_counter_records_page_views_once(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
