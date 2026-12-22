@@ -1,19 +1,16 @@
 {
-  "generatedAt": "2026-12-21T18:32:20.302884+00:00",
+  "generatedAt": "2026-12-22T00:41:13.184305+00:00",
   "successfulSources": [
-    "Free Fire",
     "MLBB",
-    "PUBG Mobile",
-    "Genshin Impact",
-    "Honkai Star Rail",
     "Roblox"
   ],
   "sourceStatus": [
     {
       "game": "FF",
       "name": "Free Fire",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "HTTP Error 503: Service Unavailable"
     },
     {
       "game": "ML",
@@ -24,20 +21,23 @@
     {
       "game": "PUBG",
       "name": "PUBG Mobile",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "HTTP Error 503: Service Unavailable"
     },
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "ok",
-      "count": 5
+      "status": "error",
+      "count": 0,
+      "message": "HTTP Error 503: Service Unavailable"
     },
     {
       "game": "HSR",
       "name": "Honkai Star Rail",
-      "status": "ok",
-      "count": 3
+      "status": "error",
+      "count": 0,
+      "message": "HTTP Error 503: Service Unavailable"
     },
     {
       "game": "ROBLOX",
@@ -46,7 +46,12 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "Free Fire: HTTPError: HTTP Error 503: Service Unavailable",
+    "PUBG Mobile: HTTPError: HTTP Error 503: Service Unavailable",
+    "Genshin Impact: HTTPError: HTTP Error 503: Service Unavailable",
+    "Honkai Star Rail: HTTPError: HTTP Error 503: Service Unavailable"
+  ],
   "items": [
     {
       "game": "FF",
@@ -202,7 +207,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-21T17:05:12.098000+00:00",
+      "date": "2026-12-21T23:23:43.116000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -252,7 +257,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-21T14:40:47.890000+00:00",
+      "date": "2026-12-21T23:28:19.041000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
