@@ -1,49 +1,42 @@
 {
-  "updatedAt": "2026-12-07T00:00:00Z",
+  "updatedAt": "2026-12-22T00:00:00Z",
   "genshin": {
     "version": "7.3 — The World She Loves",
     "releaseDate": "2026-12-16",
-    "versionStatus": "Diumumkan resmi",
-    "versionUrl": "https://genshin.hoyoverse.com/m/en/news/detail/167569",
+    "versionStatus": "Sudah rilis",
+    "versionUrl": "https://genshin.hoyoverse.com/en/news/detail/168359",
     "characters": [
       {
         "name": "Anastasya",
         "element": "Cryo",
         "wish": "Darkest Night Turns to Dawn",
-        "availability": "Setelah update Versi 7.3 pada 16 Desember; fase belum dicantumkan pada pengumuman yang diperiksa.",
-        "url": "https://genshin.hoyoverse.com/m/en/news/detail/167566"
+        "availability": "Event Wish Versi 7.3 Tahap I berlangsung setelah update 16 Desember 2026 hingga 5 Januari 2027, 17:59 waktu server.",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/168308"
       },
       {
         "name": "Danica",
         "element": "Electro",
         "wish": "In the Pale Star's Service",
-        "availability": "Setelah update Versi 7.3 pada 16 Desember; fase belum dicantumkan pada pengumuman yang diperiksa.",
-        "url": "https://genshin.hoyoverse.com/en/news/detail/167656"
+        "availability": "Event Wish Versi 7.3 Tahap I berlangsung setelah update 16 Desember 2026 hingga 5 Januari 2027, 17:59 waktu server.",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/168308"
       }
     ],
     "events": [
       {
-        "name": "Long Night — Web Event",
-        "start": "2026-12-04",
-        "end": "2026-12-15",
-        "detail": "4–15 Desember 2026, hingga 23:59 UTC+8. Syarat Adventure Rank 1 atau lebih.",
-        "url": "https://www.hoyolab.com/events"
-      },
-      {
-        "name": "Memories of Teyvat",
-        "start": "2026-12-04",
-        "end": "2026-12-18",
-        "detail": "Event komunitas berlangsung 4–18 Desember 2026.",
-        "url": "https://www.hoyolab.com/events"
-      },
-      {
-        "name": "Ley Line Overflow",
-        "start": "2026-12-07",
-        "end": "2026-12-14",
-        "detail": "Hadiah ganda dari Blossoms of Wealth dan Blossoms of Revelation; 7–14 Desember 2026.",
-        "url": "https://www.hoyolab.com/events"
+        "name": "Genshin Impact Versi 7.3 — Discord Quest",
+        "start": "2026-12-16",
+        "end": "2026-12-30",
+        "detail": "Selesaikan Quest Discord dan mainkan Genshin Impact di PC selama minimal 15 menit. Hadiah terbatas; syarat dan ketersediaan mengikuti wilayah.",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
       }
     ],
-    "note": "Jadwal banner per fase tidak ditampilkan karena belum tercantum pada pengumuman karakter resmi yang diperiksa."
+    "note": "Versi 7.3 telah dirilis pada 16 Desember 2026. Jadwal Event Wish Tahap I berakhir 5 Januari 2027 pukul 17:59 waktu server; cek halaman resmi untuk waktu server dan detail terbaru."
+  },
+  "hsr": {
+    "version": "4.8 — Traveler from the Film Reel",
+    "releaseDate": "2026-12-23",
+    "status": "Dijadwalkan rilis 23 Desember 2026",
+    "summary": "Pembaruan menghadirkan kolaborasi Zenless Zone Zero dengan Ellen dan Astra Yao. Informasi jadwal dapat berubah mengikuti pengumuman resmi.",
+    "url": "https://www.youtube.com/watch?v=6turusoT2lU"
   }
 }
