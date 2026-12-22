@@ -218,8 +218,8 @@ async function loadAutoGameUpdates(){
     });
     if(rendered)document.getElementById("staticUpdateFallback").style.display="none";
     const generated=payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"}):"waktu tidak tersedia";
-    const summary="Feed terakhir diproses: "+generated+" WIB. Sumber dengan artikel terbaru: "+(successes.join(", ")||"tidak ada")+".";
-    status.textContent=errors.length?summary+" Beberapa kanal resmi belum merespons pada pemindaian ini; data terakhir yang tersedia tetap ditampilkan.":summary;
+    const summary="Feed terakhir diproses: "+generated+" WIB. Kanal otomatis yang berhasil mengambil data: "+(successes.join(", ")||"belum ada")+".";
+    status.textContent=errors.length?summary+" Sebagian kanal resmi belum merespons pada pemindaian ini; pembaruan resmi terakhir tetap ditampilkan.":summary;
     if(!rendered)status.textContent+=" Belum ada artikel yang dapat ditampilkan.";
   }catch(error){
     status.textContent="Data otomatis gagal dimuat ("+error.message+"). Informasi cadangan ditampilkan.";
