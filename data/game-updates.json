@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:05:49.510052+00:00",
+  "generatedAt": "2026-12-22T04:06:46.378075+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -13,7 +13,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "game": "ML",
@@ -31,13 +31,13 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     {
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "game": "ROBLOX",
@@ -54,6 +54,26 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "Frey - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-17T06:33:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPYi1LYmc2RGhHaGdUWUFkU3NXbTUyTlZCRTJGMVRzVVozVDFrQVctMENHOEtqZkF1eUl4RUF1bnlhQWZWZllDREtn?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-11-30T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -130,6 +150,16 @@
     },
     {
       "game": "GENSHIN",
+      "title": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-16T07:40:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRmFaUkJVOWtBV3NXN3h3T1FpYk1zZUhXSi1JSXpJRnRWWUpCTnh2NTJDTUdFNUppX3BPY0R5aWZVTVVWLUFnVEVLTTVZX0lrZ1lqNF9NTTlHZ1d2UF9YZw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
       "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-14T14:13:24+00:00",
@@ -150,10 +180,30 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Trailer Versi 7.3 Genshin Impact: \"Dunia yang Ia Cintai\" - Genshin Impact",
+      "title": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-04T15:23:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zbWJ0UGxaVUFrZGkxOFVWRm9fZlpRUHFMLTRlUG5INHdCVUk4bG5taFRPMUhDY29aUVktV2VoRFdiMFVpU2ZqSm1VWjdPVXNoT0VrZ0dVaG1tZWVDMDdOQQ?oc=5",
+      "date": "2026-12-09T07:37:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13eUEyVF9tTjVHVlZzVWhsRmhwZHdIcmZGZmZnbUhXQnJFSWR2dXRNMWVOSlg2cXR2Q2J4MFlNdXFFQjFHQUs4RFJqWUhtVlN3bXZJTXlLMmZvVG96YVk3Wg?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-15T15:59:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vaHJWVnNyckdRWFNkMUpkV1ZtcnpkZ0dGNXV6UlhxZWlCeHRMMVV0bW0zcFhGWTk5UHpDSzBWd2ZZMGdiTVV6eml5T3lmbjZzYms3bGRBOUpSNWNzdkM5YQ?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Preview Acara Khusus Versi 7.3 - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-02T07:11:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CV3prODV3WjV0dWRfRUVBOFhqcnJRQlZnREJNSi1zT1EtcEN0UTdfZWdHbDZ2aHktSVF3QXVObFBUMUVtZmtib3BfdFlFbHpuX0NPdFFtdkpnUGcwOWxVcg?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -166,26 +216,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Discord Quest untuk Genshin Impact Versi 7.3 - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-17T10:22:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZFY4bzJaZk1mVVZnTWlTWjlDcXhmLVlCT3JQaFhxM3p2eHBFTHVCS1BtVVRsc1JnbDkzbUtPSl84MFAyX0pHVHdic0l5ckthRWNXMlltNTAwYVVaQTc5VQ?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "HSR",
-      "title": "Semoga Perjalanan Ini Membawa Kita Menuju Bintang-Bintang - Honkai: Star Rail",
-      "summary": "Terindeks dari penerbit resmi Honkai: Star Rail. Buka tautan untuk detail.",
-      "date": "2026-12-17T12:01:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YOGZYaFA4T3BYd3ROWXRrMW1TRG1FMGhaSF8ySzh3Q1RLeHdrcndkMUxIZjRYZE0wRHBmbGRqai1VeXFWamJPb1dsMk1keFFWRC05V0VR?oc=5",
-      "source": "Google News index • Honkai: Star Rail",
-      "publisherUrl": "https://hsr.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
     },
     {
