@@ -54,7 +54,7 @@ class SiteScriptTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("Gaming Universe", html)
         self.assertIn("Jelajahi AL345", html)
-        self.assertIn("Masuk ke dunia game.", html)
+        self.assertIn("Kode redeem game,", html)
         self.assertIn("@media(max-width:800px)", html)
         self.assertIn("prefers-reduced-motion", html)
 
