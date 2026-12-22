@@ -24,15 +24,15 @@ GOOGLE_NEWS = "https://news.google.com/rss/search?"
 # Google News is used only as an index. Results are accepted only when the
 # publisher URL belongs to the game's official website domain.
 SOURCES = [
-    ("Free Fire", "FF", "site:freefiremobile.com OR site:ff.garena.com",
+    ("Free Fire", "FF", '"Free Fire" (Winterlands OR Frey OR event) (site:freefiremobile.com OR site:ff.garena.com)',
      ("freefiremobile.com", "ff.garena.com")),
     ("MLBB", "ML", 'site:en.moonton.com/news "Mobile Legends"',
      ("moonton.com",)),
-    ("PUBG Mobile", "PUBG", '"PUBG MOBILE" site:pubgmobile.com',
+    ("PUBG Mobile", "PUBG", '"PUBG MOBILE" ("V4.8" OR update OR event) site:pubgmobile.com',
      ("pubgmobile.com",)),
     ("Genshin Impact", "GENSHIN", '"Genshin Impact" (site:hoyoverse.com OR site:hoyolab.com)',
      ("hoyoverse.com", "hoyolab.com")),
-    ("Honkai Star Rail", "HSR", '"Honkai: Star Rail" (site:hoyoverse.com OR site:hoyolab.com)',
+    ("Honkai Star Rail", "HSR", '"Honkai: Star Rail" ("Version 4.8" OR "Traveler from the Film Reel" OR update) (site:hoyoverse.com OR site:hoyolab.com)',
      ("hoyoverse.com", "hoyolab.com")),
 ]
 
