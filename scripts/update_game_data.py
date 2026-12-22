@@ -448,6 +448,12 @@ def main():
         print(message)
         items.extend(item for item in old.get("items", []) if item.get("game") == "ROBLOX")
 
+    # Keep hand-checked official announcements across automated refreshes.
+    items.extend(
+        item for item in old.get("items", [])
+        if isinstance(item, dict) and item.get("curated") is True
+    )
+
     cutoff = datetime.now(timezone.utc) - timedelta(days=180)
     seen, unique = set(), []
     for item in items:
