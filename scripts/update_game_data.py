@@ -203,7 +203,9 @@ def moonton_news():
 
 
 def indexed_news(game, query, domains):
-    params = urllib.parse.urlencode({"q": query, "hl": "id", "gl": "ID", "ceid": "ID:id"})
+    freshness_date = (datetime.now(timezone.utc) - timedelta(days=30)).date().isoformat()
+    fresh_query = query + " after:" + freshness_date
+    params = urllib.parse.urlencode({"q": fresh_query, "hl": "id", "gl": "ID", "ceid": "ID:id"})
     xml_data = fetch(GOOGLE_NEWS + params)
     items = parse_google_news_feed(xml_data, game, domains)
     cutoff = datetime.now(timezone.utc) - timedelta(days=90)
