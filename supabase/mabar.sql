@@ -11,10 +11,14 @@ create table if not exists public.mabar_posts (
   rank text not null default '' check (char_length(rank) <= 32),
   role text not null default '' check (char_length(role) <= 32),
   mode text not null default '' check (char_length(mode) <= 40),
-  play_at timestamptz not null check (play_at >= now() - interval '1 minute' and play_at <= now() + interval '30 days'),
+  play_at timestamptz not null,
   note text not null default '' check (char_length(note) <= 180),
   created_at timestamptz not null default now(),
   expires_at timestamptz not null default (now() + interval '24 hours'),
+  constraint mabar_schedule_valid check (
+    play_at >= now() - interval '1 minute'
+    and play_at <= now() + interval '30 days'
+  ),
   constraint mabar_expiry_valid check (
     created_at >= now() - interval '1 minute'
     and created_at <= now() + interval '1 minute'
