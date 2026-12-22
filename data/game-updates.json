@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:11:15.196611+00:00",
+  "generatedAt": "2026-12-22T04:12:00Z",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -49,184 +49,14 @@
   "sourceErrors": [],
   "items": [
     {
-      "game": "FF",
-      "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-12-08T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-11-30T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "Frey - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-12-17T06:33:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPYi1LYmc2RGhHaGdUWUFkU3NXbTUyTlZCRTJGMVRzVVozVDFrQVctMENHOEtqZkF1eUl4RUF1bnlhQWZWZllDREtn?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "ML",
-      "title": "The stage is set for the historic European debut of the M8 World Championship (M8). 16 teams from across Mobile Legends: Bang Bang's (MLBB) international competitive ecosystem will…",
-      "summary": "The M8 World Championship confirms final 16 teams ahead of its historic European debut",
-      "date": "2026-12-21T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/407.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "ML",
-      "title": "MOONTON Games and realme deepen partnership, unveil first smartphone with official 185 FPS support for MLBB",
-      "summary": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), and realme, the world's fastest-growing smartphone brand, today announced a three-year strategic partnership to advance how players experience MLBB, both in and beyond the esports arena. The partnership, which began at the M7 World Championship (M7), has since expanded beyond esports sponsorship into product innovation. At the centre of this collaboration is the realme 17 Ultra—the first smartphone wit…",
-      "date": "2026-12-17T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/406.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "ML",
-      "title": "Southeast Asia's road to the M8 World Championship (M8) has reached its next milestone! Myanmar's Falcon Esports (FCON) have made history as the first Mobile Legends: Bang Bang Sou…",
-      "summary": "Falcon Esports win inaugural MCT SEA as new pathway sends four teams towards the M8",
-      "date": "2026-12-14T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/405.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "ML",
-      "title": "MOONTON Games strengthens MLBB's global growth with investment in Thai talent",
-      "summary": "MOONTON Games is strengthening the local foundations of Mobile Legends: Bang Bang (MLBB)'s international expansion through a new partnership with the Thailand Esports Federation (TESF), witnessed by the Sports Authority of Thailand (SAT). The collaboration will support nationwide competition, game analysis training, and referee certification from 2027, giving more Thai talent opportunities to contribute to the ecosystem behind the global tournaments.",
-      "date": "2026-12-12T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/404.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "ML",
-      "title": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), has announced Malaysian esports lifestyle brand Todak as the Official Gaming Chair Pa…",
-      "summary": "MOONTON Games and Todak ink global M8 World Championship partnership to bring esports culture into everyday life",
-      "date": "2026-12-08T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/403.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "ML",
-      "title": "MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026",
-      "summary": "Team Avatar has arrived in the Land of Dawn! Mobile Legends: Bang Bang (MLBB) has joined forces with global entertainment brand Nickelodeon to bring its beloved animated series, Avatar: The Last Airbender, to MLBB Friend Fest 2026.",
-      "date": "2026-12-04T00:00:00+00:00",
-      "url": "https://en.moonton.com/news/402.html",
-      "source": "MOONTON Games — News resmi",
-      "publisherUrl": "https://en.moonton.com/news/index.html",
-      "label": "PENGUMUMAN RESMI MOONTON"
-    },
-    {
-      "game": "PUBG",
-      "title": "PUBG MOBILE Light Official Website - Pubgmobile",
-      "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
-      "date": "2026-11-27T10:42:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMR1dNRjNPOV9hM3l0U2pLRFRPSWhBbG5UWWNSSzRKWlZoS1pYVXdrcUt3bHBrYjFoc3NkSkJKN0JaOVA0M2RnSUY5Y2JWOFRsV1puMw?oc=5",
-      "source": "Google News index • Pubgmobile",
-      "publisherUrl": "https://flash.pubgmobile.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-16T07:40:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRmFaUkJVOWtBV3NXN3h3T1FpYk1zZUhXSi1JSXpJRnRWWUpCTnh2NTJDTUdFNUppX3BPY0R5aWZVTVVWLUFnVEVLTTVZX0lrZ1lqNF9NTTlHZ1d2UF9YZw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-14T14:13:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-20T20:18:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DM2pEX0FBc1h6Z3FZNGxZTV9Ya2J6dFVoa2tpUlp1eUlwU0RYemhhSXZzLXdtWi03OUdxSll2YjF4dmwyTm5mWlNMbFh3ZWtvU2NSWmJXVzNxeEZ3UlNta2s5OA?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-09T07:37:16+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13eUEyVF9tTjVHVlZzVWhsRmhwZHdIcmZGZmZnbUhXQnJFSWR2dXRNMWVOSlg2cXR2Q2J4MFlNdXFFQjFHQUs4RFJqWUhtVlN3bXZJTXlLMmZvVG96YVk3Wg?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-15T15:59:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vaHJWVnNyckdRWFNkMUpkV1ZtcnpkZ0dGNXV6UlhxZWlCeHRMMVV0bW0zcFhGWTk5UHpDSzBWd2ZZMGdiTVV6eml5T3lmbjZzYms3bGRBOUpSNWNzdkM5YQ?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Preview Acara Khusus Versi 7.3 - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-02T07:11:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CV3prODV3WjV0dWRfRUVBOFhqcnJRQlZnREJNSi1zT1EtcEN0UTdfZWdHbDZ2aHktSVF3QXVObFBUMUVtZmtib3BfdFlFbHpuX0NPdFFtdkpnUGcwOWxVcg?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-04T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "HSR",
-      "title": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan Rilis pada 2 Desember Bersamaan dengan Kolaborasi Honkai: Star Rail - www.hoyoverse.com",
-      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
-      "date": "2026-11-24T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meVlIZXVldEg0N0IzeTRqVnVXMTliRDJuSHJxeDFjUFNtVXdKOUtZUDlUVnluREF4c3VYMDVjLXZYbVRBOVZ0cllpSld1RWpDS0tBN0FR?oc=5",
-      "source": "Google News index • www.hoyoverse.com",
-      "publisherUrl": "https://www.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
+      "game": "ROBLOX",
+      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
+      "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
+      "date": "2026-12-21T23:28:19.041000+00:00",
+      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
     },
     {
       "game": "ROBLOX",
@@ -234,6 +64,16 @@
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
       "date": "2026-12-21T23:23:43.116000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Serialize Datatypes & Tables With SerializeValue",
+      "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
+      "date": "2026-12-21T17:08:53.337000+00:00",
+      "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
@@ -250,10 +90,50 @@
     },
     {
       "game": "ROBLOX",
+      "title": "Server Authority: Improvements and What's Next",
+      "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
+      "date": "2026-12-21T00:49:22.349000+00:00",
+      "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "ML",
+      "title": "The stage is set for the historic European debut of the M8 World Championship (M8). 16 teams from across Mobile Legends: Bang Bang's (MLBB) international competitive ecosystem will…",
+      "summary": "The M8 World Championship confirms final 16 teams ahead of its historic European debut",
+      "date": "2026-12-21T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/407.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ROBLOX",
       "title": "[Beta] Game Server APIs for Team Test and Team Create",
       "summary": "Key Takeaways The new Game Server API lets you start a Team Test or Team Create server for any place you can edit, without opening Studio. Once it’s running, you can send it Luau scripts, get results and logs back, and …",
       "date": "2026-12-20T21:53:45.394000+00:00",
       "url": "https://devforum.roblox.com/t/beta-game-server-apis-for-team-test-and-team-create/5035788",
+      "source": "Roblox Developer Forum — Updates",
+      "publisherUrl": "https://devforum.roblox.com",
+      "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-20T20:18:46+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DM2pEX0FBc1h6Z3FZNGxZTV9Ya2J6dFVoa2tpUlp1eUlwU0RYemhhSXZzLXdtWi03OUdxSll2YjF4dmwyTm5mWlNMbFh3ZWtvU2NSWmJXVzNxeEZ3UlNta2s5OA?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ROBLOX",
+      "title": "Run More Than One Team Test for a Place",
+      "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
+      "date": "2026-12-20T13:38:52.972000+00:00",
+      "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
@@ -269,24 +149,15 @@
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
-      "game": "ROBLOX",
-      "title": "Run More Than One Team Test for a Place",
-      "summary": "Key Takeaways You can now test your change while a collaborator tests theirs, in the same place, at the same time with multiple Team Test sessions. Team Tests started in Studio for this place show up in the testing mode…",
-      "date": "2026-12-20T13:38:52.972000+00:00",
-      "url": "https://devforum.roblox.com/t/run-more-than-one-team-test-for-a-place/5035727",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "ROBLOX",
-      "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
-      "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-21T23:28:19.041000+00:00",
-      "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
+      "game": "HSR",
+      "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: King of Drama",
+      "summary": "Trailer kolaborasi resmi yang menampilkan Ellen dan Astra Yao, dipublikasikan 20 Desember 2026.",
+      "date": "2026-12-20T00:00:00+00:00",
+      "url": "https://hsr.hoyoverse.com/en-us/news/168352",
+      "source": "HoYoverse — Honkai: Star Rail resmi",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
     },
     {
       "game": "ROBLOX",
@@ -309,35 +180,24 @@
       "label": "UPDATE ROBLOX TERBARU"
     },
     {
-      "game": "ROBLOX",
-      "title": "Server Authority: Improvements and What's Next",
-      "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-21T00:49:22.349000+00:00",
-      "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
+      "game": "FF",
+      "title": "Frey - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-17T06:33:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPYi1LYmc2RGhHaGdUWUFkU3NXbTUyTlZCRTJGMVRzVVozVDFrQVctMENHOEtqZkF1eUl4RUF1bnlhQWZWZllDREtn?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
     },
     {
-      "game": "ROBLOX",
-      "title": "Serialize Datatypes & Tables With SerializeValue",
-      "summary": "Hello Creators :tada: Saving a player’s build or loadout means turning every Color3, CFrame and EnumItem into something you can store. HttpService:JSONEncode can’t represent those types, so until now you had to write a…",
-      "date": "2026-12-21T17:08:53.337000+00:00",
-      "url": "https://devforum.roblox.com/t/serialize-datatypes-tables-with-serializevalue/5035493",
-      "source": "Roblox Developer Forum — Updates",
-      "publisherUrl": "https://devforum.roblox.com",
-      "label": "UPDATE ROBLOX TERBARU"
-    },
-    {
-      "game": "HSR",
-      "title": "Honkai: Star Rail Versi 4.8 — Traveler from the Film Reel",
-      "summary": "Pembaruan Versi 4.8 dijadwalkan hadir 23 Desember 2026. Lihat pengumuman dan trailer resmi untuk detail kolaborasi serta konten baru.",
-      "date": "2026-12-20T00:00:00+00:00",
-      "url": "https://hsr.hoyoverse.com/en-us/news/168352",
-      "source": "HoYoverse — Honkai: Star Rail resmi",
-      "publisherUrl": "https://hsr.hoyoverse.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
+      "game": "ML",
+      "title": "MOONTON Games and realme deepen partnership, unveil first smartphone with official 185 FPS support for MLBB",
+      "summary": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), and realme, the world's fastest-growing smartphone brand, today announced a three-year strategic partnership to advance how players experience MLBB, both in and beyond the esports arena. The partnership, which began at the M7 World Championship (M7), has since expanded beyond esports sponsorship into product innovation. At the centre of this collaboration is the realme 17 Ultra—the first smartphone wit…",
+      "date": "2026-12-17T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/406.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
     },
     {
       "game": "GENSHIN",
@@ -352,6 +212,16 @@
     },
     {
       "game": "GENSHIN",
+      "title": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-16T07:40:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRmFaUkJVOWtBV3NXN3h3T1FpYk1zZUhXSi1JSXpJRnRWWUpCTnh2NTJDTUdFNUppX3BPY0R5aWZVTVVWLUFnVEVLTTVZX0lrZ1lqNF9NTTlHZ1d2UF9YZw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "GENSHIN",
       "title": "Version 7.3 — The World She Loves: Update Details",
       "summary": "Rincian resmi pembaruan Versi 7.3 yang dirilis 16 Desember 2026, termasuk konten, fitur, dan penyesuaian terbaru.",
       "date": "2026-12-16T00:00:00+00:00",
@@ -360,6 +230,38 @@
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "PENGUMUMAN RESMI",
       "curated": true
+    },
+    {
+      "game": "FF",
+      "title": "OB56 Patch Notes — Winterlands: Before Dawn",
+      "summary": "Patch Notes resmi Free Fire untuk OB56, termasuk pembaruan mode Battle Royale dan konten Winterlands: Before Dawn.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://ff.garena.com/en/article/1761/",
+      "source": "Garena — situs resmi Free Fire",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "PATCH NOTES RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Event Web Genshin Impact — Winter Nears Its End",
+      "summary": "Web event resmi berlangsung 16–29 Desember 2026. Selesaikan misi event untuk mendapatkan Supply Vouchers dan kesempatan hadiah.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/168361",
+      "source": "HoYoverse — Genshin Impact resmi",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "EVENT RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-15T15:59:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vaHJWVnNyckdRWFNkMUpkV1ZtcnpkZ0dGNXV6UlhxZWlCeHRMMVV0bW0zcFhGWTk5UHpDSzBWd2ZZMGdiTVV6eml5T3lmbjZzYms3bGRBOUpSNWNzdkM5YQ?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
     },
     {
       "game": "PUBG",
@@ -373,6 +275,36 @@
       "curated": true
     },
     {
+      "game": "GENSHIN",
+      "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-14T14:13:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "Southeast Asia's road to the M8 World Championship (M8) has reached its next milestone! Myanmar's Falcon Esports (FCON) have made history as the first Mobile Legends: Bang Bang Sou…",
+      "summary": "Falcon Esports win inaugural MCT SEA as new pathway sends four teams towards the M8",
+      "date": "2026-12-14T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/405.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "ML",
+      "title": "MOONTON Games strengthens MLBB's global growth with investment in Thai talent",
+      "summary": "MOONTON Games is strengthening the local foundations of Mobile Legends: Bang Bang (MLBB)'s international expansion through a new partnership with the Thailand Esports Federation (TESF), witnessed by the Sports Authority of Thailand (SAT). The collaboration will support nationwide competition, game analysis training, and referee certification from 2027, giving more Thai talent opportunities to contribute to the ecosystem behind the global tournaments.",
+      "date": "2026-12-12T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/404.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
       "game": "FF",
       "title": "Winterlands: Before Dawn — Event akhir tahun Free Fire",
       "summary": "Pengumuman resmi Garena untuk event Winterlands 2026. Periksa halaman resmi untuk jadwal dan detail hadiah yang berlaku.",
@@ -382,6 +314,107 @@
       "publisherUrl": "https://ff.garena.com",
       "label": "PENGUMUMAN RESMI",
       "curated": true
+    },
+    {
+      "game": "HSR",
+      "title": "Honkai: Star Rail Version 4.8 — Traveler from the Film Reel Special Program",
+      "summary": "Program spesial resmi mengumumkan Versi 4.8 dijadwalkan rilis 23 Desember 2026. Tonton kanal resmi untuk detail update.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=6turusoT2lU",
+      "source": "Honkai: Star Rail — kanal YouTube resmi",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "PENGUMUMAN VERSI RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-09T07:37:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13eUEyVF9tTjVHVlZzVWhsRmhwZHdIcmZGZmZnbUhXQnJFSWR2dXRNMWVOSlg2cXR2Q2J4MFlNdXFFQjFHQUs4RFJqWUhtVlN3bXZJTXlLMmZvVG96YVk3Wg?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "PATCH NOTES: WINTERLANDS 2026 - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-08T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "MOONTON Games, the international video game developer behind Mobile Legends: Bang Bang (MLBB), has announced Malaysian esports lifestyle brand Todak as the Official Gaming Chair Pa…",
+      "summary": "MOONTON Games and Todak ink global M8 World Championship partnership to bring esports culture into everyday life",
+      "date": "2026-12-08T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/403.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Kenangan di Teyvat kini telah hadir! - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-04T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBodlFGVlZGVHZnajRDYnctWk1WdnlTcnNlLWdISlZkVGtjWloxbVlMbDVMbHljSUZXSzByZnVNQkpWeTRUVENKdllLMUdidGo1azV3Q2hQSkxOUnh3QzdycA?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "ML",
+      "title": "MOONTON Games brings another Nickelodeon classic to MLBB as Avatar: The Last Airbender headlines Friend Fest 2026",
+      "summary": "Team Avatar has arrived in the Land of Dawn! Mobile Legends: Bang Bang (MLBB) has joined forces with global entertainment brand Nickelodeon to bring its beloved animated series, Avatar: The Last Airbender, to MLBB Friend Fest 2026.",
+      "date": "2026-12-04T00:00:00+00:00",
+      "url": "https://en.moonton.com/news/402.html",
+      "source": "MOONTON Games — News resmi",
+      "publisherUrl": "https://en.moonton.com/news/index.html",
+      "label": "PENGUMUMAN RESMI MOONTON"
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Preview Acara Khusus Versi 7.3 - Genshin Impact",
+      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
+      "date": "2026-12-02T07:11:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CV3prODV3WjV0dWRfRUVBOFhqcnJRQlZnREJNSi1zT1EtcEN0UTdfZWdHbDZ2aHktSVF3QXVObFBUMUVtZmtib3BfdFlFbHpuX0NPdFFtdkpnUGcwOWxVcg?oc=5",
+      "source": "Google News index • Genshin Impact",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-11-30T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "PUBG",
+      "title": "PUBG MOBILE Light Official Website - Pubgmobile",
+      "summary": "Terindeks dari penerbit resmi Pubgmobile. Buka tautan untuk detail.",
+      "date": "2026-11-27T10:42:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMR1dNRjNPOV9hM3l0U2pLRFRPSWhBbG5UWWNSSzRKWlZoS1pYVXdrcUt3bHBrYjFoc3NkSkJKN0JaOVA0M2RnSUY5Y2JWOFRsV1puMw?oc=5",
+      "source": "Google News index • Pubgmobile",
+      "publisherUrl": "https://flash.pubgmobile.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "HSR",
+      "title": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan Rilis pada 2 Desember Bersamaan dengan Kolaborasi Honkai: Star Rail - www.hoyoverse.com",
+      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
+      "date": "2026-11-24T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meVlIZXVldEg0N0IzeTRqVnVXMTliRDJuSHJxeDFjUFNtVXdKOUtZUDlUVnluREF4c3VYMDVjLXZYbVRBOVZ0cllpSld1RWpDS0tBN0FR?oc=5",
+      "source": "Google News index • www.hoyoverse.com",
+      "publisherUrl": "https://www.hoyoverse.com",
+      "label": "BERITA RESMI TERINDEKS"
     }
   ]
 }
