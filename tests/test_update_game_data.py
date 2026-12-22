@@ -7,6 +7,8 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 import xml.etree.ElementTree as ET
+import urllib.parse
+from datetime import datetime, timezone
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import update_game_data as updater
@@ -20,6 +22,22 @@ class FeedParserTests(unittest.TestCase):
         ) as mocked, patch.object(updater.time, "sleep"):
             self.assertEqual(updater.fetch("https://example.com/feed"), b"complete")
             self.assertEqual(mocked.call_count, 2)
+
+    def test_indexed_news_limits_search_to_recent_month(self):
+        item = {
+            "game": "FF", "title": "Official event", "summary": "Official",
+            "date": datetime.now(timezone.utc).isoformat(),
+            "url": "https://ff.garena.com/en/article/1750",
+            "source": "Free Fire official", "publisherUrl": "https://ff.garena.com",
+            "label": "PENGUMUMAN RESMI"
+        }
+        with patch.object(updater, "fetch", return_value=b"<rss/>") as mocked, patch.object(
+            updater, "parse_google_news_feed", return_value=[item]
+        ):
+            result = updater.indexed_news("FF", "site:ff.garena.com", ("ff.garena.com",))
+        self.assertEqual(result, [item])
+        query = urllib.parse.parse_qs(urllib.parse.urlparse(mocked.call_args.args[0]).query)["q"][0]
+        self.assertIn("after:", query)
 
     def test_accepts_official_publisher_domain(self):
         xml = b"""<rss><channel><item><title>Official patch</title><link>https://news.google.com/rss/articles/example</link><pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate><source url="https://www.pubgmobile.com/">PUBG MOBILE</source></item></channel></rss>"""
