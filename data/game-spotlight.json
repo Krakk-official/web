@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:00:00Z",
+  "updatedAt": "2026-12-22T04:12:00Z",
   "genshin": {
     "version": "7.3 — The World She Loves",
     "releaseDate": "2026-12-16",
@@ -23,10 +23,17 @@
     ],
     "events": [
       {
+        "name": "Winter Nears Its End — Web Event",
+        "start": "2026-12-16",
+        "end": "2026-12-29",
+        "detail": "Selesaikan misi web event untuk memperoleh Supply Vouchers dan kesempatan hadiah. Syarat serta hadiah mengikuti halaman resmi.",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/168361"
+      },
+      {
         "name": "Genshin Impact Versi 7.3 — Discord Quest",
         "start": "2026-12-16",
         "end": "2026-12-30",
-        "detail": "Selesaikan Quest Discord dan mainkan Genshin Impact di PC selama minimal 15 menit. Hadiah terbatas; syarat dan ketersediaan mengikuti wilayah.",
+        "detail": "Terima Quest Discord dan mainkan Genshin Impact di PC minimal 15 menit. Hadiah terbatas; ketersediaan mengikuti wilayah.",
         "url": "https://genshin.hoyoverse.com/en/news/detail/168399"
       }
     ],
