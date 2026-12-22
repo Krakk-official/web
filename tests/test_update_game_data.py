@@ -99,6 +99,31 @@ class FeedParserTests(unittest.TestCase):
             self.assertIn("Free Fire", saved["successfulSources"])
             self.assertTrue(any(row["status"] == "error" for row in saved["sourceStatus"]))
 
+    def test_main_preserves_curated_official_items_when_sources_succeed(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "game-updates.json"
+            curated = {
+                "game": "PUBG", "title": "Official curated notice",
+                "summary": "Verified official update.",
+                "date": datetime.now(timezone.utc).isoformat(),
+                "url": "https://www.pubgmobile.com/en-US/news.shtml",
+                "source": "PUBG MOBILE — official",
+                "publisherUrl": "https://www.pubgmobile.com",
+                "label": "PENGUMUMAN RESMI", "curated": True
+            }
+            output.write_text(json.dumps({"items": [curated]}), encoding="utf-8")
+            with (
+                patch.object(updater, "OUTPUT", output),
+                patch.object(updater, "indexed_news", return_value=[]),
+                patch.object(updater, "moonton_news", return_value=[]),
+                patch.object(updater, "roblox_items", return_value=[]),
+                patch.object(updater, "update_roblox_trending"),
+                patch.object(updater, "update_roblox_watchlist"),
+            ):
+                self.assertEqual(updater.main(), 0)
+            saved = json.loads(output.read_text(encoding="utf-8"))
+            self.assertTrue(any(item.get("curated") for item in saved["items"]))
+
     def test_main_returns_failure_when_any_source_is_unavailable(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "game-updates.json"
