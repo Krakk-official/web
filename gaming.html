@@ -124,6 +124,13 @@ async function loadGameSpotlight(){
     const eh=document.createElement("h3");eh.style.cssText="margin:14px 0 10px;color:#ffcc00";eh.textContent="Event";box.appendChild(eh);
     (g.events||[]).forEach(e=>{const card=document.createElement("div");card.className="update-card";const h=document.createElement("h3");h.textContent=e.name;card.appendChild(h);const parts=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());const part=type=>parts.find(x=>x.type===type).value;const today=part("year")+"-"+part("month")+"-"+part("day");const state=today<e.start?"SEGERA":today>e.end?"BERAKHIR":"BERLANGSUNG";const badge=document.createElement("span");badge.className="update-label";badge.textContent=state;card.appendChild(badge);const p=document.createElement("p");p.textContent=e.detail+" Periode: "+e.start+" sampai "+e.end+".";card.appendChild(p);const a=document.createElement("a");a.href=e.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Kalender/event resmi HoYoLAB ↗";card.appendChild(a);box.appendChild(card);});
     const note=document.createElement("p");note.className="note";note.textContent=g.note||"";box.appendChild(note);
+    if(data.hsr){
+      const hsr=data.hsr, hh=document.createElement("h3");hh.style.cssText="margin:22px 0 10px;color:#ffcc00";hh.textContent="🚄 HONKAI: STAR RAIL — UPDATE VERSI";box.appendChild(hh);
+      const hc=document.createElement("div");hc.className="update-card";
+      const ht=document.createElement("h3");ht.textContent="Versi "+hsr.version;hc.appendChild(ht);
+      const hp=document.createElement("p");hp.textContent=hsr.status+" • "+hsr.summary;hc.appendChild(hp);
+      const ha=document.createElement("a");ha.href=hsr.url;ha.target="_blank";ha.rel="noopener noreferrer";ha.textContent="Trailer/pengumuman resmi ↗";hc.appendChild(ha);box.appendChild(hc);
+    }
   }catch(error){box.textContent="Data versi/banner/event Genshin belum dapat dimuat: "+error.message;}
 }
 async function loadRobloxTrending(){
@@ -212,7 +219,7 @@ async function loadAutoGameUpdates(){
     if(rendered)document.getElementById("staticUpdateFallback").style.display="none";
     const generated=payload.generatedAt?new Date(payload.generatedAt).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Jakarta"}):"waktu tidak tersedia";
     const summary="Feed terakhir diproses: "+generated+" WIB. Sumber dengan artikel terbaru: "+(successes.join(", ")||"tidak ada")+".";
-    status.textContent=errors.length?summary+" PERINGATAN: "+errors.join(" | "):summary;
+    status.textContent=errors.length?summary+" Beberapa kanal resmi belum merespons pada pemindaian ini; data terakhir yang tersedia tetap ditampilkan.":summary;
     if(!rendered)status.textContent+=" Belum ada artikel yang dapat ditampilkan.";
   }catch(error){
     status.textContent="Data otomatis gagal dimuat ("+error.message+"). Informasi cadangan ditampilkan.";
@@ -238,4 +245,4 @@ loadGameSpotlight();
 loadRobloxTrending();
 loadRobloxWatchlist();
 tampil();
-</script><script>(function(){const p=new URLSearchParams(location.search),tab=p.get('tab'),names={kode:['Kode Redeem','Temukan hadiah dan kode terbaru dari game favoritmu.'],update:['Update Game','Ringkasan kabar, event, dan perkembangan game dalam satu ruang.'],mabar:['Cari Teman Mabar','Temukan squad yang cocok dengan game dan jadwal bermainmu.'],kalkulator:['Kalkulator Diamond','Hitung kebutuhan diamond sebelum melakukan top up.']};if(!names[tab])return;document.body.classList.add('feature-mode');const intro=document.createElement('section');intro.className='feature-intro';intro.innerHTML='<a class="back-home" href="index.html">← KEMBALI KE BERANDA AL345</a><div class="eyebrow">AL345 / GAMING TOOLS</div><h1>'+names[tab][0]+'</h1><p>'+names[tab][1]+'</p>';document.querySelector('.top').insertAdjacentElement('afterend',intro);showTab(tab);})();</script></body></html>
+</script><script>(function(){const tab=new URLSearchParams(location.search).get("tab");if(["kode","update","mabar","kalkulator"].includes(tab))showTab(tab);})();</script></body></html>
