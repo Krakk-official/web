@@ -99,6 +99,22 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn("Jangan pernah kirim password atau OTP", html)
         self.assertIn("encodeURIComponent", html)
 
+    def test_shared_visitor_counter_is_loaded_on_all_public_pages(self):
+        public_pages = (
+            "index.html", "gaming.html", "panduan.html", "about.html",
+            "privacy.html", "disclaimer.html",
+            "cara-mengatasi-lag-game-android.html",
+            "cara-menghitung-win-rate-mobile-legends.html",
+            "generator-nickname-game.html",
+            "cara-mengatasi-ping-tinggi-game-android.html",
+            "cara-setting-sensitivitas-free-fire.html",
+            "cara-mengurangi-recoil-pubg-mobile.html",
+            "cara-mengatasi-roblox-tidak-bisa-login.html",
+        )
+        for page in public_pages:
+            html = (ROOT / page).read_text(encoding="utf-8")
+            self.assertIn('src="visitor.js"', html, page)
+
     def test_shared_visitor_counter_records_page_views_once(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         gaming = (ROOT / "gaming.html").read_text(encoding="utf-8")
