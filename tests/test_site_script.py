@@ -169,6 +169,8 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('"./about.html"', worker)
         self.assertIn('"./privacy.html"', worker)
         self.assertIn('"./disclaimer.html"', worker)
+        for page in ("cara-mengatasi-lag-game-android.html", "cara-menghitung-win-rate-mobile-legends.html", "generator-nickname-game.html", "cara-mengatasi-ping-tinggi-game-android.html", "cara-setting-sensitivitas-free-fire.html", "cara-mengurangi-recoil-pubg-mobile.html", "cara-mengatasi-roblox-tidak-bisa-login.html"):
+            self.assertIn('"./' + page + '"', worker)
 
     def test_event_status_uses_jakarta_local_date(self):
         html = (ROOT / "gaming.html").read_text(encoding="utf-8")
@@ -181,6 +183,8 @@ class SiteScriptTests(unittest.TestCase):
         self.assertIn('fetch("data/game-spotlight.json', html)
         self.assertIn('fetch("data/roblox-trending.json', html)
         self.assertIn('fetch("data/game-updates.json', html)
+        self.assertIn('if(["kode","update","mabar","kalkulator"].includes(tab))showTab(tab)', html)
+        self.assertNotIn("const intro=document.createElement('section')", html)
 
 if __name__ == "__main__":
     unittest.main()
