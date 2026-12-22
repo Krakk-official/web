@@ -91,6 +91,8 @@ class SiteScriptTests(unittest.TestCase):
     def test_redeem_code_cards_offer_github_issue_reporting(self):
         html = (ROOT / "gaming.html").read_text(encoding="utf-8")
         self.assertIn('d.status==="aktif"&&d.verified===true', html)
+        self.assertNotIn('d.status==="ragu"', html)
+        self.assertIn("Belum ada kode redeem aktif yang dapat dikonfirmasi", html)
         self.assertIn("uniqueItems", html)
         self.assertIn("issues/new?title=", html)
         self.assertIn("LAPORKAN KODE INI VIA GITHUB", html)
