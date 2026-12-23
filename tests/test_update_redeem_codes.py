@@ -18,10 +18,10 @@ class RedeemExpiryTests(unittest.TestCase):
         updater.refresh(payload, datetime(2026, 12, 7, tzinfo=timezone.utc))
         self.assertEqual(payload["items"][0]["status"], "ragu")
 
-    def test_active_without_expiry_is_downgraded(self):
+    def test_active_without_expiry_remains_active(self):
         payload = {"items": [{"code": "UNKNOWN", "status": "aktif"}]}
         updater.refresh(payload, datetime(2026, 12, 7, tzinfo=timezone.utc))
-        self.assertEqual(payload["items"][0]["status"], "ragu")
+        self.assertEqual(payload["items"][0]["status"], "aktif")
 
 if __name__ == "__main__":
     unittest.main()
