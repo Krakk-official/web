@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:07:37.247519+00:00",
+  "generatedAt": "2026-12-23T08:09:00+00:00",
   "note": "Daftar kode dari sumber publik. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
@@ -117,19 +117,6 @@
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
       "sourceCount": 2,
       "lastReportedAt": "2026-12-23T00:32:31.855903+00:00"
-    },
-    {
-      "game": "HSR",
-      "code": "AEONAHA",
-      "reward": "Hadiah mengikuti informasi yang tersedia. Periksa detailnya di halaman penukaran resmi.",
-      "status": "aktif",
-      "verified": true,
-      "checkedAt": "23 Dec 2026 UTC",
-      "source": "Sumber: GachaKits + GuildMeta",
-      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 2,
-      "lastReportedAt": "2026-12-23T08:07:37.198488+00:00",
-      "lastVerifiedAt": "2026-12-23T08:07:37.198488+00:00"
     },
     {
       "game": "HSR",
@@ -1069,8 +1056,8 @@
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
       "lastReportedAt": "2026-12-23T08:07:37.198488+00:00",
-      "source": "Sumber: GachaFeed + GuildMeta",
-      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
+      "source": "Gachafeed; GuildMeta",
+      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
       "sourceCount": 2,
       "lastVerifiedAt": "2026-12-23T08:07:37.198488+00:00"
     },
@@ -1082,22 +1069,9 @@
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
       "lastReportedAt": "2026-12-23T08:07:37.198488+00:00",
-      "source": "Sumber: GachaFeed + GuildMeta",
-      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
+      "source": "Gachafeed; GuildMeta",
+      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
       "sourceCount": 2,
-      "lastVerifiedAt": "2026-12-23T08:07:37.198488+00:00"
-    },
-    {
-      "game": "HSR",
-      "code": "7B4VU9SSYEVT",
-      "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
-      "status": "aktif",
-      "verified": true,
-      "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T08:07:37.198488+00:00",
-      "source": "Sumber: GachaFeed + GachaKits + GuildMeta",
-      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 3,
       "lastVerifiedAt": "2026-12-23T08:07:37.198488+00:00"
     },
     {
@@ -1301,9 +1275,9 @@
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
       "lastVerifiedAt": "2026-12-23T08:00:00+00:00",
-      "source": "Gachafeed; Kaption",
-      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
-      "sourceCount": 2
+      "source": "Kaption (ditambahkan 23 Desember)",
+      "sourceUrl": "https://kaption.one/codes/",
+      "sourceCount": 1
     },
     {
       "game": "HSR",
@@ -1337,9 +1311,9 @@
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
       "lastVerifiedAt": "2026-12-23T08:00:00+00:00",
-      "source": "Gachafeed; Kaption",
+      "source": "Gachafeed",
       "sourceUrl": "https://gachafeed.moe/hsr/codes/",
-      "sourceCount": 2
+      "sourceCount": 1
     },
     {
       "game": "HSR",
