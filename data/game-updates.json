@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:32:34.837511+00:00",
+  "generatedAt": "2026-12-23T06:44:38.629136+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -31,7 +31,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "game": "HSR",
@@ -180,16 +180,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Penjelasan Update Versi 7.3 \"Dunia yang Ia Cintai\" - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-16T18:19:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1QlZOYTFIeEpJUS1hVl9zZk5QVGFUVHVsQ1Jvak0yNUFpQ1BCaUpMZUxVQk9SVExQejRkLWJWY2FEeGdXY1lxa1NJVGlwdEZCdW9KUWVOUjg3Tmo0d1VIeQ?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-09T07:37:16+00:00",
@@ -204,16 +194,6 @@
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-15T15:59:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vaHJWVnNyckdRWFNkMUpkV1ZtcnpkZ0dGNXV6UlhxZWlCeHRMMVV0bW0zcFhGWTk5UHpDSzBWd2ZZMGdiTVV6eml5T3lmbjZzYms3bGRBOUpSNWNzdkM5YQ?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Discord Quest untuk Genshin Impact Versi 7.3 - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-17T10:22:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EZFY4bzJaZk1mVVZnTWlTWjlDcXhmLVlCT3JQaFhxM3p2eHBFTHVCS1BtVVRsc1JnbDkzbUtPSl84MFAyX0pHVHdic0l5ckthRWNXMlltNTAwYVVaQTc5VQ?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -252,7 +232,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-22T16:56:05.968000+00:00",
+      "date": "2026-12-23T04:49:33.262000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
