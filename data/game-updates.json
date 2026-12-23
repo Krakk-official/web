@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:19:43.289533+00:00",
+  "generatedAt": "2026-12-23T12:40:27.206812+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -232,7 +232,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-23T06:47:21.078000+00:00",
+      "date": "2026-12-23T11:48:26.672000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
