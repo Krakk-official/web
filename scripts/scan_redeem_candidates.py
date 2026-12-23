@@ -321,20 +321,28 @@ def apply_reports(payload, reports, now=None):
                 existing["lastReportedAt"] = now.isoformat()
                 existing["checkedAt"] = checked
                 if existing.get("status") != "exp":
-                    existing["status"] = "ragu"
-                    existing["verified"] = 0
+                    if len(active_sources) >= 2 and not expired_sources:
+                        existing["status"] = "aktif"
+                        existing["verified"] = 1
+                        existing["lastVerifiedAt"] = now.isoformat()
+                    else:
+                        existing["status"] = "ragu"
+                        existing["verified"] = 0
                     existing.pop("statusNote", None)
                 updated += 1
             else:
                 item = {
                     "game": game, "code": code,
                     "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
-                    "status": "ragu", "verified": 0,
+                    "status": ("aktif" if len(active_sources) >= 2 and not expired_sources else "ragu"),
+                    "verified": (1 if len(active_sources) >= 2 and not expired_sources else 0),
                     "checkedAt": checked, "lastReportedAt": now.isoformat(),
                     "source": source_label, "sourceUrl": source_urls[0],
                     "sourceCount": len(active_sources),
                     
                 }
+                if len(active_sources) >= 2 and not expired_sources:
+                    item["lastVerifiedAt"] = now.isoformat()
                 if experience:
                     item["experience"] = experience
                 items.append(item)
@@ -346,7 +354,7 @@ def apply_reports(payload, reports, now=None):
         "errors": payload.get("_scan_errors", []),
         "newCandidates": added,
         "updatedCandidates": updated,
-        "rule": "Kandidat umumnya perlu dua sumber; sumber tunggal segar yang disetujui (Pocket Gamer Genshin dan FFAPKDownload) hanya menambah status DIRAGUKAN. Tidak ada kode yang otomatis ditandai AKTIF."
+        "rule": "Kode dari minimal dua sumber independen yang sama-sama mencantumkan kode sebagai aktif, tanpa konflik sumber kedaluwarsa, dapat ditandai AKTIF. Sumber tunggal atau sumber yang saling bertentangan tetap DIRAGUKAN."
     }
     payload.pop("_scan_status", None)
     payload.pop("_scan_errors", None)
