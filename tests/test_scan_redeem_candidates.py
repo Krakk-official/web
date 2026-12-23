@@ -119,6 +119,13 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(added, 0)
         self.assertEqual(payload["items"], [])
 
+    def test_new_game_and_roblox_experience_sources_are_configured(self):
+        configured = {(s["game"], s.get("experience", "")) for s in scanner.SOURCES}
+        for game in ("ZZZ", "WUWA", "R1999", "AFK", "HI3", "NIKKI"):
+            self.assertIn((game, ""), configured)
+        for experience in ("Dress to Impress", "Fisch", "Anime Vanguards"):
+            self.assertIn(("ROBLOX", experience), configured)
+
     def test_known_scraper_honeypot_and_generic_words_are_rejected(self):
         self.assertIn("ifyouarereadingthis", scanner.STOPWORDS)
         self.assertIn("omega", scanner.STOPWORDS)
