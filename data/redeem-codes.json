@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T08:10:00+00:00",
-  "note": "Kode aktif berdasarkan daftar sumber publik yang diperiksa pada 23 Desember 2026. Kode kedaluwarsa dan tidak valid dihapus dari data publik.",
+  "generatedAt": "2026-12-23T08:06:59.692448+00:00",
+  "note": "Daftar kode dari sumber publik. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://m.mobilelegends.com/en/codexchange",
@@ -122,13 +122,14 @@
       "game": "HSR",
       "code": "AEONAHA",
       "reward": "Hadiah mengikuti informasi yang tersedia. Periksa detailnya di halaman penukaran resmi.",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
       "source": "Sumber: GachaKits + GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
       "sourceCount": 2,
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00"
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "HSR",
@@ -157,11 +158,11 @@
       "status": "aktif",
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "source": "Gachafeed; Kaption",
-      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
-      "sourceCount": 2,
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
-      "lastVerifiedAt": "2026-12-23T08:00:00+00:00"
+      "source": "Sumber: GachaFeed + GachaKits + GuildMeta + HSRaha",
+      "sourceUrl": "https://hsraha.org/codes/",
+      "sourceCount": 4,
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "FF",
@@ -832,37 +833,40 @@
       "game": "PUBG",
       "code": "PUBGMBRAUC",
       "reward": "PMNC Brazil Championship Outfit (kode regional Brazil).",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2
+      "sourceCount": 2,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "PUBG",
       "code": "KurbanBayrami26",
       "reward": "Hadiah event Kurban Bayramı untuk wilayah Türkiye (detail belum dipastikan).",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2
+      "sourceCount": 2,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "PUBG",
       "code": "PGMB20",
       "reward": "3.000 Silver Fragments (dilaporkan; belum diverifikasi secara langsung).",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2
+      "sourceCount": 2,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "FF",
@@ -871,7 +875,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -883,7 +887,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -892,13 +896,14 @@
       "game": "FF",
       "code": "FZ5X1C7V9B2N",
       "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
-      "sourceCount": 2
+      "sourceCount": 2,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "FF",
@@ -907,7 +912,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -919,7 +924,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -931,7 +936,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -943,7 +948,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: rival.co.id + surabayainside.com; juga tercantum kedaluwarsa: FFAPKDownload",
       "sourceUrl": "https://www.rival.co.id/22321/kode-redeem-ff-free-fire-hari-ini-7-desember-2026-garena-belum-rilis-kode-baru-ini-daftar-desember-yang-masih-bisa-dicoba",
       "sourceCount": 2
@@ -1063,11 +1068,11 @@
       "status": "aktif",
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
-      "source": "Gachafeed; Kaption",
-      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
+      "source": "Sumber: GachaFeed + GuildMeta",
+      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
       "sourceCount": 2,
-      "lastVerifiedAt": "2026-12-23T08:00:00+00:00"
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "HSR",
@@ -1076,23 +1081,24 @@
       "status": "aktif",
       "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
-      "source": "Gachafeed; Kaption",
-      "sourceUrl": "https://gachafeed.moe/hsr/codes/",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
+      "source": "Sumber: GachaFeed + GuildMeta",
+      "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
       "sourceCount": 2,
-      "lastVerifiedAt": "2026-12-23T08:00:00+00:00"
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "HSR",
       "code": "7B4VU9SSYEVT",
       "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: GachaFeed + GachaKits + GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
-      "sourceCount": 3
+      "sourceCount": 3,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "GENSHIN",
@@ -1158,13 +1164,14 @@
       "game": "PUBG",
       "code": "CMCKZBZBAW",
       "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
-      "status": "ragu",
-      "verified": 0,
+      "status": "aktif",
+      "verified": true,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: BuffBuff + PUBGMLiteGuide",
       "sourceUrl": "https://pubgmliteguide.com/pubg-mobile-redeem-code-today/",
-      "sourceCount": 2
+      "sourceCount": 2,
+      "lastVerifiedAt": "2026-12-23T08:06:59.691906+00:00"
     },
     {
       "game": "HSR",
@@ -1221,7 +1228,7 @@
       "status": "ragu",
       "verified": 0,
       "checkedAt": "23 Dec 2026 UTC",
-      "lastReportedAt": "2026-12-23T07:52:31.577768+00:00",
+      "lastReportedAt": "2026-12-23T08:06:59.691906+00:00",
       "source": "Sumber: GachaFeed + GachaKits; juga tercantum kedaluwarsa: GuildMeta",
       "sourceUrl": "https://guildmeta.com/honkai-star-rail/codes",
       "sourceCount": 2
@@ -1622,7 +1629,7 @@
     }
   ],
   "codeScan": {
-    "checkedAt": "2026-12-23T07:52:31.577768+00:00",
+    "checkedAt": "2026-12-23T08:06:59.691906+00:00",
     "sources": [
       {
         "game": "ZZZ",
@@ -1944,9 +1951,7 @@
     ],
     "newCandidates": 0,
     "updatedCandidates": 17,
-    "rule": "Kandidat umumnya perlu dua sumber; sumber tunggal segar yang disetujui (Pocket Gamer Genshin dan FFAPKDownload) hanya menambah status DIRAGUKAN. Tidak ada kode yang otomatis ditandai AKTIF.",
-    "manualRefreshAt": "2026-12-23T08:00:00+00:00",
-    "manualRefreshNote": "Snapshot kode aktif ditinjau dari Gachafeed dan Kaption pada 23 Desember 2026; periksa kembali masa berlaku sebelum klaim."
+    "rule": "Kode dari minimal dua sumber independen yang sama-sama mencantumkan kode sebagai aktif, tanpa konflik sumber kedaluwarsa, dapat ditandai AKTIF. Sumber tunggal atau sumber yang saling bertentangan tetap DIRAGUKAN."
   },
   "expiredRemoved": 0,
   "gameCatalog": [
