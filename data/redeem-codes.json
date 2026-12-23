@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:00:00+00:00",
+  "generatedAt": "2026-12-23T08:10:00+00:00",
   "note": "Kode aktif berdasarkan daftar sumber publik yang diperiksa pada 23 Desember 2026. Kode kedaluwarsa dan tidak valid dihapus dari data publik.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
@@ -1551,6 +1551,32 @@
       "source": "Gachafeed (official Discord/X; hand-checked)",
       "sourceUrl": "https://gachafeed.moe/infinitynikki/codes/",
       "sourceCount": 1
+    },
+    {
+      "game": "ROBLOX",
+      "experience": "Blox Fruits",
+      "code": "SUB2GAMERROBOT_RESET1",
+      "reward": "Reset stat",
+      "status": "aktif",
+      "verified": 1,
+      "checkedAt": "23 Dec 2026 UTC",
+      "lastVerifiedAt": "2026-12-23T08:10:00+00:00",
+      "source": "RbxScoop; cross-check sumber independen",
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
+      "sourceCount": 2
+    },
+    {
+      "game": "ROBLOX",
+      "experience": "Blox Fruits",
+      "code": "Sub2OfficialNoobie",
+      "reward": "Boost 2× EXP 20 menit",
+      "status": "aktif",
+      "verified": 1,
+      "checkedAt": "23 Dec 2026 UTC",
+      "lastVerifiedAt": "2026-12-23T08:10:00+00:00",
+      "source": "RbxScoop; cross-check sumber independen",
+      "sourceUrl": "https://rbxscoop.com/blox-fruits/codes/",
+      "sourceCount": 2
     }
   ],
   "codeScan": {
