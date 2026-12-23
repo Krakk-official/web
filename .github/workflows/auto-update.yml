@@ -64,6 +64,8 @@ jobs:
 
       - name: Cari kandidat kode dari sumber publik dan silang periksa
         run: python scripts/scan_redeem_candidates.py
+      - name: Hapus kode yang baru terdeteksi kedaluwarsa
+        run: python scripts/update_redeem_codes.py
 
       - name: Ambil berita dari sumber yang dikonfigurasi
         run: |
