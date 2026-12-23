@@ -126,6 +126,10 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         for experience in ("Dress to Impress", "Fisch", "Anime Vanguards"):
             self.assertIn(("ROBLOX", experience), configured)
 
+    def test_known_expired_override_blocks_repromotion(self):
+        self.assertIn(("HSR", "", "AEONAHA"), scanner.KNOWN_EXPIRED_CODES)
+        self.assertIn(("HSR", "", "7B4VU9SSYEVT"), scanner.KNOWN_EXPIRED_CODES)
+
     def test_known_scraper_honeypot_and_generic_words_are_rejected(self):
         self.assertIn("ifyouarereadingthis", scanner.STOPWORDS)
         self.assertIn("omega", scanner.STOPWORDS)
