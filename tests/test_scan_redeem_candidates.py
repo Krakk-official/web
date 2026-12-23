@@ -161,7 +161,7 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         self.assertEqual(payload["items"][0]["status"], "ragu")
         self.assertNotIn("statusNote", payload["items"][0])
 
-    def test_new_candidate_stays_unverified_with_two_sources(self):
+    def test_two_independent_active_sources_promote_candidate(self):
         payload = {"items": []}
         reports = {
             ("ML", ""): {
@@ -170,8 +170,8 @@ class RedeemCandidateScannerTests(unittest.TestCase):
         }
         added, _ = scanner.apply_reports(payload, reports, datetime(2026, 12, 7, tzinfo=timezone.utc))
         self.assertEqual(added, 1)
-        self.assertEqual(payload["items"][0]["status"], "ragu")
-        self.assertEqual(payload["items"][0]["verified"], 0)
+        self.assertEqual(payload["items"][0]["status"], "aktif")
+        self.assertEqual(payload["items"][0]["verified"], 1)
 
 if __name__ == "__main__":
     unittest.main()
