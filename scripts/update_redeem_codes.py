@@ -59,10 +59,6 @@ def refresh(payload, now=None):
         if expired:
             removed.append(item.get("code", ""))
             continue
-        if item.get("status") == "aktif" and not item.get("expiresAt"):
-            item["status"] = "ragu"
-            item["verified"] = 0
-            item.pop("statusNote", None)
         kept.append(item)
     payload["items"] = kept
     sanitize_public_copy(payload)
