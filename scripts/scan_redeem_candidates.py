@@ -323,7 +323,7 @@ def apply_reports(payload, reports, now=None):
                 if existing.get("status") != "exp":
                     if len(active_sources) >= 2 and not expired_sources:
                         existing["status"] = "aktif"
-                        existing["verified"] = 1
+                        existing["verified"] = True
                         existing["lastVerifiedAt"] = now.isoformat()
                     else:
                         existing["status"] = "ragu"
@@ -335,7 +335,7 @@ def apply_reports(payload, reports, now=None):
                     "game": game, "code": code,
                     "reward": "Informasi hadiah mengikuti keterangan sumber. Periksa ketersediaan di halaman penukaran.",
                     "status": ("aktif" if len(active_sources) >= 2 and not expired_sources else "ragu"),
-                    "verified": (1 if len(active_sources) >= 2 and not expired_sources else 0),
+                    "verified": (True if len(active_sources) >= 2 and not expired_sources else False),
                     "checkedAt": checked, "lastReportedAt": now.isoformat(),
                     "source": source_label, "sourceUrl": source_urls[0],
                     "sourceCount": len(active_sources),
