@@ -34,6 +34,11 @@ STOPWORDS = {
     "balloon", "balloons", "bottled", "soda", "heroic", "variable", "mora", "primogem", "primogems", "bigindiepitch"
 }
 
+KNOWN_EXPIRED_CODES = {
+    ("HSR", "", "AEONAHA"),
+    ("HSR", "", "7B4VU9SSYEVT"),
+}
+
 SOURCES = [
 
     {"game": "ZZZ", "name": "Pocket Gamer", "url": "https://www.pocketgamer.com/zenless-zone-zero/codes/", "pattern": r"(?i)\b[a-z0-9]{5,24}\b", "requireFreshness": True},
@@ -288,6 +293,13 @@ def apply_reports(payload, reports, now=None):
     updated = 0
     for (game, experience), codes in reports.items():
         for code, evidence in codes.items():
+            if (game, experience, code.upper()) in KNOWN_EXPIRED_CODES:
+                existing_expired = index.get((game, experience, code.lower()))
+                if existing_expired:
+                    existing_expired["status"] = "exp"
+                    existing_expired["verified"] = False
+                    existing_expired["checkedAt"] = checked
+                continue
             active_sources = sorted(evidence["active"])
             expired_sources = sorted(evidence["expired"])
             source_urls = list(dict.fromkeys(evidence["sourceUrls"]))
