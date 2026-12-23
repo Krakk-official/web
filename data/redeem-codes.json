@@ -1,13 +1,19 @@
 {
   "generatedAt": "2026-12-23T06:44:35.657096+00:00",
-  "note": "Daftar kode dari sumber publik. Status aktif hanya diberikan melalui bukti verifikasi yang memenuhi aturan.",
+  "note": "Hanya kode aktif yang telah terverifikasi ditampilkan. Kode kedaluwarsa dan tidak valid dihapus otomatis.",
   "redeemPages": {
     "FF": "https://reward.ff.garena.com/",
     "ML": "https://m.mobilelegends.com/en/codexchange",
     "PUBG": "https://www.pubgmobile.com/redeem/",
     "ROBLOX": "https://www.roblox.com/redeem",
     "GENSHIN": "https://genshin.hoyoverse.com/en/gift",
-    "HSR": "https://hsr.hoyoverse.com/gift"
+    "HSR": "https://hsr.hoyoverse.com/gift",
+    "ZZZ": "https://zenless.hoyoverse.com/redemption",
+    "HI3": "https://honkaiimpact3.hoyoverse.com/global/en-us",
+    "WUWA": "https://wutheringwaves.kurogames.com/",
+    "R1999": "https://www.reverse1999.com/",
+    "AFK": "https://afkjourney.farlightgames.com/",
+    "NIKKI": "https://infinitynikki.infoldgames.com/"
   },
   "items": [
     {
@@ -1365,5 +1371,83 @@
     "updatedCandidates": 17,
     "rule": "Kandidat umumnya perlu dua sumber; sumber tunggal segar yang disetujui (Pocket Gamer Genshin dan FFAPKDownload) hanya menambah status DIRAGUKAN. Tidak ada kode yang otomatis ditandai AKTIF."
   },
-  "expiredRemoved": 0
+  "expiredRemoved": 0,
+  "gameCatalog": [
+    {
+      "key": "FF",
+      "label": "🔥 FREE FIRE"
+    },
+    {
+      "key": "ML",
+      "label": "💜 MOBILE LEGENDS"
+    },
+    {
+      "key": "PUBG",
+      "label": "🎯 PUBG MOBILE"
+    },
+    {
+      "key": "ROBLOX",
+      "label": "🧱 ROBLOX — SEMUA"
+    },
+    {
+      "key": "ROBLOX:Blox Fruits",
+      "label": "Blox Fruits"
+    },
+    {
+      "key": "ROBLOX:Dress to Impress",
+      "label": "Dress to Impress"
+    },
+    {
+      "key": "ROBLOX:Fisch",
+      "label": "Fisch"
+    },
+    {
+      "key": "ROBLOX:Anime Vanguards",
+      "label": "Anime Vanguards"
+    },
+    {
+      "key": "ROBLOX:Grow a Garden",
+      "label": "Grow a Garden"
+    },
+    {
+      "key": "ROBLOX:Blade Ball",
+      "label": "Blade Ball"
+    },
+    {
+      "key": "GENSHIN",
+      "label": "🌸 GENSHIN IMPACT"
+    },
+    {
+      "key": "HSR",
+      "label": "🚀 HONKAI: STAR RAIL"
+    },
+    {
+      "key": "ZZZ",
+      "label": "⚡ ZENLESS ZONE ZERO"
+    },
+    {
+      "key": "WUWA",
+      "label": "🌊 WUTHERING WAVES"
+    },
+    {
+      "key": "R1999",
+      "label": "🕰️ REVERSE: 1999"
+    },
+    {
+      "key": "AFK",
+      "label": "🪽 AFK JOURNEY"
+    },
+    {
+      "key": "HI3",
+      "label": "⚔️ HONKAI IMPACT 3RD"
+    },
+    {
+      "key": "NIKKI",
+      "label": "👗 INFINITY NIKKI"
+    },
+    {
+      "key": "FFMAX",
+      "label": "🔥 FREE FIRE MAX"
+    }
+  ]
 }
