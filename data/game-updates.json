@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:36:25.843706+00:00",
+  "generatedAt": "2026-12-24T00:35:50.146932+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -222,7 +222,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-22T18:16:18.266000+00:00",
+      "date": "2026-12-23T23:37:55.248000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -232,7 +232,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-23T11:48:26.672000+00:00",
+      "date": "2026-12-23T23:41:30.545000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
