@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-25T06:48:44.951384+00:00",
+  "generatedAt": "2026-12-25T12:32:46.029028+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
     "PUBG Mobile",
     "Genshin Impact",
-    "Honkai Star Rail",
     "Roblox"
   ],
   "sourceStatus": [
@@ -36,8 +35,9 @@
     {
       "game": "HSR",
       "name": "Honkai Star Rail",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "ROBLOX",
@@ -46,7 +46,9 @@
       "count": 10
     }
   ],
-  "sourceErrors": [],
+  "sourceErrors": [
+    "Honkai Star Rail: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
+  ],
   "items": [
     {
       "game": "FF",
@@ -219,6 +221,28 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
+      "game": "HSR",
+      "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: King of Drama",
+      "summary": "Trailer kolaborasi resmi yang menampilkan Ellen dan Astra Yao, dipublikasikan 20 Desember 2026.",
+      "date": "2026-12-20T00:00:00+00:00",
+      "url": "https://hsr.hoyoverse.com/en-us/news/168352",
+      "source": "HoYoverse — Honkai: Star Rail resmi",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
+    },
+    {
+      "game": "HSR",
+      "title": "Honkai: Star Rail Version 4.8 — Traveler from the Film Reel Special Program",
+      "summary": "Program spesial resmi mengumumkan Versi 4.8 dijadwalkan rilis 23 Desember 2026. Tonton kanal resmi untuk detail update.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=6turusoT2lU",
+      "source": "Honkai: Star Rail — kanal YouTube resmi",
+      "publisherUrl": "https://hsr.hoyoverse.com",
+      "label": "PENGUMUMAN VERSI RESMI",
+      "curated": true
+    },
+    {
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
@@ -252,7 +276,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "[Update] December 18, 2026 Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to p…",
-      "date": "2026-12-24T16:23:46.976000+00:00",
+      "date": "2026-12-25T11:41:54.970000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -382,28 +406,6 @@
       "source": "HoYoverse — Genshin Impact resmi",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "EVENT RESMI",
-      "curated": true
-    },
-    {
-      "game": "HSR",
-      "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: King of Drama",
-      "summary": "Trailer kolaborasi resmi yang menampilkan Ellen dan Astra Yao, dipublikasikan 20 Desember 2026.",
-      "date": "2026-12-20T00:00:00+00:00",
-      "url": "https://hsr.hoyoverse.com/en-us/news/168352",
-      "source": "HoYoverse — Honkai: Star Rail resmi",
-      "publisherUrl": "https://hsr.hoyoverse.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
-    },
-    {
-      "game": "HSR",
-      "title": "Honkai: Star Rail Version 4.8 — Traveler from the Film Reel Special Program",
-      "summary": "Program spesial resmi mengumumkan Versi 4.8 dijadwalkan rilis 23 Desember 2026. Tonton kanal resmi untuk detail update.",
-      "date": "2026-12-11T00:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=6turusoT2lU",
-      "source": "Honkai: Star Rail — kanal YouTube resmi",
-      "publisherUrl": "https://hsr.hoyoverse.com",
-      "label": "PENGUMUMAN VERSI RESMI",
       "curated": true
     }
   ]
