@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:30:03.204475+00:00",
+  "generatedAt": "2026-12-25T00:34:48.350692+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -37,7 +37,7 @@
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "game": "ROBLOX",
@@ -214,16 +214,6 @@
       "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
       "date": "2026-12-22T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11aEZLVmpYbmFpZmFwX2RFelB0cHlEYTlneVN3VUIyM2JZa3NOdEh5YWFORk9SRXMySGpIdHM3c0ItTEdXWThMZzNXNzdvcnNhQkRKN1lR?oc=5",
-      "source": "Google News index • www.hoyoverse.com",
-      "publisherUrl": "https://www.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "HSR",
-      "title": "Zenless Zone Zero versi 3.4 \"Senjakala Hari Itu\" akan Rilis pada 2 Desember Bersamaan dengan Kolaborasi Honkai: Star Rail - www.hoyoverse.com",
-      "summary": "Terindeks dari penerbit resmi www.hoyoverse.com. Buka tautan untuk detail.",
-      "date": "2026-11-24T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meVlIZXVldEg0N0IzeTRqVnVXMTliRDJuSHJxeDFjUFNtVXdKOUtZUDlUVnluREF4c3VYMDVjLXZYbVRBOVZ0cllpSld1RWpDS0tBN0FR?oc=5",
       "source": "Google News index • www.hoyoverse.com",
       "publisherUrl": "https://www.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
