@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:32:08.612544+00:00",
+  "generatedAt": "2026-12-27T06:34:43.326551+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -12,7 +12,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "game": "ML",
@@ -30,7 +30,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "game": "HSR",
@@ -66,16 +66,6 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-11-30T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "Frey - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-12-17T06:33:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPYi1LYmc2RGhHaGdUWUFkU3NXbTUyTlZCRTJGMVRzVVozVDFrQVctMENHOEtqZkF1eUl4RUF1bnlhQWZWZllDREtn?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -162,16 +152,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Trailer Karakter - \"Anastasya: Fajar Menyingsing\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-14T14:13:24+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1URDBBa3JTaElDRlU0ZEVQSzBOdnd1RDFSbEt0TDFGQXVRSUVxa0tXQ0s3NlZLLThhZ013OHNaRWtUOU5IRlhYMHJEVjFZLVJ6aU9DZjhoTWJiUklGVjJzVWRyZw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-20T20:18:46+00:00",
@@ -194,7 +174,7 @@
       "game": "GENSHIN",
       "title": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-15T15:59:00+00:00",
+      "date": "2026-12-04T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vaHJWVnNyckdRWFNkMUpkV1ZtcnpkZ0dGNXV6UlhxZWlCeHRMMVV0bW0zcFhGWTk5UHpDSzBWd2ZZMGdiTVV6eml5T3lmbjZzYms3bGRBOUpSNWNzdkM5YQ?oc=5",
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
