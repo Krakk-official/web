@@ -1,16 +1,18 @@
 {
-  "generatedAt": "2026-12-28T04:27:54.966535+00:00",
+  "generatedAt": "2026-12-28T15:24:32.489427+00:00",
   "successfulSources": [
+    "Free Fire",
     "MLBB",
+    "PUBG Mobile",
+    "Genshin Impact",
     "Roblox"
   ],
   "sourceStatus": [
     {
       "game": "FF",
       "name": "Free Fire",
-      "status": "error",
-      "count": 0,
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count": 2
     },
     {
       "game": "ML",
@@ -21,23 +23,21 @@
     {
       "game": "PUBG",
       "name": "PUBG Mobile",
-      "status": "error",
-      "count": 0,
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count": 1
     },
     {
       "game": "GENSHIN",
       "name": "Genshin Impact",
-      "status": "error",
-      "count": 0,
-      "message": "HTTP Error 503: Service Unavailable"
+      "status": "ok",
+      "count": 3
     },
     {
       "game": "HSR",
       "name": "Honkai Star Rail",
       "status": "error",
       "count": 0,
-      "message": "HTTP Error 503: Service Unavailable"
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "ROBLOX",
@@ -47,10 +47,7 @@
     }
   ],
   "sourceErrors": [
-    "Free Fire: HTTPError: HTTP Error 503: Service Unavailable",
-    "PUBG Mobile: HTTPError: HTTP Error 503: Service Unavailable",
-    "Genshin Impact: HTTPError: HTTP Error 503: Service Unavailable",
-    "Honkai Star Rail: HTTPError: HTTP Error 503: Service Unavailable"
+    "Honkai Star Rail: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
   ],
   "items": [
     {
@@ -72,28 +69,6 @@
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "OB56 Patch Notes — Winterlands: Before Dawn",
-      "summary": "Patch Notes resmi Free Fire untuk OB56, termasuk pembaruan mode Battle Royale dan konten Winterlands: Before Dawn.",
-      "date": "2026-12-16T00:00:00+00:00",
-      "url": "https://ff.garena.com/en/article/1761/",
-      "source": "Garena — situs resmi Free Fire",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "PATCH NOTES RESMI",
-      "curated": true
-    },
-    {
-      "game": "FF",
-      "title": "Winterlands: Before Dawn — Event akhir tahun Free Fire",
-      "summary": "Pengumuman resmi Garena untuk event Winterlands 2026. Periksa halaman resmi untuk jadwal dan detail hadiah yang berlaku.",
-      "date": "2026-12-11T00:00:00+00:00",
-      "url": "https://ff.garena.com/en/article/1750",
-      "source": "Garena — situs resmi Free Fire",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
     },
     {
       "game": "ML",
@@ -166,27 +141,6 @@
       "label": "BERITA RESMI TERINDEKS"
     },
     {
-      "game": "PUBG",
-      "title": "PUBG MOBILE V4.8 Beta Test 3 Update Announcement",
-      "summary": "Pengumuman resmi pembaruan beta V4.8 diterbitkan 15 Desember 2026. Detail versi dan perubahan tersedia pada halaman resmi PUBG MOBILE.",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=wiki&gid=pt42bugrdh9rllt41m9m438w&pid=pt42bugrdh9rllt41m9m438w_en",
-      "source": "PUBG MOBILE — pengumuman resmi",
-      "publisherUrl": "https://www.pubgmobile.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Event Web \"Musim Dingin Akan Berlalu\" telah hadir untuk waktu terbatas - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-16T07:40:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRmFaUkJVOWtBV3NXN3h3T1FpYk1zZUhXSi1JSXpJRnRWWUpCTnh2NTJDTUdFNUppX3BPY0R5aWZVTVVWLUFnVEVLTTVZX0lrZ1lqNF9NTTlHZ1d2UF9YZw?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
       "game": "GENSHIN",
       "title": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
@@ -215,49 +169,6 @@
       "source": "Google News index • Genshin Impact",
       "publisherUrl": "https://genshin.hoyoverse.com",
       "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Preview Acara Khusus Versi 7.3 | Genshin Impact - genshin.hoyoverse.com",
-      "summary": "Terindeks dari penerbit resmi genshin.hoyoverse.com. Buka tautan untuk detail.",
-      "date": "2026-12-02T07:11:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CV3prODV3WjV0dWRfRUVBOFhqcnJRQlZnREJNSi1zT1EtcEN0UTdfZWdHbDZ2aHktSVF3QXVObFBUMUVtZmtib3BfdFlFbHpuX0NPdFFtdkpnUGcwOWxVcg?oc=5",
-      "source": "Google News index • genshin.hoyoverse.com",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Genshin Impact Versi 7.3 — Discord Quest",
-      "summary": "Quest Discord resmi berlangsung 16–30 Desember 2026. Periksa persyaratan wilayah, perangkat, dan batas hadiah pada halaman resmi.",
-      "date": "2026-12-17T00:00:00+00:00",
-      "url": "https://genshin.hoyoverse.com/en/news/detail/168399",
-      "source": "HoYoverse — Genshin Impact resmi",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "EVENT RESMI",
-      "curated": true
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Version 7.3 — The World She Loves: Update Details",
-      "summary": "Rincian resmi pembaruan Versi 7.3 yang dirilis 16 Desember 2026, termasuk konten, fitur, dan penyesuaian terbaru.",
-      "date": "2026-12-16T00:00:00+00:00",
-      "url": "https://genshin.hoyoverse.com/en/news/detail/168359",
-      "source": "HoYoverse — Genshin Impact resmi",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Event Web Genshin Impact — Winter Nears Its End",
-      "summary": "Web event resmi berlangsung 16–29 Desember 2026. Selesaikan misi event untuk mendapatkan Supply Vouchers dan kesempatan hadiah.",
-      "date": "2026-12-16T00:00:00+00:00",
-      "url": "https://genshin.hoyoverse.com/en/news/detail/168361",
-      "source": "HoYoverse — Genshin Impact resmi",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "EVENT RESMI",
-      "curated": true
     },
     {
       "game": "HSR",
@@ -305,7 +216,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-25T22:55:32.292000+00:00",
+      "date": "2026-12-28T12:40:37.549000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -325,7 +236,7 @@
       "game": "ROBLOX",
       "title": "New Open Cloud APIs for Automating Your Game Workflows",
       "summary": "[Update] December 18, 2026 Hi Creators, We’re expanding Open Cloud coverage with API keys to support all creation endpoints, so you can build development and operations workflow tools for your games. Our aim is to p…",
-      "date": "2026-12-25T11:41:54.970000+00:00",
+      "date": "2026-12-28T05:28:44.279000+00:00",
       "url": "https://devforum.roblox.com/t/new-open-cloud-apis-for-automating-your-game-workflows/5035761",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -375,7 +286,7 @@
       "game": "ROBLOX",
       "title": "Server Authority: Improvements and What's Next",
       "summary": "Hey everyone, Since our initial release of Server Authority, we’ve received a lot of feedback from you about its overall performance and how easy it is to use in your games. Over the past few weeks, we’ve been working …",
-      "date": "2026-12-27T12:42:32.722000+00:00",
+      "date": "2026-12-28T07:50:16.961000+00:00",
       "url": "https://devforum.roblox.com/t/server-authority-improvements-and-whats-next/5035614",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -390,6 +301,72 @@
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
       "label": "UPDATE ROBLOX TERBARU"
+    },
+    {
+      "game": "FF",
+      "title": "OB56 Patch Notes — Winterlands: Before Dawn",
+      "summary": "Patch Notes resmi Free Fire untuk OB56, termasuk pembaruan mode Battle Royale dan konten Winterlands: Before Dawn.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://ff.garena.com/en/article/1761/",
+      "source": "Garena — situs resmi Free Fire",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "PATCH NOTES RESMI",
+      "curated": true
+    },
+    {
+      "game": "FF",
+      "title": "Winterlands: Before Dawn — Event akhir tahun Free Fire",
+      "summary": "Pengumuman resmi Garena untuk event Winterlands 2026. Periksa halaman resmi untuk jadwal dan detail hadiah yang berlaku.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "url": "https://ff.garena.com/en/article/1750",
+      "source": "Garena — situs resmi Free Fire",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
+    },
+    {
+      "game": "PUBG",
+      "title": "PUBG MOBILE V4.8 Beta Test 3 Update Announcement",
+      "summary": "Pengumuman resmi pembaruan beta V4.8 diterbitkan 15 Desember 2026. Detail versi dan perubahan tersedia pada halaman resmi PUBG MOBILE.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "url": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=wiki&gid=pt42bugrdh9rllt41m9m438w&pid=pt42bugrdh9rllt41m9m438w_en",
+      "source": "PUBG MOBILE — pengumuman resmi",
+      "publisherUrl": "https://www.pubgmobile.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Genshin Impact Versi 7.3 — Discord Quest",
+      "summary": "Quest Discord resmi berlangsung 16–30 Desember 2026. Periksa persyaratan wilayah, perangkat, dan batas hadiah pada halaman resmi.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/168399",
+      "source": "HoYoverse — Genshin Impact resmi",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "EVENT RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Version 7.3 — The World She Loves: Update Details",
+      "summary": "Rincian resmi pembaruan Versi 7.3 yang dirilis 16 Desember 2026, termasuk konten, fitur, dan penyesuaian terbaru.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/168359",
+      "source": "HoYoverse — Genshin Impact resmi",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
+    },
+    {
+      "game": "GENSHIN",
+      "title": "Event Web Genshin Impact — Winter Nears Its End",
+      "summary": "Web event resmi berlangsung 16–29 Desember 2026. Selesaikan misi event untuk mendapatkan Supply Vouchers dan kesempatan hadiah.",
+      "date": "2026-12-16T00:00:00+00:00",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/168361",
+      "source": "HoYoverse — Genshin Impact resmi",
+      "publisherUrl": "https://genshin.hoyoverse.com",
+      "label": "EVENT RESMI",
+      "curated": true
     }
   ]
 }
