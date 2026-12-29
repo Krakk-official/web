@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:26:05.100278+00:00",
+  "generatedAt": "2026-12-29T14:26:03.220184+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -12,7 +12,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "game": "ML",
@@ -56,6 +56,16 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
+      "source": "Google News index • Garena",
+      "publisherUrl": "https://ff.garena.com",
+      "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "FF",
+      "title": "PATCH NOTES: TAHUN BARU 2027! - Garena",
+      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
+      "date": "2026-12-29T06:59:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44N0pKWVhUWV9LZkxHOUdPcnZsY3ZuUngyTVBDZzlmWW1CaGVhZlBiWVFTbjZETDJfZzMxODFtUUxMNUtkOFMtdm95SGctZUU?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -186,7 +196,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-28T22:45:29.336000+00:00",
+      "date": "2026-12-29T07:49:01.562000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -236,7 +246,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-26T09:23:28.991000+00:00",
+      "date": "2026-12-29T07:19:28.492000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
