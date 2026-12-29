@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:24:32.489427+00:00",
+  "generatedAt": "2026-12-29T01:26:05.100278+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
@@ -30,7 +30,7 @@
       "game": "GENSHIN",
       "name": "Genshin Impact",
       "status": "ok",
-      "count": 3
+      "count": 1
     },
     {
       "game": "HSR",
@@ -142,26 +142,6 @@
     },
     {
       "game": "GENSHIN",
-      "title": "Kisah Karakter: \"Anastasya — Malam yang Tenang\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-20T20:18:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DM2pEX0FBc1h6Z3FZNGxZTV9Ya2J6dFVoa2tpUlp1eUlwU0RYemhhSXZzLXdtWi03OUdxSll2YjF4dmwyTm5mWlNMbFh3ZWtvU2NSWmJXVzNxeEZ3UlNta2s5OA?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
-      "title": "Kisah Karakter: \"Danica — Lautan Es dan Besi\" | Genshin Impact - Genshin Impact",
-      "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
-      "date": "2026-12-09T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUkNfRU13Uld4MlFhNWpVRENnZFZsWkZUcUhCTTRpdDFISWxJTGJDOWtzSU8teGZIeEpsRHBPdEE5TmlVRk9kZkp5a0tja01pR2YtWnUyRVRfZmViT3NPZTRDVQ?oc=5",
-      "source": "Google News index • Genshin Impact",
-      "publisherUrl": "https://genshin.hoyoverse.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "GENSHIN",
       "title": "Event Web \"Malam yang Panjang\" hadir untuk waktu terbatas - Genshin Impact",
       "summary": "Terindeks dari penerbit resmi Genshin Impact. Buka tautan untuk detail.",
       "date": "2026-12-04T08:00:00+00:00",
@@ -206,7 +186,7 @@
       "game": "ROBLOX",
       "title": "Weekly Recap: December 14 – 18, 2026",
       "summary": "Key Takeaways Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longe…",
-      "date": "2026-12-28T02:35:32.638000+00:00",
+      "date": "2026-12-28T22:45:29.336000+00:00",
       "url": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -216,7 +196,7 @@
       "game": "ROBLOX",
       "title": "[Early Access Program] Headless Roblox Studio MCP",
       "summary": "Key Takeaways You can now run Studio without launching the UI for use by external agents over MCP. Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep work…",
-      "date": "2026-12-28T12:40:37.549000+00:00",
+      "date": "2026-12-28T20:08:26.350000+00:00",
       "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
