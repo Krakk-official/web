@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-30T23:50:52.568012+00:00",
+  "generatedAt": "2026-12-31T04:45:36.272749+00:00",
   "successfulSources": [
     "Free Fire",
     "MLBB",
-    "PUBG Mobile",
     "Genshin Impact",
     "Roblox"
   ],
@@ -12,7 +11,7 @@
       "game": "FF",
       "name": "Free Fire",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "game": "ML",
@@ -23,8 +22,9 @@
     {
       "game": "PUBG",
       "name": "PUBG Mobile",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "message": "tidak ada artikel dari domain resmi dalam 90 hari terakhir"
     },
     {
       "game": "GENSHIN",
@@ -47,6 +47,7 @@
     }
   ],
   "sourceErrors": [
+    "PUBG Mobile: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir",
     "Honkai Star Rail: RuntimeError: tidak ada artikel dari domain resmi dalam 90 hari terakhir"
   ],
   "items": [
@@ -66,16 +67,6 @@
       "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
       "date": "2026-12-08T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10X2Vlajl4NUNWODZkU0hkVVlqLWRQWjZMTm1BdTNtLTcxNEJMMFNIbkUyWWU3WThUeGtMVzc4amVrZk5aYm9wMGE2VXRVaDA?oc=5",
-      "source": "Google News index • Garena",
-      "publisherUrl": "https://ff.garena.com",
-      "label": "BERITA RESMI TERINDEKS"
-    },
-    {
-      "game": "FF",
-      "title": "Free Fire Resmi Umumkan Kolaborasi Spesial bersama Ben 10, Hadirkan “It’s Hero Time” dengan Transformasi Alien yang Ikonik - Garena",
-      "summary": "Terindeks dari penerbit resmi Garena. Buka tautan untuk detail.",
-      "date": "2026-11-30T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wa1M1c0JheG9hUnpOcnByeTlOd0RrLUU3MVVwMmVIc1g1TEl1UlZweVFsbVp1aktGSlBVLVFiMVBqT2dWVFZybEFhM05vTU0?oc=5",
       "source": "Google News index • Garena",
       "publisherUrl": "https://ff.garena.com",
       "label": "BERITA RESMI TERINDEKS"
@@ -149,6 +140,17 @@
       "source": "Google News index • Pubgmobile",
       "publisherUrl": "https://flash.pubgmobile.com",
       "label": "BERITA RESMI TERINDEKS"
+    },
+    {
+      "game": "PUBG",
+      "title": "PUBG MOBILE V4.8 Beta Test 3 Update Announcement",
+      "summary": "Pengumuman resmi pembaruan beta V4.8 diterbitkan 15 Desember 2026. Detail versi dan perubahan tersedia pada halaman resmi PUBG MOBILE.",
+      "date": "2026-12-15T00:00:00+00:00",
+      "url": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=wiki&gid=pt42bugrdh9rllt41m9m438w&pid=pt42bugrdh9rllt41m9m438w_en",
+      "source": "PUBG MOBILE — pengumuman resmi",
+      "publisherUrl": "https://www.pubgmobile.com",
+      "label": "PENGUMUMAN RESMI",
+      "curated": true
     },
     {
       "game": "GENSHIN",
@@ -246,7 +248,7 @@
       "game": "ROBLOX",
       "title": "[Beta] New Ad Goal for Longer Play Sessions: Playtest With Real Players",
       "summary": "Hi Creators, Starting today, we’re rolling out Only longer plays in beta for all advertisers. Since June, the number of games published on Roblox each day has roughly tripled, and more of you are using ads to playtest …",
-      "date": "2026-12-29T07:19:28.492000+00:00",
+      "date": "2026-12-31T02:12:04.159000+00:00",
       "url": "https://devforum.roblox.com/t/beta-new-ad-goal-for-longer-play-sessions-playtest-with-real-players/5035700",
       "source": "Roblox Developer Forum — Updates",
       "publisherUrl": "https://devforum.roblox.com",
@@ -311,17 +313,6 @@
       "url": "https://ff.garena.com/en/article/1750",
       "source": "Garena — situs resmi Free Fire",
       "publisherUrl": "https://ff.garena.com",
-      "label": "PENGUMUMAN RESMI",
-      "curated": true
-    },
-    {
-      "game": "PUBG",
-      "title": "PUBG MOBILE V4.8 Beta Test 3 Update Announcement",
-      "summary": "Pengumuman resmi pembaruan beta V4.8 diterbitkan 15 Desember 2026. Detail versi dan perubahan tersedia pada halaman resmi PUBG MOBILE.",
-      "date": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.pubgmobile.com/en-US/news-detail.shtml?from=wiki&gid=pt42bugrdh9rllt41m9m438w&pid=pt42bugrdh9rllt41m9m438w_en",
-      "source": "PUBG MOBILE — pengumuman resmi",
-      "publisherUrl": "https://www.pubgmobile.com",
       "label": "PENGUMUMAN RESMI",
       "curated": true
     },
